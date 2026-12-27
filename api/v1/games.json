@@ -161,7 +161,7 @@
     {
       "id": "comedy-party",
       "category": "indie-game",
-      "version": "Slice 6.1",
+      "version": "Slice 6.4",
       "releaseBatch": "Wave 8",
       "featured": true,
       "title": {
@@ -169,59 +169,59 @@
         "en": "Comedy Party"
       },
       "tagline": {
-        "zh": "一局 60 秒的手绘美漫同屏乱斗，Slice 6.1 实装老街、夜市与老式大澡堂三图巡回，支持 2–4 人手柄同屏开黑。",
-        "en": "60-second hand-inked couch brawler; Slice 6.1 ships Old Street, Night Market, and Old Bathhouse with 2-4 player gamepad play."
+        "zh": "一局 60 秒的手绘美漫同屏乱斗，Slice 6.4 覆盖夜市、澡堂、天台与老街四图，换装开源思源黑体并持续推进素材核权。",
+        "en": "60-second hand-inked couch brawler; Slice 6.4 spans Night Market, Bathhouse, Rooftop, and Old Street with open-source typography and ongoing asset rights cleanup."
       },
       "copy": {
         "short": {
-          "zh": "复古手绘美漫本地多人乱斗，Slice 6.1 集齐老街、夜市与老式大澡堂三张地图及 2–4 人手柄同屏开黑，赛后生成拍立得颁奖卡。",
-          "en": "1930s-cartoon couch brawler: Slice 6.1 brings Old Street, Night Market, and Old Bathhouse plus 2-4 player gamepad play and Polaroid awards."
+          "zh": "复古手绘美漫本地多人乱斗，Slice 6.4 覆盖夜市、澡堂、天台与老街四场实机并换用开源思源黑体，Steam 商业上架暂缓待补齐剩余角色与背景核权。",
+          "en": "1930s-cartoon couch brawler: Slice 6.4 spans four arenas with OFL typography and cleaned UI/prop layers while Steam commercial launch stays on hold pending remaining asset rights."
         },
         "medium": {
-          "zh": "《喜剧派对》Slice 6.1 是一款 12fps 逐帧手绘复古美漫风本地多人格斗游戏，现已集齐港式夜市大排档、老式大澡堂与老街三张地图循环赛，支持 2–4 人手柄即插即玩同屏开黑。场上只有一只不断升温的发烫奖杯，抱久炸飞，最后 15 秒双倍狂欢。澡堂踩肥皂撞飞对手、挥拳驱散蒸汽、木盆扣头盲跑，加上夜市掀桌翻锅与 6 组 Steam 卖点短片，赛后颁发三局总榜拍立得纪念卡。",
-          "en": "Comedy Party Slice 6.1 is a 12fps hand-inked 2D slapstick brawler featuring a full 3-stage tour across Night Market, Old Bathhouse, and Old Street with 2-4 player hot-plug gamepad support. Hold the overheating trophy before it detonates while slipping on bathhouse soap, punching away steam clouds, dodging flipped market tables, and saving bilingual Polaroid tournament cards."
+          "zh": "《喜剧派对》Slice 6.4 是一款 12fps 逐帧手绘复古美漫风本地多人格斗游戏，包含夜市大排档、老式大澡堂、天台晾衣场与老街四张地图，支持 2–4 人手柄同屏开黑。本版将全站 UI 字体替换为开源思源黑体（OFL 1.1），并重绘补齐界面、特效与道具等 150 项素材来源；因角色与部分分层背景仍在补录权属证据，Steam 商业发售维持暂缓状态。",
+          "en": "Comedy Party Slice 6.4 is a 12fps hand-inked 2D slapstick brawler spanning Night Market, Old Bathhouse, Rooftop, and Old Street with 2-4 player hot-plug gamepad play. This build migrates UI typography to OFL Source Han Sans CN and replaces 150 UI, VFX, and prop assets with verifiable procedural sources, while keeping Steam commercial release on hold until remaining character and background rights are fully documented."
         },
         "long": {
-          "zh": "《喜剧派对》Slice 6.1 满血三图版基于 60Hz 固定步长与纯整数确定性判定打造，延续 12fps 逐帧手绘美漫风 6 人同屏乱斗与固定全景镜头。完整三局巡回默认轮换港式夜市大排档、老式大澡堂与老街，大厅可用手柄 Y 键自由切换首图并支持 2–4 人手柄同屏开黑（LB/RB 选座、X 加入退出、断线后电脑无缝补位），前两席同时兼容键盘，开场 15 秒三段教学随时可跳过。老式大澡堂新实装踩肥皂连环滑撞、出拳驱散浓雾蒸汽与顶着木盆盲跑挥拳脱困等损招机关，配夜市掀桌翻锅油渍滑倒与记仇街坊看台；同步完成 6 组 1080p60 Steam 商店卖点短片录制，赛后按实绩颁发最倒霉、最阴险与最佳抢杯王三局总榜拍立得合影。",
-          "en": "Comedy Party Slice 6.1 runs on a 60Hz fixed-step, integer-deterministic combat core with 12fps hand-inked cartoon frames and a locked panoramic camera. Its 3-round Steam Demo tour rotates Hong Kong Night Market, Old Bathhouse, and Old Street with skippable intro lessons and 2-4 player couch gamepad support (LB/RB seat select, X join/leave, Y stage pick, automatic bot fill on disconnect). Old Bathhouse introduces soap-bar chain launches, punch-dispersed steam clouds, and blindfolded wooden-basin scrambles alongside Night Market table flips and grudge-holding bleachers. Backed by 6 captured 1080p60 Steam feature reels and exportable bilingual tournament Polaroid cards."
+          "zh": "《喜剧派对》Slice 6.4 基于 60Hz 固定步长与纯整数确定性判定打造，延续 12fps 逐帧手绘美漫风 6 人同屏乱斗与固定全景镜头。当前本地 Win64 洁净构建已覆盖港式夜市大排档、老式大澡堂、天台晾衣场与老街四张地图，通过 CoreRules 806 项、EditMode 200 项与 PlayMode 67 项测试，并跑通四场各 3,600 步实机回归。本版全面改用 OFL 1.1 开源思源黑体，完成了 B/C/D 类共 150 项界面、地面特效与道具素材的可复现重绘，待核权项由 1,094 项降至 944 项；在剩余角色与分层背景来源证据补齐前，坚持 Steam 暂缓商用。",
+          "en": "Comedy Party Slice 6.4 runs on a 60Hz fixed-step, integer-deterministic combat core with 12fps hand-inked cartoon frames and a locked panoramic camera. The Win64 clean build covers four arenas—Night Market, Old Bathhouse, Rooftop, and Old Street—passing 806 CoreRules, 200 EditMode, and 67 PlayMode tests plus 3,600-step verification per arena. Typography now uses OFL 1.1 Source Han Sans CN, and 150 UI, ground VFX, and prop hashes have been replaced with reproducible original generators (reducing unverified hashes from 1,094 to 944). Commercial Steam release remains paused until the remaining character and layered background provenance is complete."
         }
       },
       "tags": [
         "本地多人",
-        "三图巡回",
-        "老式大澡堂",
+        "四图实机",
+        "开源字体",
         "2-4人手柄",
-        "Slice 6.1"
+        "Slice 6.4"
       ],
       "tagsEn": [
         "Local Multiplayer",
-        "3-Stage Tour",
-        "Bathhouse",
+        "4 Arenas",
+        "OFL Fonts",
         "Gamepad",
-        "Slice 6.1"
+        "Slice 6.4"
       ],
       "controls": {
         "zh": "2–4 人手柄即插即玩（LB/RB 选座、A 跳、X 轻击、B 闪避、Y 重击/扔杯），前两席同步支持键盘",
         "en": "2-4 player gamepads (LB/RB seats, A jump, X strike, B dodge, Y heavy/throw) plus 2-seat keyboard"
       },
-      "tech": "Unity 6000 / 60Hz Deterministic / 3-Stage Steam Demo",
+      "tech": "Unity 6000 / 60Hz Deterministic / 4-Arena Clean Build",
       "covers": {
         "landscape": "assets/covers/comedy-party.jpg",
         "card": "assets/covers/sq/comedy-party.jpg"
       },
       "platforms": [
         {
-          "name": "Steam Demo",
+          "name": "Steam",
           "status": {
-            "zh": "Slice 6.1 满血三图 + 6 组卖点片就绪",
-            "en": "Slice 6.1 3-Stage + 6 Reels Ready"
+            "zh": "暂缓商用（Slice 6.4 核权清理中）",
+            "en": "Commercial Hold (Slice 6.4 Rights Audit)"
           }
         },
         {
           "name": "Windows",
           "status": {
-            "zh": "Slice 6.1 老街/夜市/澡堂 + 手柄版",
-            "en": "Slice 6.1 3-Stage Gamepad Build"
+            "zh": "Slice 6.4 四图洁净本地构建",
+            "en": "Slice 6.4 4-Arena Local Clean Build"
           }
         },
         {
@@ -374,7 +374,7 @@
     {
       "id": "tofu-blade-3d",
       "category": "wave5",
-      "version": "v1.0",
+      "version": "v2.0",
       "releaseBatch": "Wave 8",
       "featured": true,
       "title": {
@@ -382,66 +382,67 @@
         "en": "Tofu Blade 3D"
       },
       "tagline": {
-        "zh": "踩准金色节拍先横切十二刀再竖切十二刀，刀面轻托豆腐滑入清汤，看细如发丝的文思豆腐在青瓷碗中绽放。",
-        "en": "Slice 12 horizontal and 12 vertical cuts on the golden beat, then glide the tofu into warm broth to watch Wensi strands bloom."
+        "zh": "踩准金色节拍横竖二十四刀切出文思豆腐，v2.0 新增超嫩内酯、冰冻硬块、盲切大师三魔鬼关与每日挑战 16 称号图鉴。",
+        "en": "Slice 24 Wensi tofu cuts on the golden beat; v2.0 adds Silken, Frozen, and Blind Master devil stages, daily challenge seeds, and a 16-title codex."
       },
       "copy": {
         "short": {
-          "zh": "微缩御厨风 3D 刀工节奏微游：横竖共二十四刀切出文思豆腐，刀托入汤瞬间开花，结算导出 900×1200 段位证。",
-          "en": "Miniature-kitchen 3D rhythm knife game: make 24 crisp cuts, lift the tofu into celadon broth to bloom, and save a 900x1200 blade certificate."
+          "zh": "微缩御厨风 3D 刀工节奏微游 v2.0：新增超嫩内酯、冰冻硬块与盲切大师三魔鬼关、每日挑战种子、16 称号图鉴与 900×1200 段位纪念证。",
+          "en": "Miniature-kitchen 3D rhythm knife game v2.0: adds 3 devil stages (Silken, Frozen, Blind), daily challenge seed, 16-title codex, and 900x1200 certificate."
         },
         "medium": {
-          "zh": "《刀神切豆腐 3D》把文思豆腐的炫技刀工搬进暖木微缩案台。盯紧底部金色节拍光点，单指快划先完成十二刀横切、再接十二刀竖切，刀面翻平将豆腐稳稳托入青瓷清汤碗，细密豆腐丝随水波向四周绽开。游戏按有效刀数、均匀度、断丝率与开花直径综合评定段位，支持中英双语与 900×1200 御厨刀工段位证同步保存。",
-          "en": "Tofu Blade 3D brings classic Wensi tofu knife work onto a warm miniature cutting board. Follow the golden beat marker with brisk swipes—12 horizontal cuts followed by 12 vertical cuts—then slide the flat blade underneath and lower the block into a celadon broth bowl as fine strands bloom outward. Grades your clean cuts, evenness, breakage, and bloom diameter with a saveable 900x1200 bilingual blade certificate."
+          "zh": "《刀神切豆腐 3D》v2.0 在暖木微缩案台横竖二十四刀开花的基础上，重磅追加超嫩内酯（快拍窄窗）、冰冻硬块（慢拍发力防碎）与盲切大师（三刀后熄灭节拍灯）三道魔鬼关卡，并上线按日期锁定种子的每日挑战、16 格御厨称号图鉴与 900×1200 段位纪念证同步保存。",
+          "en": "Tofu Blade 3D v2.0 expands the classic 24-cut celadon-broth bloom with three devil modes—Silken Tofu (fast narrow window), Frozen Block (heavy slow strikes), and Blind Master (beat guide fades after cut three)—plus a deterministic daily challenge, a 16-title collector codex, and instant 900x1200 certificate export."
         },
         "long": {
-          "zh": "《刀神切豆腐 3D》基于 Three.js 构建纯前端微缩御厨厨房，采用温润木案板、竹席纹理、明清青瓷汤碗与印章式抬头排版，小红书平铺包仅约 250 KB。开局即见金色节拍光标稳定律动，支持触屏手势快划、底部横竖按钮与方向键三种操控方式，完整经历横切十二刀、竖切十二刀、刀面承托入汤、清汤涟漪开花四段体验。系统按有效刀数、刀距均匀度、断丝率与开花直径实时打分，手滑切反只会收获一团缩水断丝，精准落刀则能拿下文思巧手与御厨刀神段位并同步保存 900×1200 宣纸红框段位证，五端包、七张封面与 15 秒 60fps 竖屏片均已通过本地严审。",
-          "en": "Tofu Blade 3D renders a calm miniature imperial kitchen in Three.js with warm timber grain, woven bamboo mats, a celadon soup bowl, and stamp-inspired typography inside a compact ~250 KB flat bundle. From the first frame, a golden beat indicator paces your 12 horizontal and 12 vertical cuts across swipe, on-screen button, or keyboard controls before you scoop the grid onto the blade flat and dip it into steaming broth. Clean timing unfolds a full chrysanthemum bloom while sloppy cuts shrink into broken strands; high scores unlock a 900x1200 Imperial Blade certificate backed by five verified platform builds, seven store covers, and a 15-second 60fps vertical video."
+          "zh": "《刀神切豆腐 3D》v2.0 基于 Three.js 打造微缩御厨厨房，延续手势快划、底部横竖按键与方向键三套操控。除经典文思二十四刀外，左上角图鉴新增超嫩内酯、冰冻硬块（冷蓝冻豆腐视觉切换）与盲切大师三档魔鬼难度，以及每日固定种子的挑战模式；四关各设四档趣味称号共 16 枚自动记录进度，结算同步保存 900×1200 宣纸红框段位纪念证。配齐四端 v2.0 过检包、七张 v2 封面与 -15.1 LUFS 15 秒 60fps 竖屏片。",
+          "en": "Tofu Blade 3D v2.0 builds on its compact Three.js miniature imperial kitchen with swipe, button, and keyboard slicing. Open the top-left codex to switch between Classic Wensi, Silken Tofu, Frozen Block (with frosty visual shift), Blind Master, and a seeded Daily Challenge. Four ranks per mode unlock 16 persistent titles and print onto a saveable 900x1200 parchment certificate, backed by verified v2.0 multi-platform packs, seven updated covers, and a loudness-normalized 15-second 60fps vertical reel."
         }
       },
       "tags": [
         "3D 刀工节奏",
-        "文思豆腐",
-        "微缩厨台",
-        "Wave 8 五端"
+        "v2.0 魔鬼关",
+        "每日挑战",
+        "16 称号图鉴"
       ],
       "tagsEn": [
         "3D Rhythm",
-        "Wensi Tofu",
-        "Miniature Kitchen",
-        "Wave 8"
+        "v2.0 Devil Modes",
+        "Daily Challenge",
+        "16 Titles"
       ],
       "controls": {
-        "zh": "跟着底部金色节拍先横划 12 刀再竖划 12 刀（亦可用横竖按钮或方向键），切完点入汤开花",
-        "en": "Swipe horizontally 12 times then vertically 12 times on the golden beat (or use buttons/arrow keys), then lift into broth"
+        "zh": "跟着节拍先横划 12 刀再竖划 12 刀，点左上角切换 3 个魔鬼关、每日挑战与 16 称号图鉴",
+        "en": "Slice 12 horizontal + 12 vertical cuts on beat; tap top-left to switch devil modes, daily challenge, and 16-title book"
       },
-      "tech": "HTML5 / Three.js MIT / ~250 KB Flat / Bilingual 5-Platform",
+      "tech": "HTML5 / Three.js MIT / v2.0 Daily Seed + 16 Titles",
       "covers": {
         "landscape": "assets/covers/tofu-blade-3d.jpg",
         "card": "assets/covers/sq/tofu-blade-3d.jpg"
       },
       "platforms": [
         {
-          "name": "多平台离线包",
+          "name": "Itch.io",
           "status": {
-            "zh": "v1.0 五端包、7 封面与 15s 60fps 片过检",
-            "en": "v1.0 5-Platform Packs, 7 Covers & 15s Video Verified"
-          }
-        },
-        {
-          "name": "TapTap / 小红书",
-          "status": {
-            "zh": "小红书 12/12 与 TapTap Play 0 退回过检",
-            "en": "XHS 12/12 & TapTap Play 0-Sendback Verified"
-          }
-        },
-        {
-          "name": "Itch.io / Playgama",
-          "status": {
-            "zh": "英文包与实体配置过检就绪",
-            "en": "EN Builds Verified Ready"
+            "zh": "已上线试玩（同步 v2.0）",
+            "en": "Live on Itch.io (v2.0)"
           },
-          "url": "https://hongweilala.itch.io/"
+          "url": "https://hongweilala.itch.io/tofu-blade-3d"
+        },
+        {
+          "name": "Playgama",
+          "status": {
+            "zh": "审核校验中",
+            "en": "In Qualification"
+          },
+          "url": "https://playgama.ai/play/mz326sr74woygv"
+        },
+        {
+          "name": "小红书 / TapTap",
+          "status": {
+            "zh": "v2.0 包与 12/12 门禁过检",
+            "en": "v2.0 Packs Verified"
+          }
         }
       ],
       "updatedAt": "2026-12-27"
@@ -449,7 +450,7 @@
     {
       "id": "curb-king-3d",
       "category": "wave5",
-      "version": "v1.0",
+      "version": "v2.0",
       "releaseBatch": "Wave 8",
       "featured": true,
       "title": {
@@ -457,64 +458,65 @@
         "en": "Curb King 3D"
       },
       "tagline": {
-        "zh": "在梧桐里老楼巷口挑战两厘米极限侧方停车，按住方向盘搓轮倒车，一擦外卖电瓶车立刻响警报惹大爷毒舌。",
-        "en": "Squeeze into a tight neighborhood alley spot within 2 cm of the curb—graze the delivery scooter and trigger its alarm plus Uncle's roast."
+        "zh": "在梧桐里巷口挑战两厘米极限侧方停车，v2.0 新增暴雨夜视、夹缝求生、单把倒库三魔鬼关与每日挑战 16 称号图鉴。",
+        "en": "Parallel park within 2 cm in a tight alley; v2.0 adds Storm Night, Tight Pinch, and Reverse-Only devil modes, daily challenge seeds, and 16 titles."
       },
       "copy": {
         "short": {
-          "zh": "微缩老小区 3D 侧方停车微游：单指按住方向盘配 D/R/P 挡位倒库，2 厘米满分领科二终身免考证，刮蹭招大爷吐槽。",
-          "en": "Miniature-alley 3D parallel parking micro-game: hold-and-drag steering with D/R/P gears, 2 cm curb target, sassy bench spectator, and souvenir license."
+          "zh": "微缩老小区 3D 侧方停车微游 v2.0：新增暴雨夜视、夹缝求生与禁 D 挡单把倒库三魔鬼关、每日挑战、16 称号图鉴与 900×1200 纪念证。",
+          "en": "Miniature-alley 3D parking micro-game v2.0: adds 3 devil modes (Storm Night, Tight Pinch, Reverse-Only), daily seed, 16-title codex, and 900x1200 certificate."
         },
         "medium": {
-          "zh": "《魔鬼侧方停车 3D》把老居民楼巷口最让人手心冒汗的科目二车位做成微缩 3D 场景：左边绿垃圾桶、右边外卖电瓶车，长椅上还坐着摇蒲扇看热闹的银发大爷。开局即见方向盘左右示范、点屏秒接管，按住方向盘拖动转向配合 D/R/P 挡位精准入库，离路牙 2 厘米且车身零偏角可拿 100 分科二终身免考证；一旦擦碰电瓶车，警报狂响外加大爷毒舌点评。",
-          "en": "Curb King 3D turns a nerve-wracking tight street parallel-parking slot into a lively miniature neighborhood diorama—flanked by a green dumpster, a parked delivery scooter, and a palm-fanning uncle watching from the bench. Take over immediately from the live steering demo, drag the wheel with D/R/P gear shifts, and park 2 cm from the curb at zero angle for a 100-point souvenir certificate—or scrape the scooter and hear its alarm alongside Uncle's dry commentary."
+          "zh": "《魔鬼侧方停车 3D》v2.0 在梧桐里两厘米极限入库的基础上，新增暴雨夜视（湿滑转向延迟）、夹缝求生（前后障碍再挤 8 厘米）与单把倒库（禁用 D 前进挡）三道魔鬼考题，配每日固定种子挑战、16 枚车神到保险常客称号图鉴与 900×1200 纪念证同步保存。",
+          "en": "Curb King 3D v2.0 raises the stakes in Wutong Alley with three devil stages—Storm Night (wet steering lag), Tight Pinch (obstacles squeezed 8 cm closer), and Reverse-Only (Drive gear locked out)—alongside a seeded daily challenge, 16 collectible ranks, and instant 900x1200 certificate export."
         },
         "long": {
-          "zh": "《魔鬼侧方停车 3D》用 Three.js 搭出带空调外机、晾衣架、井盖与虚线车位的微缩老社区街景，小红书包约 477 KB。游戏模拟低速转向与刚体碰撞，开场自带方向盘摆动示范且触屏立即可接管；玩家按住方向盘左右拖轮、切换前进/倒车/驻车挡位，根据实时厘米距离与动态倒库口诀把黄色小车停进四角标线。停出 2 厘米完美贴边可同步保存 900×1200 科二终身免考证，擦碰垃圾桶、路牙或外卖电瓶车则会触发对应警报特效、长椅大爷吐槽气泡与针对性回轮纠偏提示，五端发行包、七张封面与 15 秒 60fps 竖屏片均已通过本地严审。",
-          "en": "Curb King 3D builds a charming miniature apartment block in Three.js complete with balconies, AC condensers, manhole covers, and painted curb markings inside a ~477 KB flat build. Featuring low-speed Ackermann-style steering and obstacle detection, the wheel gently demonstrates motion on launch until your first touch claims control. Hold and drag the steering wheel across D, R, and P gears while watching live centimeter clearance to land inside the corner brackets: a 2 cm straight park earns a saveable 900x1200 Curb King certificate, while bumping the dumpster, curb, or scooter triggers alarm halos, benchside quips, and tailored retry tips. Ships with five verified platform packages, seven covers, and a 15-second 60fps vertical reel."
+          "zh": "《魔鬼侧方停车 3D》v2.0 延续微缩老社区街景、刚体刮蹭警报与长椅大爷毒舌点评，在左上角图鉴新增暴雨夜视、夹缝求生与强制禁用前进挡的单把倒库三关，并提供每日固定种子挑战与四关十六枚称号收藏进度。擦碰垃圾桶或外卖电瓶车触发警报与针对性回轮提示，结算同步保存 900×1200 纪念证，全套四端 v2.0 包、七封面与 -15.0 LUFS 15 秒 60fps 竖屏片已过本地严审。",
+          "en": "Curb King 3D v2.0 expands its miniature apartment-block diorama, scooter alarms, and benchside quips with three devil challenges accessible from the top-left codex: Storm Night with wet steering lag, Tight Pinch with narrowed curb margins, and Reverse-Only with Drive disabled. Includes a deterministic daily challenge, 16 persistent titles, saveable 900x1200 souvenir certificates, verified v2.0 platform packages, seven updated covers, and a normalized 15-second 60fps vertical reel."
         }
       },
       "tags": [
         "3D 侧方停车",
-        "微缩小区",
-        "科目二挑战",
-        "Wave 8 五端"
+        "v2.0 魔鬼关",
+        "单把倒库",
+        "16 称号图鉴"
       ],
       "tagsEn": [
         "3D Parking",
-        "Miniature Alley",
-        "Parallel Park",
-        "Wave 8"
+        "v2.0 Devil Modes",
+        "Reverse Only",
+        "16 Titles"
       ],
       "controls": {
-        "zh": "点屏接管，按住底部方向盘左右拖动转向，右侧切换 D 前进 / R 倒车 / P 确认停车",
-        "en": "Tap to take over, hold and drag the steering wheel to move/turn, and shift D / R / P on the right"
+        "zh": "按住方向盘拖动转向配 D/R/P 挡位，点左上角切换 3 个魔鬼关、每日挑战与 16 称号图鉴",
+        "en": "Hold and drag the wheel with D/R/P gears; tap top-left for 3 devil modes, daily challenge, and 16-title book"
       },
-      "tech": "HTML5 / Three.js MIT / ~477 KB Flat / Bilingual 5-Platform",
+      "tech": "HTML5 / Three.js MIT / v2.0 Daily Seed + 16 Titles",
       "covers": {
         "landscape": "assets/covers/curb-king-3d.jpg",
         "card": "assets/covers/sq/curb-king-3d.jpg"
       },
       "platforms": [
         {
-          "name": "多平台离线包",
+          "name": "Playgama",
           "status": {
-            "zh": "v1.0 五端包、7 封面与 15s 60fps 片过检",
-            "en": "v1.0 5-Platform Packs, 7 Covers & 15s Video Verified"
+            "zh": "审核校验中",
+            "en": "In Qualification"
+          },
+          "url": "https://playgama.ai/play/nv7v53mum5ihfw"
+        },
+        {
+          "name": "小红书 / TapTap",
+          "status": {
+            "zh": "v2.0 包与 12/12 门禁过检",
+            "en": "v2.0 Packs Verified"
           }
         },
         {
-          "name": "TapTap / 小红书",
+          "name": "Itch.io",
           "status": {
-            "zh": "小红书 12/12 与 TapTap Play 0 退回过检",
-            "en": "XHS 12/12 & TapTap Play 0-Sendback Verified"
-          }
-        },
-        {
-          "name": "Itch.io / Playgama",
-          "status": {
-            "zh": "英文包与实体配置过检就绪",
-            "en": "EN Builds Verified Ready"
+            "zh": "v2.0 英文包过检就绪",
+            "en": "v2.0 EN Build Ready"
           },
           "url": "https://hongweilala.itch.io/"
         }
@@ -899,7 +901,7 @@
     {
       "id": "basin-dive-3d",
       "category": "wave5",
-      "version": "v1.0",
+      "version": "v2.0",
       "releaseBatch": "Wave 8",
       "featured": true,
       "title": {
@@ -907,59 +909,66 @@
         "en": "Basin Dive 3D"
       },
       "tagline": {
-        "zh": "把扣着空气的大脸盆死命按进浴池深处，稳住手心别漏气，松手瞬间直冲房顶撞响吊灯。",
-        "en": "Shove an air-trapped washbasin deep underwater without tipping—then let go and rocket straight into the ceiling lamp."
+        "zh": "把倒扣大脸盆按进浴池深水再松手冲天撞吊灯，v2.0 新增热池暗涌、泡泡滑手、逆转潮汐三魔鬼关与每日挑战 16 称号图鉴。",
+        "en": "Shove an air-trapped basin deep underwater and launch to the ceiling; v2.0 adds Riptide, Soapy, and Tide-Flip devil stages, daily challenge seeds, and 16 titles."
       },
       "copy": {
         "short": {
-          "zh": "3D 浴池浮力物理微游：按住倒扣大脸盆对抗暗流潜到底部，手一滑就漏气翻盆，松手弹飞撞顶集章。",
-          "en": "3D bathhouse buoyancy micro-game: hold a washbasin down against undercurrents, fight tilt leaks, and launch to the ceiling."
+          "zh": "3D 浴池浮力物理微游 v2.0：新增热池暗涌、泡泡滑手、逆转潮汐三魔鬼关、每日挑战种子、16 称号图鉴与 900×1200 浴场手牌纪念证。",
+          "en": "3D bathhouse buoyancy micro-game v2.0: adds 3 devil modes (Riptide, Soapy, Tide-Flip), daily challenge seed, 16-title codex, and 900x1200 result card."
         },
         "medium": {
-          "zh": "《深按大脸盆 3D》还原童年泡澡把大脸盆倒扣按进水底再松手弹飞的爽感。按住屏幕发力下压，左右微调抵消 100 组水下暗流稳住盆底气室，一旦歪斜就会咕嘟漏气失衡；憋到极深再松手，浮力瞬间把脸盆弹射出水面一路撞响天花板吊灯，结算可保存浴场手牌并解锁多款皮肤与集章图鉴。",
-          "en": "Basin Dive 3D turns the classic childhood bathhouse trick into a tactile Three.js buoyancy challenge. Hold to push an upside-down basin deep into the tiled pool while balancing against shifting undercurrents so trapped air stays sealed; release at peak depth to blast out of the water, ring the ceiling lamp, collect bathhouse stamps, and export a snapshot card."
+          "zh": "《深按大脸盆 3D》v2.0 在童年泡澡按盆弹飞的手感之上，新增热池暗涌（深水急流）、泡泡滑手（起泡阻尼减半）与逆转潮汐（每两秒暗流反向）三道魔鬼关卡，上线每日固定种子挑战、16 格浴场称号图鉴与 900×1200 战绩手牌同步保存。",
+          "en": "Basin Dive 3D v2.0 builds on its tactile Three.js buoyancy launch with three devil stages—Riptide (stronger currents with depth), Soapy (half damping in foam), and Tide-Flip (current reverses every 2 seconds)—plus a seeded daily challenge, 16 bathhouse titles, and instant 900x1200 result card export."
         },
         "long": {
-          "zh": "《深按大脸盆 3D》基于 Three.js r160 实时渲染瓷砖浴池水波、焦散反光、气泡气室液位与贴合手部动作，单文件离线包仅约 130 KB。玩家按住屏幕把倒扣塑料大脸盆一步步压进深水区，同时左右压平衡抵抗暗流扰动：歪得太猛就会侧面咕嘟漏气前功尽弃，稳稳压进深水再一把松手，脸盆借着强大浮力破水冲天、直撞 6 米多高的浴场吊灯。除核心下压弹飞循环外，游戏内置浴场集章图鉴、多款脸盆皮肤切换与 900×1200 高清战绩手牌导出，并配齐 7 张多尺寸商店封面、15 秒 60fps 竖屏宣传片，以及小红书、TapTap、Itch 与 Playgama 英文四端离线包。",
-          "en": "Basin Dive 3D pairs a compact ~130 KB Three.js r160 WebGL scene with crisp tiled-pool caustics, live air-pocket physics, and reactive hand motion. Press and hold to force an inverted washbasin deeper while counter-balancing subtle undercurrents: tip too far and air escapes in bubbly bursts, hold steady and release at depth to launch sky-high and smash the bathhouse ceiling lamp. Complete with bathhouse stamp collection, unlockable basin skins, exportable 900x1200 portrait result cards, 7 multi-size store covers, a 15-second 60fps vertical showcase video, and verified packages for TapTap, Itch, Playgama English, and mobile web."
+          "zh": "《深按大脸盆 3D》v2.0 基于 Three.js r160 实时渲染瓷砖浴池水波、焦散反光与盆底气室液位。玩家点开左上角图鉴即可在经典澡堂之外挑战热池暗涌、泡泡滑手与逆转潮汐三大魔鬼关，或参与每日固定种子挑战；四关十六档称号自动点亮收藏，结算同步导出 900×1200 浴场手牌纪念证，全套配齐四端 v2.0 过检包、七张 v2 封面与 -15.0 LUFS 15 秒 60fps 竖屏宣传片。",
+          "en": "Basin Dive 3D v2.0 renders tiled-pool caustics, live air-pocket balance, and snappy launch physics in Three.js r160. Open the top-left codex to take on Riptide, Soapy, Tide-Flip, or the deterministic Daily Challenge, unlocking 16 persistent bathhouse titles across all four modes. Exports a 900x1200 bathhouse locker-tag certificate and ships with verified v2.0 platform builds, seven updated covers, and a normalized 15-second 60fps vertical reel."
         }
       },
       "tags": [
         "3D 浮力物理",
-        "解压弹射",
-        "浴场集章",
-        "Wave 8 四端"
+        "v2.0 魔鬼关",
+        "每日挑战",
+        "16 称号图鉴"
       ],
       "tagsEn": [
         "3D Buoyancy",
-        "Physics Launch",
-        "Bathhouse",
-        "Wave 8"
+        "v2.0 Devil Modes",
+        "Daily Challenge",
+        "16 Titles"
       ],
       "controls": {
-        "zh": "按住屏幕把大脸盆压入深水，左右滑动稳住平衡防漏气，松手瞬间弹飞撞灯",
-        "en": "Press and hold to push the basin deep, drag horizontally to balance air seal, release to launch"
+        "zh": "按住屏幕把大脸盆压入深水并左右稳住平衡，点左上角切换 3 个魔鬼关、每日挑战与 16 称号图鉴",
+        "en": "Hold to push the basin deep and drag to balance; tap top-left for 3 devil modes, daily challenge, and 16-title book"
       },
-      "tech": "HTML5 / Three.js r160 / ~130 KB Single-File / Bilingual",
+      "tech": "HTML5 / Three.js r160 / v2.0 Daily Seed + 16 Titles",
       "covers": {
         "landscape": "assets/covers/basin-dive-3d.jpg",
         "card": "assets/covers/sq/basin-dive-3d.jpg"
       },
       "platforms": [
         {
+          "name": "Itch.io",
+          "status": {
+            "zh": "已上线试玩（同步 v2.0）",
+            "en": "Live on Itch.io (v2.0)"
+          },
+          "url": "https://hongweilala.itch.io/basin-dive-3d"
+        },
+        {
           "name": "小红书小工具",
           "status": {
-            "zh": "v1.0.0 审核中",
-            "en": "v1.0.0 In Review"
+            "zh": "审核中（v2.0 就绪待解锁）",
+            "en": "In Review (v2.0 Ready)"
           }
         },
         {
-          "name": "TapTap / Playgama / Itch",
+          "name": "TapTap / Playgama",
           "status": {
-            "zh": "四端包与 7 封面 15s 片就绪",
-            "en": "4-Platform Packs & Media Ready"
-          },
-          "url": "https://hongweilala.itch.io/"
+            "zh": "v2.0 包与 12/12 门禁过检",
+            "en": "v2.0 Packs Verified"
+          }
         }
       ],
       "updatedAt": "2026-12-27"
