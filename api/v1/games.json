@@ -2283,7 +2283,7 @@
     {
       "id": "doodle-plush",
       "category": "h5",
-      "version": "V2.2",
+      "version": "v5.0",
       "releaseBatch": "Classic H5",
       "featured": false,
       "title": {
@@ -2291,13 +2291,13 @@
         "en": "Doodle Plush"
       },
       "tagline": {
-        "zh": "随手涂几笔抽象草图，瞬间自动充棉缝线变成软乎乎的 3D 质感毛绒玩偶还能捏着玩。",
-        "en": "Sketch any goofy doodle and watch it inflate into a stitched, squeezable plushie toy."
+        "zh": "随手涂几笔抽象草图，一键缝线充棉变成软弹 3D 毛绒玩偶随手捏抛。v5.0 旗舰版升级绒布针脚光照、4 种创作模式、每日主题种子与 16 称号出厂证。",
+        "en": "Sketch any doodle and inflate it into a squishy stitched 3D plushie you can poke and toss. v5.0 Flagship adds fleece shading, 4 modes, daily prompts, and 16 titles."
       },
       "copy": {
         "short": {
-          "zh": "随手涂鸦一键充棉变软萌毛绒玩偶，支持戳捏互动与拍照留念，Playgama 与 Itch 已上线。",
-          "en": "Draw anything and turn it into a squishy stitched plush toy you can poke, bounce, and collect."
+          "zh": "手绘毛绒工坊 v5.0：涂鸦一键缝制充棉成 3D 软弹玩偶，新增 4 模式、每日种子、16 称号与定制出厂纪念证。",
+          "en": "Doodle Plush Workshop v5.0: turn sketches into bouncy stitched 3D plushies with 4 modes, daily seeds, 16 titles, and factory certificates."
         },
         "medium": {
           "zh": "《涂鸦变玩偶》V2.2 是一款治愈系创意手工微游。在画布上随手勾勒轮廓、点上豆豆眼与贴布配饰，点一下「缝制充棉」，你的抽象涂鸦就会立刻鼓成毛茸茸的布艺玩偶，戳它还会软弹摇晃发出俏皮音效。现已上线 Playgama 与 Itch.io。",
@@ -3168,7 +3168,7 @@
     {
       "id": "ice-slice-run",
       "category": "h5",
-      "version": "V2.2",
+      "version": "v5.0",
       "releaseBatch": "Classic H5",
       "featured": false,
       "title": {
@@ -3176,13 +3176,13 @@
         "en": "Ice Slice Run"
       },
       "tagline": {
-        "zh": "操控一块不断融化缩小的冰块在炙热厨房里极限走位，擦边反击回冰量冲出重围。",
-        "en": "Weave a melting ice cube through a blistering kitchen—graze hazards for risky chill refills to survive."
+        "zh": "操控正在融化的方冰切开挡路障碍冲进汽水杯，极限擦边触发清冽冰雾回血。v5.0 旗舰版保留实切几何引擎并升级折射霜光、4 模式、每日种子与 16 称号。",
+        "en": "Slice through kitchen hazards as a melting ice cube and graze danger for cooling refills. v5.0 Flagship upgrades refractive frost visuals, 4 modes, daily seeds, and 16 titles."
       },
       "copy": {
         "short": {
-          "zh": "不断融化的小冰块厨房极限躲避微游，极限擦边可回冰反击，Itch 已上线。",
-          "en": "Fast arcade survival as a melting ice cube dodging kitchen heat with high-risk graze refills, live on Itch.io."
+          "zh": "厨房切冰生存微游 v5.0：保留凸多边形实切手感与极限擦边回冰，新增 4 挑战模式、UTC 每日种子、16 称号与速冻纪念证。",
+          "en": "Melting ice-cube arcade slice run v5.0: convex slicing physics, graze refills, 4 challenge modes, daily seeds, 16 titles, and souvenir certificates."
         },
         "medium": {
           "zh": "《熔冰大逃亡》V2.2 是一款手感凌厉的厨房生存微游。你的角色是一块时时刻刻都在缩水融化的方冰，必须在滚烫铁板、飞刀与热浪之间穿梭求生；紧贴危险边缘擦过可触发冰雾回血，越玩越上头，已在 Itch.io 上线。",
@@ -3224,10 +3224,10 @@
           "url": "https://hongweilala.itch.io/ice-slice-run"
         },
         {
-          "name": "TapTap / Playgama",
+          "name": "TapTap / Playgama / 小红书",
           "status": {
-            "zh": "V2.2 专包就绪",
-            "en": "V2.2 Builds Ready"
+            "zh": "v5.0 四端旗舰包就绪",
+            "en": "v5.0 Flagship Builds Ready"
           }
         }
       ],
@@ -3236,7 +3236,7 @@
     {
       "id": "orbit-drop",
       "category": "h5",
-      "version": "V2.4",
+      "version": "v5.0",
       "releaseBatch": "Wave 8",
       "featured": true,
       "title": {
@@ -3244,13 +3244,13 @@
         "en": "Orbit Drop"
       },
       "tagline": {
-        "zh": "400 公里近地轨道一滴定胜负，V2.4 锁死原版物理手感，扩充至 40 种折纸喜剧落点与洗牌防重图鉴。",
-        "en": "Drop an eye drop from 400 km orbit; V2.4 keeps original physics while expanding to 40 origami landing gags with shuffle-bag variety."
+        "zh": "从 400 公里近地轨道一滴定胜负，完整继承原版风场物理与 40 套折纸喜剧落点洗牌图鉴。v5.0 旗舰版升级手工纸纹光影、4 模式、每日种子与 16 称号。",
+        "en": "Drop an eye drop from 400 km orbit with locked crosswind physics and 40 origami landing gags. v5.0 Flagship adds paper-grain lighting, 4 modes, daily seeds, and 16 titles."
       },
       "copy": {
         "short": {
-          "zh": "400 公里太空滴眼药水 V2.4 四十种落点版：10 档距离扩至 40 套折纸特写与四档稀有度图鉴，防连重洗牌。",
-          "en": "400 km orbital eye-drop comedy V2.4: 40 bespoke origami landing animations across 4 rarity tiers with anti-repeat shuffle bags."
+          "zh": "400 公里太空滴眼药水 v5.0：完整保留 40 套折纸特写与四档稀有度防重洗牌图鉴，新增 4 模式、每日种子、16 称号与落点纪念证。",
+          "en": "400 km orbital eye-drop comedy v5.0: 40 origami landing animations across 4 rarity tiers, shuffle-bag album, 4 modes, daily seeds, and stamped certificates."
         },
         "medium": {
           "zh": "《天降眼药水》V2.4 在完全锁死 V2.3 原版风场物理的前提下，把随机落点池由 10 种暴增至 40 种高反差折纸特写动画，均匀分布普通、稀有、史诗、离谱四档稀有度。内置按距离圈隔离的洗牌袋彻底防连重，40 格分组收集册自动迁移旧版存档，结算导出 900×1200 带稀有度圆章的成绩单。",
@@ -3265,13 +3265,13 @@
         "折纸拼贴",
         "40 种落点",
         "洗牌防重",
-        "V2.4"
+        "v5.0"
       ],
       "tagsEn": [
         "Paper Collage",
         "40 Outcomes",
         "Shuffle Bag",
-        "V2.4"
+        "v5.0"
       ],
       "controls": {
         "zh": "看准风向与晃动时机，单击滴落眼药水解锁 40 种折纸特写",
@@ -3286,16 +3286,16 @@
         {
           "name": "Itch.io",
           "status": {
-            "zh": "已上线（V2.4 英文包就绪）",
-            "en": "Live on Itch.io (V2.4 Ready)"
+            "zh": "已上线（v5.0 旗舰包就绪）",
+            "en": "Live on Itch.io (v5.0 Ready)"
           },
           "url": "https://hongweilala.itch.io/orbit-drop"
         },
         {
           "name": "小红书 / TapTap / Playgama",
           "status": {
-            "zh": "V2.4 四端包就绪（小红书推审中）",
-            "en": "V2.4 4-Track Ready"
+            "zh": "v5.0 四端旗舰包就绪",
+            "en": "v5.0 Flagship Builds Ready"
           }
         }
       ],
@@ -3372,7 +3372,7 @@
     {
       "id": "bubble-zero",
       "category": "h5",
-      "version": "V2.1",
+      "version": "v5.0",
       "releaseBatch": "Classic H5",
       "featured": false,
       "title": {
@@ -3380,13 +3380,13 @@
         "en": "Bubble Zero"
       },
       "tagline": {
-        "zh": "手机钢化膜刚贴上全是气泡和灰尘，抄起刮卡逐个挤平推到边角，做到零气泡零白边。",
-        "en": "Squeegee trapped air bubbles and dust off fresh phone screen protectors until the glass sits crystal clear."
+        "zh": "擦净屏幕油污灰尘、稳落钢化膜，用刮卡把每颗彩虹牛顿环气泡挤净归零。v5.0 旗舰版升级防静电台面质感、增量擦屏、4 模式、每日种子与 16 称号。",
+        "en": "Clean smudges, drop tempered glass, and squeegee every iridescent air bubble off the bezel. v5.0 Flagship adds ESD bench polish, 4 modes, daily seeds, and 16 titles."
       },
       "copy": {
         "short": {
-          "zh": "把手机贴膜挤气泡做成强迫症解压挑战，刮平零气泡完美收官，Itch 已上线。",
-          "en": "Satisfying screen-protector squeegee game: chase every trapped air bubble off the edge, live on Itch.io."
+          "zh": "强迫症贴膜大师 v5.0：擦油除尘、精准落膜与彩虹牛顿环气泡刮卡物理，新增 4 模式、每日种子、16 称号与贴膜质检证。",
+          "en": "Bubble Zero v5.0: wipe smudges, align glass, and squeegee Newton-ring bubbles with 4 modes, daily seeds, 16 titles, and inspection certificates."
         },
         "medium": {
           "zh": "《强迫症贴膜大师》V2.1 专治看到手机膜气泡就浑身难受的玩家。拿起小刮卡顺着玻璃面把大大小小的顽固气泡一步步赶出边框，注意避开藏在底下的小灰尘颗粒，刮成零气泡镜面透亮那一刻无比解压，已在 Itch.io 上线。",
@@ -3428,10 +3428,10 @@
           "url": "https://hongweilala.itch.io/bubble-zero"
         },
         {
-          "name": "TapTap / Playgama",
+          "name": "TapTap / Playgama / 小红书",
           "status": {
-            "zh": "V2.1 专包就绪",
-            "en": "V2.1 Builds Ready"
+            "zh": "v5.0 四端旗舰包就绪",
+            "en": "v5.0 Flagship Builds Ready"
           }
         }
       ],
@@ -3440,7 +3440,7 @@
     {
       "id": "claw-rush",
       "category": "h5",
-      "version": "V2.1",
+      "version": "v5.0",
       "releaseBatch": "Classic H5",
       "featured": false,
       "title": {
@@ -3448,13 +3448,13 @@
         "en": "Claw Rush"
       },
       "tagline": {
-        "zh": "告别软绵绵坑币爪！快节奏街头抓娃娃冲分赛，连抓稀有潮玩摆满展示柜。",
-        "en": "Fast-paced street arcade claw machine with snappy grip physics, combo drops, and rare plush shelves."
+        "zh": "完整保留 8 只原创手绘玩偶与拍机台甩爪物理，连抓稀有潮玩塞满展示柜。v5.0 旗舰版升级多层街机合成音效、4 模式、每日种子与 16 称号。",
+        "en": "Preserves all 8 original hand-painted plushies with snappy pendulum claw physics and cabinet bumps. v5.0 Flagship adds Web Audio arcade synth, 4 modes, daily seeds, and 16 titles."
       },
       "copy": {
         "short": {
-          "zh": "快节奏物理抓娃娃冲分微游，抓手实在、连抓暴击，已在 Itch.io 双模式合集上线。",
-          "en": "Snappy arcade claw-machine rush with responsive grip physics and rare prize combos, live on Itch.io."
+          "zh": "街头抓娃娃 v5.0：无损继承 8 只原创手绘玩偶与双抓摆爪物理，新增 4 模式、每日种子、16 称号与抓爪纪念证。",
+          "en": "Claw Rush v5.0: 8 original hand-painted plushies, honest pendulum grip physics, 4 modes, daily seeds, 16 titles, and arcade certificates."
         },
         "medium": {
           "zh": "《街头抓娃娃》V2.1 去掉了现实机器里气人的松爪套路，改造成节奏明快的限时冲分抓捕挑战。瞄准娃娃重心果断落爪、借甩爪技巧顺势带出稀有金色盲盒，在倒计时内把展示柜塞满，现已收录于 Itch.io 双模式抓爪合集。",
@@ -3496,10 +3496,10 @@
           "url": "https://hongweilala.itch.io/dual-mode-claw-bundle"
         },
         {
-          "name": "TapTap / Playgama",
+          "name": "TapTap / Playgama / 小红书",
           "status": {
-            "zh": "V2.1 专包就绪",
-            "en": "V2.1 Builds Ready"
+            "zh": "v5.0 四端旗舰包就绪",
+            "en": "v5.0 Flagship Builds Ready"
           }
         }
       ],
