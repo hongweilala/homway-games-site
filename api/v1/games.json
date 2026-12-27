@@ -238,7 +238,7 @@
     {
       "id": "pocket-tank",
       "category": "desktop-pet",
-      "version": "v1.3",
+      "version": "v1.4.1",
       "releaseBatch": "Wave 8",
       "featured": true,
       "title": {
@@ -246,8 +246,8 @@
         "en": "PocketTank"
       },
       "tagline": {
-        "zh": "贴在 Windows 任务栏上方的复古像素鱼缸，v1.3 新增 25 分钟静音番茄钟、发光奇珍掉落与跨宠同放烟花联动。",
-        "en": "Click-through pixel aquarium above your taskbar; v1.3 adds 25-min silent Pomodoro, glowing loot, and synced fireworks with DeskAntFarm."
+        "zh": "贴在 Windows 任务栏上方的复古像素鱼缸，v1.4.1 原创重制桃耳章鱼与银叶海龙、升级深青扁平工具栏并内嵌完整溯源协议，双开 CPU 低于 0.9%。",
+        "en": "Click-through pixel aquarium above your taskbar; v1.4.1 refines original pixel sprites with a flat dark-teal toolbar and DeskAntFarm Pomodoro sync under 0.9% CPU."
       },
       "copy": {
         "short": {
@@ -267,13 +267,13 @@
         "桌面宠物",
         "番茄钟联动",
         "跨窗烟花",
-        "v1.3"
+        "v1.4.1"
       ],
       "tagsEn": [
         "Desktop Pet",
         "Pomodoro Link",
         "Dual Fireworks",
-        "v1.3"
+        "v1.4.1"
       ],
       "controls": {
         "zh": "默认鼠标穿透，右键托盘首项开 25 分钟静音专注，Ctrl+Alt+H 老板键秒隐",
@@ -296,8 +296,8 @@
         {
           "name": "Windows",
           "status": {
-            "zh": "v1.3 试玩/专业/合集包就绪",
-            "en": "v1.3 Demo/Pro/Bundle Ready"
+            "zh": "v1.4.1 精修试玩/专业/合集包就绪",
+            "en": "v1.4.1 Refined Demo/Pro/Bundle Ready"
           }
         }
       ],
@@ -306,7 +306,7 @@
     {
       "id": "desk-ant-farm",
       "category": "desktop-pet",
-      "version": "v1.3",
+      "version": "v1.4.1",
       "releaseBatch": "Wave 8",
       "featured": true,
       "title": {
@@ -314,8 +314,8 @@
         "en": "DeskAntFarm"
       },
       "tagline": {
-        "zh": "贴在屏幕边缘的侧剖面微蚁巢，v1.3 新增 25 分钟番茄钟金蛋孵化、与微鱼缸跨窗烟花联动与蓝光采晶加速运粮。",
-        "en": "Edge-docked side-view ant colony; v1.3 adds 25-min Pomodoro egg hatching, synced fireworks with PocketTank, and crystal foraging."
+        "zh": "贴在屏幕边缘的侧剖面微蚁巢，v1.4.1 原创重制琥珀晶洞、金卵与蚁后全套像素帧并内嵌完整溯源协议，零自启、双开 CPU 低于 0.9%。",
+        "en": "Edge-docked side-view ant colony; v1.4.1 refines original amber geode, golden egg, and ant queen sprites with PocketTank Pomodoro sync under 0.9% dual CPU."
       },
       "copy": {
         "short": {
@@ -335,13 +335,13 @@
         "桌面宠物",
         "番茄钟联动",
         "跨窗烟花",
-        "v1.3"
+        "v1.4.1"
       ],
       "tagsEn": [
         "Desktop Pet",
         "Pomodoro Link",
         "Dual Fireworks",
-        "v1.3"
+        "v1.4.1"
       ],
       "controls": {
         "zh": "默认鼠标穿透，右键托盘首项开 25 分钟静音专注，Ctrl+Alt+A 老板键秒隐",
@@ -364,8 +364,8 @@
         {
           "name": "Windows",
           "status": {
-            "zh": "v1.3 试玩/专业/合集包就绪",
-            "en": "v1.3 Demo/Pro/Bundle Ready"
+            "zh": "v1.4.1 精修试玩/专业/合集包就绪",
+            "en": "v1.4.1 Refined Demo/Pro/Bundle Ready"
           }
         }
       ],
@@ -374,7 +374,7 @@
     {
       "id": "tofu-blade-3d",
       "category": "wave5",
-      "version": "v2.0",
+      "version": "v3.0",
       "releaseBatch": "Wave 8",
       "featured": true,
       "title": {
@@ -382,13 +382,13 @@
         "en": "Tofu Blade 3D"
       },
       "tagline": {
-        "zh": "踩准金色节拍横竖二十四刀切出文思豆腐，v2.0 新增超嫩内酯、冰冻硬块、盲切大师三魔鬼关与每日挑战 16 称号图鉴。",
-        "en": "Slice 24 Wensi tofu cuts on the golden beat; v2.0 adds Silken, Frozen, and Blind Master devil stages, daily challenge seeds, and a 16-title codex."
+        "zh": "踩准金色节拍横竖二十四刀切出文思豆腐，v3.0 旗舰版重制微缩御厨台面、锤纹精钢菜刀、高汤微距慢动作与纯 Web Audio 切豆腐拟真音。",
+        "en": "Slice 24 Wensi tofu cuts on the golden beat; v3.0 Flagship rebuilds the imperial kitchen diorama with forged steel blades, macro broth bloom, and layered Web Audio foley."
       },
       "copy": {
         "short": {
-          "zh": "微缩御厨风 3D 刀工节奏微游 v2.0：新增超嫩内酯、冰冻硬块与盲切大师三魔鬼关、每日挑战种子、16 称号图鉴与 900×1200 段位纪念证。",
-          "en": "Miniature-kitchen 3D rhythm knife game v2.0: adds 3 devil stages (Silken, Frozen, Blind), daily challenge seed, 16-title codex, and 900x1200 certificate."
+          "zh": "微缩御厨风 3D 刀工节奏旗舰版 v3.0：实木年轮砧板与锤纹菜刀跨代重制，含 1.2s 开场运镜首触跳过、1 步零文字刀轨引导、三魔鬼关、每日种子与 16 称号图鉴。",
+          "en": "Miniature-kitchen 3D rhythm knife game v3.0 Flagship: forged steel knife & woodblock craft, 1.2s skippable intro, zero-text guide, 3 devil stages, daily seed, and 16 titles."
         },
         "medium": {
           "zh": "《刀神切豆腐 3D》v2.0 在暖木微缩案台横竖二十四刀开花的基础上，重磅追加超嫩内酯（快拍窄窗）、冰冻硬块（慢拍发力防碎）与盲切大师（三刀后熄灭节拍灯）三道魔鬼关卡，并上线按日期锁定种子的每日挑战、16 格御厨称号图鉴与 900×1200 段位纪念证同步保存。",
@@ -450,7 +450,7 @@
     {
       "id": "curb-king-3d",
       "category": "wave5",
-      "version": "v2.0",
+      "version": "v3.0",
       "releaseBatch": "Wave 8",
       "featured": true,
       "title": {
@@ -458,8 +458,8 @@
         "en": "Curb King 3D"
       },
       "tagline": {
-        "zh": "在梧桐里巷口挑战两厘米极限侧方停车，v2.0 新增暴雨夜视、夹缝求生、单把倒库三魔鬼关与每日挑战 16 称号图鉴。",
-        "en": "Parallel park within 2 cm in a tight alley; v2.0 adds Storm Night, Tight Pinch, and Reverse-Only devil modes, daily challenge seeds, and 16 titles."
+        "zh": "在梧桐里巷口挑战两厘米极限侧方停车，v3.0 旗舰版升级雨夜湿地反光、暖光商铺与 3 步驾校微引导，保留暴雨夜视、夹缝求生、单把倒库三魔鬼关与每日挑战 16 称号图鉴。",
+        "en": "Parallel park within 2 cm in a tight alley; v3.0 Flagship adds rain-slick asphalt, glowing shops, 3-step guide, plus Storm Night, Tight Pinch, and Reverse-Only devil modes, daily challenge seeds, and 16 titles."
       },
       "copy": {
         "short": {
@@ -901,7 +901,7 @@
     {
       "id": "basin-dive-3d",
       "category": "wave5",
-      "version": "v2.0",
+      "version": "v3.0",
       "releaseBatch": "Wave 8",
       "featured": true,
       "title": {
@@ -909,13 +909,13 @@
         "en": "Basin Dive 3D"
       },
       "tagline": {
-        "zh": "把倒扣大脸盆按进浴池深水再松手冲天撞吊灯，v2.0 新增热池暗涌、泡泡滑手、逆转潮汐三魔鬼关与每日挑战 16 称号图鉴。",
-        "en": "Shove an air-trapped basin deep underwater and launch to the ceiling; v2.0 adds Riptide, Soapy, and Tide-Flip devil stages, daily challenge seeds, and 16 titles."
+        "zh": "把倒扣大脸盆按进浴池深水再松手冲天撞吊灯，v3.0 旗舰版升级釉面瓷砖与双层水下焦散、三类澡堂突发干扰物与纯 Web Audio 压水心跳音效。",
+        "en": "Shove an air-trapped basin deep underwater and launch to the ceiling; v3.0 Flagship upgrades tiled caustics, bathhouse hazards, 2-step skippable guide, and Web Audio foley."
       },
       "copy": {
         "short": {
-          "zh": "3D 浴池浮力物理微游 v2.0：新增热池暗涌、泡泡滑手、逆转潮汐三魔鬼关、每日挑战种子、16 称号图鉴与 900×1200 浴场手牌纪念证。",
-          "en": "3D bathhouse buoyancy micro-game v2.0: adds 3 devil modes (Riptide, Soapy, Tide-Flip), daily challenge seed, 16-title codex, and 900x1200 result card."
+          "zh": "3D 浴池浮力物理旗舰版 v3.0：满画幅瓷砖与双层水下焦散、半透明厚壁脸盆、三类澡堂突发干扰、2 步可跳过视觉引导与 16 称号手牌纪念证。",
+          "en": "3D bathhouse buoyancy flagship v3.0: dual-layer caustics, thick-wall translucent basin, 3 bathhouse hazards, 2-step skippable guide, daily seed, and 16 titles."
         },
         "medium": {
           "zh": "《深按大脸盆 3D》v2.0 在童年泡澡按盆弹飞的手感之上，新增热池暗涌（深水急流）、泡泡滑手（起泡阻尼减半）与逆转潮汐（每两秒暗流反向）三道魔鬼关卡，上线每日固定种子挑战、16 格浴场称号图鉴与 900×1200 战绩手牌同步保存。",
