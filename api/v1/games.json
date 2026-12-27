@@ -1857,7 +1857,7 @@
     {
       "id": "split-second-umpire",
       "category": "wave5",
-      "version": "V1",
+      "version": "v3.0",
       "releaseBatch": "Wave 5",
       "featured": false,
       "title": {
@@ -1865,13 +1865,13 @@
         "en": "Split-Second Umpire"
       },
       "tagline": {
-        "zh": "站上本垒当棒球主裁，在魔球擦边闪过的 0.1 秒内秒判好坏球，看红蓝主帅当场炸毛还是鹰眼打脸。",
-        "en": "Stand behind home plate and call strikes or balls in a split second before Hawk-Eye proves you right—or sets the managers off."
+        "zh": "站上夜场四柱灯塔本垒席，在魔球擦边闪过的 0.1 秒内秒判好坏球。v3.0 旗舰版升级双色草皮红土景深、电影级毫秒 VAR 激光回放与暴走主帅演出，新增 4 模式与每日种子。",
+        "en": "Step behind home plate under stadium floodlights to call blazing pitches in a heartbeat. v3.0 Flagship adds VAR laser replay, fuming coaches, 4 modes, daily seeds, and 16 titles."
       },
       "copy": {
         "short": {
-          "zh": "0.1 秒本垒判好坏球，六种魔球路线叠加鹰眼回放与红蓝主帅暴走表情。",
-          "en": "Split-second baseball strike-zone calls with 6 wild pitch types, instant Hawk-Eye replay, and fuming managers."
+          "zh": "夜场棒球主裁瞬判 v3.0：四柱聚光灯塔与红土球场纵深、毫秒级 VAR 激光回放标尺、暴走教练，新增 4 模式、每日种子与 16 称号。",
+          "en": "Night-stadium umpire arcade v3.0: blazing pitch trails, VAR laser replay, furious managers, 4 modes, daily seeds, 16 titles, and umpire certificates."
         },
         "medium": {
           "zh": "《0.1秒魔球主裁》把棒球本垒裁判的极限眼力做成赛璐璐动画风瞬判微游。直球、滑球、曲球、指叉球等六种魔球高速袭来，你必须在进垒瞬间秒拍「好球」或「坏球」；紧接着鹰眼轨迹立刻切片复核，判准全场欢呼，错判红蓝两位主帅当场冲出来暴走抗议。打满全场解锁十种搞笑裁判称号。",
@@ -1915,8 +1915,8 @@
         {
           "name": "TapTap / Playgama / 抖音",
           "status": {
-            "zh": "四轨本地包就绪",
-            "en": "4-Track Builds Ready"
+            "zh": "v3.0 四端旗舰包就绪",
+            "en": "v3.0 Flagship Builds Ready"
           }
         }
       ],
@@ -2076,7 +2076,7 @@
     {
       "id": "nonstick-wok",
       "category": "h5",
-      "version": "V4",
+      "version": "v5.0",
       "releaseBatch": "Flagship H5",
       "featured": true,
       "title": {
@@ -2084,13 +2084,13 @@
         "en": "Nonstick Wok"
       },
       "tagline": {
-        "zh": "控火候、不停搅打、稳稳翻锅，把难伺候的御膳名菜「三不粘」炒到不粘盘不粘勺不粘牙。",
-        "en": "Master wok heat and rapid stirring to whip up the notoriously fussy imperial egg dessert without scorching."
+        "zh": "控稳青蓝燃气内焰与朱红灶台铁锅，把御膳名菜三不粘炒出焦脆蕾丝裙边与拉丝油光。v5.0 旗舰版保留 36 点软体物理并新增双蛋同锅大师赛、4 模式、每日种子与 16 称号。",
+        "en": "Control dual-ring gas flames and 36-point soft-body wok physics to whip up the glossy imperial nonstick custard. v5.0 Flagship adds double-egg master mode, 4 modes, daily seeds, and 16 titles."
       },
       "copy": {
         "short": {
-          "zh": "手速与火候双考验的御膳三不粘模拟微游，已在 Playgama 与 Itch.io 上线直玩。",
-          "en": "Wok-heat and stirring rhythm cooking game based on the famous nonstick custard dish, live online."
+          "zh": "御膳三不粘铁锅手速 v5.0：36 点软体物理配青蓝内焰与油波高光、翻面弧线导引及双蛋同锅赛，新增 4 模式、每日种子与主厨纪念证。",
+          "en": "Imperial wok custard simulator v5.0: 36-point soft-body physics, blue burner flames, crispy lace edges, 4 modes, daily seeds, and chef certificates."
         },
         "medium": {
           "zh": "《皇家三不粘》V4 还原了中餐里最折磨厨师手臂的御膳名点。蛋黄糊下锅后必须盯紧火候条持续高速画圈搅打、顺势抖锅翻面，慢半拍就糊底结块，火太旺立刻变炒蛋。连贯打出金黄拉丝完美出锅即可拿御厨评级，Playgama 与 Itch.io 均可打开即玩。",
@@ -2145,7 +2145,7 @@
     {
       "id": "raclette-waterfall",
       "category": "h5",
-      "version": "V4",
+      "version": "v5.0",
       "releaseBatch": "Flagship H5",
       "featured": false,
       "title": {
@@ -2153,13 +2153,13 @@
         "en": "Cheese Drape"
       },
       "tagline": {
-        "zh": "把烤到微焦冒泡的瑞士拉可雷特芝士精准刮成金色瀑布，严丝合缝盖满每一份热盘。",
-        "en": "Scrape bubbling toasted raclette cheese into a velvety waterfall that blankets every hot plate just right."
+        "zh": "在木屋暖金卤素烤灯下烤炙拉可雷特芝士，一刀刮出琥珀透光拉丝瀑布盖满六道热菜。v5.0 旗舰版升级体积光柱、刮刀扫光与滴珠物理，新增 4 模式、每日种子与 16 称号。",
+        "en": "Broil alpine raclette under a glowing halogen lamp and sweep an amber molten waterfall across six hot dishes. v5.0 Flagship adds volumetric heat rays, blade sheen, 4 modes, and daily seeds."
       },
       "copy": {
         "short": {
-          "zh": "烤芝士刮刀解压微游，控火烤焦表皮再一刀刮出拉丝芝士瀑布，Playgama 与 Itch 已上线。",
-          "en": "Satisfying raclette scraping game: toast the crust to perfection and drape molten cheese over every order."
+          "zh": "瑞士烤芝士解压 v5.0：卤素体积光柱、次表面琥珀拉丝滴珠与不锈钢刮刀扫光，配六道热菜、4 模式、每日种子与 16 称号。",
+          "en": "Alpine raclette scraper v5.0: warm broiler light beams, amber molten drip physics, 6 hot dishes, 4 modes, daily seeds, and chef certificates."
         },
         "medium": {
           "zh": "《瀑布芝士匠》V4 专攻食物治愈解压体验。先掌控烤灯火候让大块芝士表层微微焦香冒泡，再顺滑推刀刮下厚实熔融芝士瀑布，精准盖在下方热土豆与香肠盘中，既不能溢出台面也不能盖漏角落。现已上线 Playgama 与 Itch.io。",
@@ -2214,7 +2214,7 @@
     {
       "id": "one-toss-rice",
       "category": "h5",
-      "version": "V4",
+      "version": "v5.0",
       "releaseBatch": "Flagship H5",
       "featured": false,
       "title": {
@@ -2222,13 +2222,13 @@
         "en": "One Toss Rice"
       },
       "tagline": {
-        "zh": "铁锅起猛火，一记利落颠勺让金黄米粒凌空翻身全部稳接回锅，越颠越带锅气。",
-        "en": "Fire up the wok and flip golden fried rice sky-high, catching every grain cleanly to build smoky wok-hei."
+        "zh": "红砖大排档铁锅窜起月牙烈焰，一记颠勺让 560 粒食材凌空翻身并接住滞空葱花。v5.0 旗舰版升级火星拖尾、速度线与精灵烘焙缓存，新增 4 模式、每日种子与 16 称号。",
+        "en": "Toss 560 sizzling grains through crescent wok flames under red alley lanterns and catch mid-air scallions cleanly. v5.0 Flagship adds ember trails, speed lines, 4 modes, and daily seeds."
       },
       "copy": {
         "short": {
-          "zh": "单指颠勺接炒饭节奏微游，火候拉满粒粒分明，已在 Playgama 与 Itch.io 上线。",
-          "en": "One-button wok-tossing arcade game: flip rice high, catch cleanly, and chase maximum wok-hei."
+          "zh": "大排档猛火颠勺 v5.0：560 粒独立食材物理配锅口月牙烈焰、火星拖尾与滞空撒葱星芒，新增 4 模式、每日种子与锅气荣誉证。",
+          "en": "Street-wok fried rice flipper v5.0: 560-grain particle physics, crescent flames, mid-air scallion bursts, 4 modes, daily seeds, and 16 titles."
         },
         "medium": {
           "zh": "《一颠炒饭》V4 围绕「一记完美颠勺」打磨操作反馈。把控抛起高度与落点时机，让整锅蛋炒饭划出漂亮弧线再严丝合缝落回铁锅，中途接住飘落的葱花与猛火加成就能翻倍涨分；接偏一丁点米粒立刻洒满灶台。现已在 Playgama 与 Itch.io 上线直玩。",
@@ -2352,7 +2352,7 @@
     {
       "id": "ice-glass-cut-3d",
       "category": "h5",
-      "version": "V3",
+      "version": "v5.0",
       "releaseBatch": "Classic H5",
       "featured": false,
       "title": {
@@ -2360,13 +2360,13 @@
         "en": "Three Cuts Ice 3D"
       },
       "tagline": {
-        "zh": "只给三刀把方冰雕成刚好卡进威士忌杯的尺寸，切太大卡杯口、切太小变碎冰渣。",
-        "en": "Carve a raw ice block in just three clean slices so it drops snugly into the crystal tumbler."
+        "zh": "三刀切出严丝合缝落入威士忌杯的晶莹冰雕，听清脆落杯回响。v5.0 旗舰版完整保留 10 套 3D 模型与刚体物理，升级满屏酒吧景深、RGB 色散冰晶折射与激光切缝导引，新增 4 模式与 16 称号。",
+        "en": "Carve translucent 3D ice in three laser-guided slices so it drops cleanly into a cocktail tumbler. v5.0 Flagship pairs 10 Blender GLB models with RGB ice refraction, 4 modes, and daily seeds."
       },
       "copy": {
         "short": {
-          "zh": "限定三刀切割晶莹 3D 冰块严丝合缝落入酒杯，精准清脆解压，Itch 已上线。",
-          "en": "Slice a sparkling 3D ice block in three cuts to fit cleanly inside the glass, live on Itch.io."
+          "zh": "日式酒吧 3D 冰雕切割 v5.0：Three.js 刚体物理配 10 套 3D 模型、RGB 色散冰晶折射与三维冰屑粒子，新增 4 模式、每日种子与 16 称号。",
+          "en": "3D cocktail-bar ice carving v5.0: Three.js + Cannon rigid-body physics, 10 GLB models, RGB dispersion shaders, 4 modes, daily seeds, and certificates."
         },
         "medium": {
           "zh": "《三刀冰入杯 3D》V3 把日式酒吧手工削冰做成极简精准切割益智微游。面对形状各异的透明 3D 冰砖与不同口径酒杯，你只有三刀机会沿虚线找准角度下刀，让冰块滑落时刚好严丝合缝嵌进杯底并溅起清脆冰花。已在 Itch.io 上线。",
@@ -2408,10 +2408,10 @@
           "url": "https://hongweilala.itch.io/ice-glass-cut"
         },
         {
-          "name": "快手 Yoola",
+          "name": "TapTap / Playgama / 快手",
           "status": {
-            "zh": "WebGL 重写专包就绪",
-            "en": "WebGL Build Ready"
+            "zh": "v5.0 四端旗舰包就绪",
+            "en": "v5.0 Flagship Builds Ready"
           }
         }
       ],
