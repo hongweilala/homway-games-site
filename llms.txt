@@ -1,0 +1,96 @@
+# Homway Games
+
+> Homway 独立游戏工坊公开作品总站（SSOT）。收录纯个人原创 H5 小游戏、Wave 5–8 微游新品、Windows 贴边桌面宠物、派对乱斗《喜剧派对》及三款网页版开源像素开发工具。
+
+## 核心入口
+- 作品官网首页: https://hongweilala.github.io/homway-games-site/
+- 媒体与上架资料包 (Press Kit): https://hongweilala.github.io/homway-games-site/press-kit.html
+- 全量结构化目录 JSON: https://hongweilala.github.io/homway-games-site/api/v1/games.json
+- OpenAPI 3.1 接口说明: https://hongweilala.github.io/homway-games-site/openapi.json
+- RFC 9727 API 目录: https://hongweilala.github.io/homway-games-site/.well-known/api-catalog
+- 作者 Itch.io 主页: https://hongweilala.itch.io/
+
+## 作品统计
+- 总收录数: 60 款（更新时间 2026-12-27）
+- H5 小游戏: 32 款
+- Wave 5–8 新品: 22 款
+- 桌面宠物: 2 款
+- 独立游戏: 1 款
+- 开源工具: 3 款
+
+## 全部作品索引（稳定 ID 与中英简介）
+
+### H5 小游戏 / H5 Mini-Games (32)
+
+- `verse-duel-3d` (V7.1): 言出法随·诗词破军 / Verse Duel 3D — 3D 国风诗词对决 V7.1 真机防卡死版，12 关独立法相配合后台懒加载与即时跳过，手机弱网秒开不卡顿。 EN: 3D ink-wash poetry fighter V7.1 anti-freeze edition: 12 bespoke verse manifestations with non-blocking mobile boot. [Playgama (https://playgama.ai/play/jvaz4bwbqti2ge), Itch.io (https://hongweilala.itch.io/verse-duel)]
+- `spin-arena` (V6): 各省陀螺大乱斗 / Spin Arena — 34 省专属纹章陀螺物理碰碰大乱斗，V6 终极版实装直播互动模式与冠军勋章卡，Itch 已上线。 EN: 34 provincial-emblem spinning tops in a fast physics arena; V6 Pro adds live broadcast mode and medal cards. [Itch.io (https://hongweilala.itch.io/spinarena)]
+- `nonstick-wok` (V4): 皇家三不粘 / Nonstick Wok — 手速与火候双考验的御膳三不粘模拟微游，已在 Playgama 与 Itch.io 上线直玩。 EN: Wok-heat and stirring rhythm cooking game based on the famous nonstick custard dish, live online. [Playgama (https://playgama.ai/play/sbbz2lniolywkv), Itch.io (https://hongweilala.itch.io/nonstick-wok)]
+- `raclette-waterfall` (V4): 瀑布芝士匠 / Cheese Drape — 烤芝士刮刀解压微游，控火烤焦表皮再一刀刮出拉丝芝士瀑布，Playgama 与 Itch 已上线。 EN: Satisfying raclette scraping game: toast the crust to perfection and drape molten cheese over every order. [Playgama (https://playgama.ai/play/mm3s5dgzehcxd7), Itch.io (https://hongweilala.itch.io/raclette-waterfall)]
+- `one-toss-rice` (V4): 一颠炒饭 / One Toss Rice — 单指颠勺接炒饭节奏微游，火候拉满粒粒分明，已在 Playgama 与 Itch.io 上线。 EN: One-button wok-tossing arcade game: flip rice high, catch cleanly, and chase maximum wok-hei. [Playgama (https://playgama.ai/play/5kftobiagkfqzi), Itch.io (https://hongweilala.itch.io/one-toss-rice)]
+- `doodle-plush` (V2.2): 涂鸦变玩偶 / Doodle Plush — 随手涂鸦一键充棉变软萌毛绒玩偶，支持戳捏互动与拍照留念，Playgama 与 Itch 已上线。 EN: Draw anything and turn it into a squishy stitched plush toy you can poke, bounce, and collect. [Playgama (https://playgama.ai/play/ici4i3pq2435cy), Itch.io (https://hongweilala.itch.io/doodle-plush)]
+- `ice-glass-cut-3d` (V3): 三刀冰入杯 3D / Three Cuts Ice 3D — 限定三刀切割晶莹 3D 冰块严丝合缝落入酒杯，精准清脆解压，Itch 已上线。 EN: Slice a sparkling 3D ice block in three cuts to fit cleanly inside the glass, live on Itch.io. [Itch.io (https://hongweilala.itch.io/ice-glass-cut)]
+- `exact-100g` (V4): 一刀百克 / Exact 100g — 凭手感一刀精准切出 100 克食材，电子秤跳字刹那决定大师评级，强迫症最爱。 EN: Slice ingredients by eye to hit 100.0 grams on the digital scale—pure precision bliss. [H5 / Itch.io (https://hongweilala.itch.io/)]
+- `glowjar-claw` (V4): 罐装星灵 / Glowjar Claw — 在夜光玻璃罐里追抓灵动荧光星灵的治愈抓捕微游，V4 新增追逐机制，Itch 已上线。 EN: Catch glowing sprites darting inside a luminous glass jar with V4 chase mechanics, live on Itch.io. [Itch.io (https://hongweilala.itch.io/dual-mode-claw-bundle)]
+- `gavel-chaos` (V4): 一锤判冤 / Gavel Chaos — 快节奏荒诞法庭审案微游，三秒拆穿嘴硬借口一锤定音，V4 扩充新奇案卷，Itch 已上线。 EN: Rapid-fire comedy courtroom: spot ridiculous lies and slam the gavel across V4's expanded docket. [Itch.io (https://hongweilala.itch.io/gavel-chaos)]
+- `layer-panic` (V4): 层层崩坏汉堡 / Layer Panic — 物理重心堆叠巨无霸汉堡塔，V4 无尽高塔模式越叠越晃，已在 Itch.io 上线。 EN: Endless physics burger-stacking madness where every misaligned patty tilts the whole tower, live on Itch.io. [Itch.io (https://hongweilala.itch.io/layer-panic)]
+- `onsen-curling` (V1): 温泉推冰壶 / Onsen Curling — 水彩风冬日温泉推冰壶，蓄力松手加中途热气微调一次方向，轻巧解压。 EN: Watercolor hot-spring curling: charge your slide and tap once mid-glide for a steam course correction. [H5 / Itch.io (https://hongweilala.itch.io/)]
+- `tape-peel-clean` (V1): 撕膜强迫症 / Clean Peel — 专治撕价签留残胶的强迫症解压微游，看拉力表控速拉正，一张完整揭下爽翻天。 EN: Satisfying sticker-peeling game: control pull speed and angle on the tension meter for zero residue. [H5 / Itch.io (https://hongweilala.itch.io/)]
+- `espresso-tamper` (V1): 一克压粉师 / Gram Barista — 手冲意式吧台微操微游，精准称豆、水平压粉、萃出金黄虎斑油脂浓缩。 EN: Precision espresso-bar micro-game: hit exact bean weight, level-tamp, and pull golden crema. [H5 / Itch.io (https://hongweilala.itch.io/)]
+- `parcel-drop-vtol` (V1): 阳台空投快递 / Balcony Drop — 高楼侧风无人机精准空投快递微游，躲晾衣杆防摔碎，把包裹稳送进阳台。 EN: Read urban crosswinds and release drone parcels cleanly onto high-rise balconies without smashing boxes. [H5 / Itch.io (https://hongweilala.itch.io/)]
+- `quilt-vigil` (V1): 被窝战神：凌晨三点 / Quilt Vigil: 03:00 AM — 凌晨三点躲被窝偷玩装睡生存微游，听脚步声秒熄屏，一秒穿帮当场没收。 EN: 3 AM under-the-blanket stealth survival: listen for footsteps, fake sleep on cue, and survive till sunrise. [H5 / Itch.io (https://hongweilala.itch.io/)]
+- `kiln-wobble` (V1): 歪窑神匠：泥火鉴宝录 / Kiln Wobble: Oddity Appraisal — 拉坯烧窑鉴宝喜剧微游，手抖拉歪照样进窑烧成奇葩名瓷，等专家离谱估价。 EN: Spin wonderfully wobbly pottery on the wheel, fire it in the kiln, and collect absurd antique appraisals. [H5 / Itch.io (https://hongweilala.itch.io/)]
+- `cat-buffet` (V2.3): 猫猫拆自助 / Paw Bill — 扮演暴走猫咪大闹自助餐厅，掀翻餐桌躲开店员，狂刷搞笑天价账单，Itch 已上线。 EN: Play a chaotic cat wrecking a buffet restaurant to rack up the highest damage bill, live on Itch.io. [Itch.io (https://hongweilala.itch.io/cat-buffet-chaos)]
+- `ice-slice-run` (V2.2): 熔冰大逃亡 / Ice Slice Run — 不断融化的小冰块厨房极限躲避微游，极限擦边可回冰反击，Itch 已上线。 EN: Fast arcade survival as a melting ice cube dodging kitchen heat with high-risk graze refills, live on Itch.io. [Itch.io (https://hongweilala.itch.io/ice-slice-run)]
+- `orbit-drop` (V2.4): 天降眼药水 / Orbit Drop — 400 公里太空滴眼药水 V2.4 四十种落点版：10 档距离扩至 40 套折纸特写与四档稀有度图鉴，防连重洗牌。 EN: 400 km orbital eye-drop comedy V2.4: 40 bespoke origami landing animations across 4 rarity tiers with anti-repeat shuffle bags. [Itch.io (https://hongweilala.itch.io/orbit-drop)]
+- `gag-panel-comic` (V3): 四格整活漫画 / GagPanel V3 — 逐格选分支演完爆笑神反转的互动四格漫画微游，V3 升级选择分支，Itch 已上线。 EN: Branching interactive 4-panel comedy strips where your choices craft outrageous punchlines, live on Itch.io. [Itch.io (https://hongweilala.itch.io/gagpanel)]
+- `bubble-zero` (V2.1): 强迫症贴膜大师 / Bubble Zero — 把手机贴膜挤气泡做成强迫症解压挑战，刮平零气泡完美收官，Itch 已上线。 EN: Satisfying screen-protector squeegee game: chase every trapped air bubble off the edge, live on Itch.io. [Itch.io (https://hongweilala.itch.io/bubble-zero)]
+- `claw-rush` (V2.1): 街头抓娃娃 / Claw Rush — 快节奏物理抓娃娃冲分微游，抓手实在、连抓暴击，已在 Itch.io 双模式合集上线。 EN: Snappy arcade claw-machine rush with responsive grip physics and rare prize combos, live on Itch.io. [Itch.io (https://hongweilala.itch.io/dual-mode-claw-bundle)]
+- `shaft-dive` (V2.1): 深井极速坠 / Shaft Dive — 纯无尽科幻深井下潜 V2.1：每 250 米切四重地层，支持单局复活清障 120 米与 3.6 秒护盾，可存 PNG 战绩卡。 EN: Pure endless vertical plunge V2.1: 4 cycling biomes every 250 m, 3.6 s shield revive clearing 120 m, and PNG stat cards. [Itch.io (https://hongweilala.itch.io/shaft-dive)]
+- `eggy-spring-clash` (V1): 蛋仔年货碰碰合 / Eggy Spring Clash — 新春年货主题物理碰碰合成小游戏，单指投放连环升级，冲刺大满贯年货礼盒。 EN: Festive Lunar New Year physics merge game with bouncy holiday treats and combo chains. [Itch.io (https://hongweilala.itch.io/)]
+- `eggy-lantern-stack` (V1): 蛋仔庙会叠高高 / Eggy Lantern Stack — 花灯庙会竖屏叠高高微游，盯准摆动落灯笼，叠出闪耀夜空的百层灯塔。 EN: Night-fair lantern stacking micro-game: time the swing to build a glowing tower into the sky. [Itch.io (https://hongweilala.itch.io/)]
+- `eggy-three-cuts-ice` (V2): 三刀切冰救蛋仔 / Three Cuts Ice Rescue — V2 温泉破冰典藏版，三刀巧切冰块送圆团滑进暖汤，解冻冒热气超治愈。 EN: V2 Deluxe hot-spring rescue puzzle: make three clever ice cuts to slide your frozen pal into warm water. [Itch.io (https://hongweilala.itch.io/)]
+- `eggy-claw-blindbox` (V2): 蛋仔盲盒十连抓 / Eggy Blindbox Ten-Pull — V2 潮玩扭蛋工坊十连抓微游，爽快连抓开盲盒点亮全套潮玩展示柜。 EN: V2 Deluxe toy-workshop claw and ten-pull blindbox unboxer with shiny shelf collection. [Itch.io (https://hongweilala.itch.io/)]
+- `eggy-virtual-pet` (V2): 领养一只蛋小黄 / Adopt Little Yellow — V2 轻陪伴云养宠互动微游，喂食、戳脸、换装与小游戏一应俱全，打开即互动。 EN: V2 cozy virtual pet micro-game: feed, poke, dress up, and play with a bouncy round pal. [Itch.io (https://hongweilala.itch.io/)]
+- `eggy-fright-night-theater` (V2): 蛋仔逃出惊魂夜：3秒抉择微剧场 / Fright Night: 3-Second Choice — V2 轻惊悚搞笑三秒二选一互动微剧场，多条逃生分支与翻车彩蛋一局刷过瘾。 EN: V2 spooky-comedy 3-second branching micro-theater packed with slapstick traps and escape routes. [Itch.io (https://hongweilala.itch.io/)]
+- `taptap-tool-silvercity` (V1): 白银侦探手账 / Silver City Detective Notebook — 单文件离线侦探推理手账小工具，随手梳理线索、人物关系与疑点清单。 EN: Offline single-file detective notebook for tracking clues, suspects, and mystery timelines. [Itch.io (https://hongweilala.itch.io/)]
+- `taptap-tool-starvalley` (V1): 星岛经营手账 / Star Valley Farm Planner — 田园种田经营离线规划手账，作物排期、居民喜好与每日清单本地一键勾选。 EN: Offline cozy farm-sim planner for crop schedules, villager gifts, and daily checklists. [Itch.io (https://hongweilala.itch.io/)]
+
+### Wave 5–8 新品 / Wave 5-8 New (22)
+
+- `tofu-blade-3d` (v1.0): 刀神切豆腐 3D / Tofu Blade 3D — 微缩御厨风 3D 刀工节奏微游：横竖共二十四刀切出文思豆腐，刀托入汤瞬间开花，结算导出 900×1200 段位证。 EN: Miniature-kitchen 3D rhythm knife game: make 24 crisp cuts, lift the tofu into celadon broth to bloom, and save a 900x1200 blade certificate. [Itch.io / Playgama (https://hongweilala.itch.io/)]
+- `curb-king-3d` (v1.0): 魔鬼侧方停车 3D / Curb King 3D — 微缩老小区 3D 侧方停车微游：单指按住方向盘配 D/R/P 挡位倒库，2 厘米满分领科二终身免考证，刮蹭招大爷吐槽。 EN: Miniature-alley 3D parallel parking micro-game: hold-and-drag steering with D/R/P gears, 2 cm curb target, sassy bench spectator, and souvenir license. [Itch.io / Playgama (https://hongweilala.itch.io/)]
+- `midnight-vending` (v1.0): 深夜自动贩卖机 / Midnight Vending — 微缩雨夜贩卖机值班微游：三分钟服务 12 位夜行怪客，按暗号投币按键出货、拍机救卡货，集齐 20 款奇葩饮料图鉴。 EN: Miniature rainy-alley vending micro-game: serve 12 midnight visitors, whack jammed cans free, and collect 20 quirky drinks. [Itch.io / Playgama (https://hongweilala.itch.io/)]
+- `unbox-rush-3d` (v1.0): 拆快递盲盒模拟器 3D / Unbox Rush 3D — 泥塑定格风 3D 拆快递解压微游：划胶带、捏爆 12 颗气泡膜、开出 24 款四稀有度盲盒并导出正面签收单。 EN: Sculpted-clay 3D unboxing micro-game: slice tape, pop 12 bubbles, collect 24 four-tier figurines, and export receipt cards. [Itch.io / Playgama (https://hongweilala.itch.io/)]
+- `tower-drop-3d` (v1.0): 极限叠叠乐：工地吊塔 3D / Tower Drop 3D — 微缩工地风 3D 物理叠塔微游：抓准吊臂绿区落下特色楼层叠连击，真实重心累积失稳坍塌并颁高空质检证。 EN: Miniature-diorama 3D physics stacker: drop themed modules inside the green zone for combos, fight real tilt stability, and save inspection cards. [Itch.io / Playgama (https://hongweilala.itch.io/)]
+- `label-rush-3d` (v1.0): 极速贴标机 3D / Label Rush 3D — 松柏绿烤漆工厂风 3D 节奏贴标微游：卡准 3 度精度连拍罐头、加急礼盒与双连瓶，歪贴弹飞落筐、结算盖红章质检单。 EN: Factory-line 3D timing micro-game: slap labels within 3 degrees across cans, rush gift boxes, and twin bottles before jams pile up. [Itch.io / Playgama (https://hongweilala.itch.io/)]
+- `rainy-cat-ramen` (v1.0): 雨夜猫猫拉面摊 / Rainy Cat Ramen — 装饰绘本风三分钟拉面摊微游：左右调火瞄准绿区捞面，按单添配料收款连击，集齐十二只猫客并打印深夜小票。 EN: Storybook 3-minute ramen stall micro-game: adjust stove heat, lift noodles in the green zone, add toppings, and serve 12 cat regulars. [Itch.io / Playgama (https://hongweilala.itch.io/)]
+- `basin-dive-3d` (v1.0): 深按大脸盆 3D / Basin Dive 3D — 3D 浴池浮力物理微游：按住倒扣大脸盆对抗暗流潜到底部，手一滑就漏气翻盆，松手弹飞撞顶集章。 EN: 3D bathhouse buoyancy micro-game: hold a washbasin down against undercurrents, fight tilt leaks, and launch to the ceiling. [TapTap / Playgama / Itch (https://hongweilala.itch.io/)]
+- `whale-inn` (v1.0): 鲸上夜航 / Whale Inn — 星海巨鲸背上的三分钟旅馆微游，点房牌安排 9 位旅客入住并打扫，攒满五次心愿摇铃触发双倍收益。 EN: 3-minute whale-back cozy inn micro-game: seat 9 travelers, tidy rooms, and ring the wish bell for 7s double tips. [Itch.io / Playgama (https://hongweilala.itch.io/)]
+- `rip-relay` (v1.0): 纸机逃票 / Rip Relay — 点屏换道的单指折纸逃票街机，墨蓝纸张质感配朱红锯齿裁刀，撞上瞬间撕纸散落、一秒重开。 EN: One-tap lane-switching paper-plane arcade runner: weave past crimson ticket cutters or rip into crisp scraps. [Itch.io / Playgama (https://hongweilala.itch.io/)]
+- `clay-press-asmr-3d` (V1): 百吨液压机：万物爆浆 3D / 100-Ton Clay Press 3D — 3D 工业风百吨液压机解压微游，12 款分层实物软泥爆浆形变，配实时压力表与质检报告单。 EN: 3D hydraulic press ASMR micro-game: crush 12 layered tactile objects with pressure telemetry and lab receipts. [抖音小站: 云端草稿就绪, Itch.io / Playgama / 小红书: 四轨包已验收待上架]
+- `pour-999-tea` (V1): 刚好接满 99.9%：强迫症倒冰茶 / 99.9% Iced Tea Pour — 单指按住倾倒琥珀冰茶，靠表面张力停在 99.9% 极限满杯，多滴一毫当场漫桌翻车。 EN: One-finger iced tea pouring precision: stop at a bulging 99.9% meniscus without spilling a single drop. [抖音小站: 云端草稿就绪, Itch.io / Playgama / 小红书: 四轨包已验收待上架]
+- `stray-cat-sz` (V1): 如果你是一只深圳流浪猫能活几周 / Stray Cat: Shenzhen — 手绘都市流浪猫生存抉择微游，在城中村、便利店与台风夜里攒体力和亲和，解锁多重猫生结局。 EN: Illustrated urban stray-cat survival choices: scavenge alley stalls, dodge typhoons, and unlock multiple endings. [抖音小站: 云端草稿就绪, Itch.io / Playgama / 小红书: 四轨包已验收待上架]
+- `one-throw-skewer` (V1): 一签入魂·十万神串 / One-Throw Skewer — 单指抓时机一掷穿多串，躲开焦炭拖鞋，串出十万元神串拿热敏小票。 EN: One-tap BBQ skewer timing: pierce flying wagyu and truffles, dodge burnt traps, and print wild receipts. [H5 / Itch.io (https://hongweilala.itch.io/)]
+- `alley-billiards-heist` (V1): 夜市桌球王：赢光一条街 / Alley Billiards Heist — 夜市街头一杆制胜，连挑 16 位摊主收齐 16 件奇葩战利品并解锁 4 件换装。 EN: Street-alley pool heist: beat 16 stall bosses to claim 16 unique trophies and 4 wearable outfits. [H5 / Itch.io (https://hongweilala.itch.io/)]
+- `back-to-2008` (V1): 重开 2008：零花钱翻盘记 / Back to 2008 — 拿 500 元重回 2008，12 轮真实时代抉择通向 12 种结局，结算领复古旧存折。 EN: Restart in 2008 with 500 yuan: navigate 12 turning points, 72 choices, and 12 vintage passbook endings. [H5 / Itch.io (https://hongweilala.itch.io/)]
+- `five-sec-restorer` (V1): 拍卖前五秒：补救国宝 / Five Seconds Before Auction — 开拍前狂补破损名画，记号笔配金箔救急，12 幅恶搞名画拍出九块九到八千万。 EN: Panic-restore 12 damaged paintings in seconds with markers and gold leaf for wild auction appraisals. [H5 / Itch.io (https://hongweilala.itch.io/)]
+- `never-your-cone` (V1): 绝不给你：戏精冰激凌 / Never Your Cone — 卡最后 120 毫秒抽走蛋筒戏耍 4 类顾客，心电图血压表飙上 276 mmHg 赢执照。 EN: Pull the cone away in the final 120 ms to troll 4 customer types and spike their blood-pressure meter. [H5 / Itch.io (https://hongweilala.itch.io/)]
+- `one-stroke-master` (V1): 一笔封神：狂草大师 / One-Stroke Master — 一笔落墨写狂草，中英各 12 题配 10 档画廊润格，赛后自动装裱高清真迹立轴。 EN: Single-stroke brush calligraphy across 12 bilingual prompts, 10 gallery tiers, and mounted scroll export. [H5 / Itch.io (https://hongweilala.itch.io/)]
+- `orbit-shoe-kick` (V1): 荡穿平流层：一脚飞鞋 / Orbit Shoe Kick — 秋千三拍蓄力 45 度甩飞鞋，24 站荒诞地标从倒飞垃圾桶一路冲上月球坑洞。 EN: Three-beat swing timing to launch a sneaker across 24 absurd landmarks, from your trash bin to lunar craters. [H5 / Itch.io (https://hongweilala.itch.io/)]
+- `one-stroke-breaker` (V1): 一笔造神兵：万砖粉碎 / One-Stroke Breaker — 四秒一笔手绘兵器，实时计算质量与转动惯量，松手猛挥轰碎 2048 块物理砖塔。 EN: Draw a weapon in one stroke, calculate real center of mass and inertia, and smash 2,048-brick towers. [H5 / Itch.io (https://hongweilala.itch.io/)]
+- `split-second-umpire` (V1): 0.1秒魔球主裁 / Split-Second Umpire — 0.1 秒本垒判好坏球，六种魔球路线叠加鹰眼回放与红蓝主帅暴走表情。 EN: Split-second baseball strike-zone calls with 6 wild pitch types, instant Hawk-Eye replay, and fuming managers. [H5 / Itch.io (https://hongweilala.itch.io/)]
+
+### 桌面宠物 / Desktop Pets (2)
+
+- `pocket-tank` (v1.3): 贴边微鱼缸 / PocketTank — 任务栏贴边像素微鱼缸 v1.3：托盘一键 25 分钟静音专注，结束掉发光奇珍并与微蚁巢双窗对时同放烟花。 EN: Click-through taskbar aquarium v1.3: 25-min silent focus timer drops glowing treasures and fires synced fireworks with DeskAntFarm. [Itch.io (https://hongweilala.itch.io/tiny-desk-pets-duo)]
+- `desk-ant-farm` (v1.3): 贴边微蚁巢 / DeskAntFarm — 贴边侧剖面微蚁巢 v1.3：25 分钟静音专注孵金蛋、休息五分钟与鱼缸同放烟花，蓝光工蚁加速运粮并收 6 种晶矿。 EN: Portable click-through ant farm v1.3: 25-min focus hatches the golden egg, launches dual fireworks with PocketTank, and boosts crystal miners. [Itch.io (https://hongweilala.itch.io/tiny-desk-pets-duo)]
+
+### 独立游戏 / Indie Game (1)
+
+- `comedy-party` (Slice 6.1): 喜剧派对 / Comedy Party — 复古手绘美漫本地多人乱斗，Slice 6.1 集齐老街、夜市与老式大澡堂三张地图及 2–4 人手柄同屏开黑，赛后生成拍立得颁奖卡。 EN: 1930s-cartoon couch brawler: Slice 6.1 brings Old Street, Night Market, and Old Bathhouse plus 2-4 player gamepad play and Polaroid awards. [Itch.io (https://hongweilala.itch.io/)]
+
+### 开源工具 / Open Tools (3)
+
+- `sprite-nudge` (v2.0): SpriteNudge 精灵微调器 / SpriteNudge — 纯前端离线精灵图单格像素微调与脚底一键对齐工具，带洋葱皮预览，Itch 已上线。 EN: Zero-install browser sprite-sheet nudger with onion-skinning and one-click foot alignment, live on Itch.io. [Itch.io (https://hongweilala.itch.io/spritenudge)]
+- `palette-snap` (v2.0): PaletteSnap 调色板量化器 / PaletteSnap — 网页端离线像素调色板量化与 RGB565 C99 导出工具，内置抖动对比与透明键安全改色，Itch 已上线。 EN: Offline pixel palette quantizer with dithering comparison and C99 RGB565 export, live on Itch.io. [Itch.io (https://hongweilala.itch.io/palettesnap)]
+- `nineslice-lab` (v2.0): NineSliceLab 九宫格切片台 / NineSliceLab — 纯离线游戏 UI 九宫格切片压测台，一键导出 Unity、Godot、CSS 与 JSON，Itch 已上线。 EN: Offline game-UI 9-slice workbench with live stretch/tile stress tests and multi-engine export on Itch.io. [Itch.io (https://hongweilala.itch.io/nineslicelab)]

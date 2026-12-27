@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://hongweilala.github.io/homway-games-site/sitemap.xml
+# LLM & Agent directory: https://hongweilala.github.io/homway-games-site/llms.txt
