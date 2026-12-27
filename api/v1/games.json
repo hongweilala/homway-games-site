@@ -3576,7 +3576,7 @@
     {
       "id": "eggy-spring-clash",
       "category": "h5",
-      "version": "V1",
+      "version": "v5.0",
       "releaseBatch": "Douyin H5",
       "featured": false,
       "title": {
@@ -3584,13 +3584,13 @@
         "en": "Eggy Spring Clash"
       },
       "tagline": {
-        "zh": "年货大集主题物理合成微游，把糖瓜、灯笼和饺子滚进托盘碰碰升级，合成终极新春大礼包。",
-        "en": "Festive New Year physics merger—drop holiday treats onto the tray and bounce them into grand gift boxes."
+        "zh": "蛋仔年货碰碰合 v5.0 旗舰版：100% 继承 6 只官方蛋仔与陶泥年货图集，升级新春庙会全幅视差、暖金灯笼体积光、4 种模式、UTC 每日种子与 16 称号。",
+        "en": "Eggy Spring Clash v5.0 Flagship: preserves all 6 official Eggy sprites & clay-treat atlas with Lunar Fair parallax, lantern volume glow, 4 modes, daily seeds, and 16 titles."
       },
       "copy": {
         "short": {
-          "zh": "新春年货主题物理碰碰合成小游戏，单指投放连环升级，冲刺大满贯年货礼盒。",
-          "en": "Festive Lunar New Year physics merge game with bouncy holiday treats and combo chains."
+          "zh": "新春年货主题物理碰碰合成 v5.0 旗舰版：保留原版蛋仔角色与挤压回弹物理，新增 4 挑战模式、UTC 每日种子、16 称号与新春纪念证。",
+          "en": "Lunar New Year physics merge v5.0 Flagship: original Eggy sprites, squash-stretch physics, 4 modes, daily seeds, 16 titles, and souvenir certificates."
         },
         "medium": {
           "zh": "《蛋仔年货碰碰合》把喜庆年货办进圆滚滚的物理托盘。轻点瞄准投放砂糖橘、爆竹、红灯笼与年糕，相同年货一碰即升级，触发连续弹跳暴击合成终极大礼包。单手竖屏一秒上手，适合过年摸鱼冲榜。",
@@ -3604,14 +3604,14 @@
       "tags": [
         "年货合成",
         "物理弹跳",
-        "竖屏微游",
-        "抖音待命"
+        "蛋仔原画",
+        "v5.0"
       ],
       "tagsEn": [
         "Physics Merge",
         "Festive Theme",
-        "Portrait Mobile",
-        "Feed Ready"
+        "Eggy Sprites",
+        "v5.0"
       ],
       "controls": {
         "zh": "左右滑动选落点，松手投放合成年货",
@@ -3624,10 +3624,17 @@
       },
       "platforms": [
         {
+          "name": "TapTap / Playgama / 小红书",
+          "status": {
+            "zh": "v5.0 四端旗舰包就绪",
+            "en": "v5.0 Flagship Builds Ready"
+          }
+        },
+        {
           "name": "抖音小站",
           "status": {
-            "zh": "待命包校验通过",
-            "en": "Package Verified"
+            "zh": "v5.0 旗舰包待命",
+            "en": "v5.0 Package Ready"
           }
         },
         {
@@ -3644,7 +3651,7 @@
     {
       "id": "eggy-lantern-stack",
       "category": "h5",
-      "version": "V1",
+      "version": "v5.0",
       "releaseBatch": "Douyin H5",
       "featured": false,
       "title": {
@@ -3652,13 +3659,13 @@
         "en": "Eggy Lantern Stack"
       },
       "tagline": {
-        "zh": "热闹花灯庙会里抓准摆幅落灯笼，一层层叠出直冲夜空的发光元宵灯塔。",
-        "en": "Time swinging festival lanterns in a lively night fair and stack a glowing tower into the starry sky."
+        "zh": "蛋仔庙会叠高高 v5.0 旗舰版：100% 继承 12 张官方蛋仔双姿态立绘，升级随塔高抬升的元宵牌楼烟花视差、三点暖金光晕、4 模式与 16 称号。",
+        "en": "Eggy Lantern Stack v5.0 Flagship: preserves all 12 official dual-pose Eggy sprites with rising lantern-fair firework parallax, warm tri-point glow, 4 modes, and 16 titles."
       },
       "copy": {
         "short": {
-          "zh": "花灯庙会竖屏叠高高微游，盯准摆动落灯笼，叠出闪耀夜空的百层灯塔。",
-          "en": "Night-fair lantern stacking micro-game: time the swing to build a glowing tower into the sky."
+          "zh": "花灯庙会竖屏叠塔 v5.0 旗舰版：保留 6 只原版蛋仔双姿态与完美对齐烟花连击，新增 4 模式、UTC 每日庙会种子、16 称号与灯塔纪念证。",
+          "en": "Night-fair lantern stacking v5.0 Flagship: 12 original Eggy sprites, precision drop streaks, 4 modes, daily festival seeds, 16 titles, and tower certificates."
         },
         "medium": {
           "zh": "《蛋仔庙会叠高高》在暖光摇曳的新春庙会里展开单指节奏堆叠挑战。头顶吊钩来回摆动，抓准正中瞬间松手叠放圆润花灯，完美对齐点亮烟花连击加成，稍偏就会晃悠悠考验平衡。已完成抖音小站本地校验打包。",
@@ -3672,14 +3679,14 @@
       "tags": [
         "花灯庙会",
         "节奏叠塔",
-        "竖屏微游",
-        "抖音待命"
+        "蛋仔原画",
+        "v5.0"
       ],
       "tagsEn": [
         "Lantern Stack",
         "Festival Night",
-        "Portrait Mobile",
-        "Feed Ready"
+        "Eggy Sprites",
+        "v5.0"
       ],
       "controls": {
         "zh": "瞄准正中单击放落花灯",
@@ -3692,10 +3699,17 @@
       },
       "platforms": [
         {
+          "name": "TapTap / Playgama / 小红书",
+          "status": {
+            "zh": "v5.0 四端旗舰包就绪",
+            "en": "v5.0 Flagship Builds Ready"
+          }
+        },
+        {
           "name": "抖音小站",
           "status": {
-            "zh": "待命包校验通过",
-            "en": "Package Verified"
+            "zh": "v5.0 旗舰包待命",
+            "en": "v5.0 Package Ready"
           }
         },
         {
@@ -3712,7 +3726,7 @@
     {
       "id": "eggy-three-cuts-ice",
       "category": "h5",
-      "version": "V2",
+      "version": "v5.0",
       "releaseBatch": "Douyin H5",
       "featured": false,
       "title": {
@@ -3720,13 +3734,13 @@
         "en": "Three Cuts Ice Rescue"
       },
       "tagline": {
-        "zh": "限定三刀精准破开温泉冰块，把冻在冰里的小圆团稳稳送进暖呼呼温泉池解冻。",
-        "en": "Slice away thick ice in three cuts to drop the frozen round pal safely into the steaming hot spring."
+        "zh": "三刀切冰救蛋仔 v5.0 旗舰版：100% 继承 6 只官方 3D 蛋仔三态共 18 张精灵，升级雪夜极地温泉工坊、2.5D 菲涅尔冰雕裂纹、4 模式与 16 称号。",
+        "en": "Three Cuts Ice Rescue v5.0 Flagship: preserves all 18 three-state official 3D Eggy sprites with snow-night hot-spring parallax, Fresnel ice fractures, 4 modes, and 16 titles."
       },
       "copy": {
         "short": {
-          "zh": "V2 温泉破冰典藏版，三刀巧切冰块送圆团滑进暖汤，解冻冒热气超治愈。",
-          "en": "V2 Deluxe hot-spring rescue puzzle: make three clever ice cuts to slide your frozen pal into warm water."
+          "zh": "温泉破冰解谜 v5.0 旗舰版：保留 18 张原版 3D 蛋仔三态精灵与三刀精切手势，新增刀光残影碎冰、4 挑战模式、UTC 每日冰雕种子与 16 称号。",
+          "en": "Hot-spring ice-slicing puzzle v5.0 Flagship: 18 original 3D Eggy sprites, crisp blade trails, 4 modes, daily ice seeds, 16 titles, and rescue certificates."
         },
         "medium": {
           "zh": "《三刀切冰救蛋仔》V2 是暖意满满的物理切冰解谜微游。小角色被冻在晶莹大冰块里，每关只给三刀机会划开障碍，利用斜坡、浮力与滚落轨迹让冰块扑通落进冒热气的温泉池，瞬间融冰冒泡过关。V2 全面翻新温泉蒸汽与冰晶材质。",
@@ -3740,14 +3754,14 @@
       "tags": [
         "切冰解谜",
         "温泉治愈",
-        "V2 典藏",
-        "抖音待命"
+        "蛋仔原画",
+        "v5.0"
       ],
       "tagsEn": [
         "Ice Slicing",
         "Physics Puzzle",
-        "V2 Deluxe",
-        "Feed Ready"
+        "Eggy Sprites",
+        "v5.0"
       ],
       "controls": {
         "zh": "单指划过冰块切开，三刀内落入温泉池",
@@ -3760,10 +3774,17 @@
       },
       "platforms": [
         {
+          "name": "TapTap / Playgama / 小红书",
+          "status": {
+            "zh": "v5.0 四端旗舰包就绪",
+            "en": "v5.0 Flagship Builds Ready"
+          }
+        },
+        {
           "name": "抖音小站",
           "status": {
-            "zh": "V2 待命包就绪",
-            "en": "V2 Package Ready"
+            "zh": "v5.0 旗舰包待命",
+            "en": "v5.0 Package Ready"
           }
         },
         {
@@ -3780,7 +3801,7 @@
     {
       "id": "eggy-claw-blindbox",
       "category": "h5",
-      "version": "V2",
+      "version": "v5.0",
       "releaseBatch": "Douyin H5",
       "featured": false,
       "title": {
@@ -3788,13 +3809,13 @@
         "en": "Eggy Blindbox Ten-Pull"
       },
       "tagline": {
-        "zh": "潮玩扭蛋工坊豪华十连抓，一爪连带彩球与隐藏盲盒，开盒光效与图鉴收集一气呵成。",
-        "en": "Toy-workshop claw machine built for rapid ten-pull blindbox streaks, shiny reveals, and shelf collecting."
+        "zh": "蛋仔盲盒十连抓 v5.0 旗舰版：100% 继承全部 34 张盲盒与专属道具精灵，升级潮玩扭蛋机旗舰橱窗景深、三点玻璃聚光反光、钢索摆动物理与十连隐藏爆盒。",
+        "en": "Eggy Blindbox Ten-Pull v5.0 Flagship: preserves all 34 blindbox & prop sprites with toy-shop showcase depth, tri-point glass reflections, cable physics, 4 modes, and 16 titles."
       },
       "copy": {
         "short": {
-          "zh": "V2 潮玩扭蛋工坊十连抓微游，爽快连抓开盲盒点亮全套潮玩展示柜。",
-          "en": "V2 Deluxe toy-workshop claw and ten-pull blindbox unboxer with shiny shelf collection."
+          "zh": "潮玩扭蛋工坊十连抓 v5.0 旗舰版：34 张原版盲盒与道具精灵全量保留，新增 4 模式、UTC 每日隐藏池、16 藏家称号与潮玩收藏证。",
+          "en": "Toy-workshop claw & ten-pull unboxer v5.0 Flagship: all 34 original sprites, 4 modes, daily secret-drop seeds, 16 titles, and collector certificates."
         },
         "medium": {
           "zh": "《蛋仔盲盒十连抓》V2 把潮玩店抓盲盒与十连拆盒爽感合二为一。操控高质感涂装大爪精准捞起炫彩扭蛋，一键连开解锁稀有隐藏款并摆进个人潮玩展示架，灯光与震动反馈层次拉满，零氪也能过足开盒瘾。",
@@ -3808,14 +3829,14 @@
       "tags": [
         "盲盒十连",
         "潮玩收集",
-        "V2 豪华版",
-        "抖音待命"
+        "34张精灵",
+        "v5.0"
       ],
       "tagsEn": [
         "Blindbox Claw",
         "Toy Collector",
-        "V2 Deluxe",
-        "Feed Ready"
+        "34 Sprites",
+        "v5.0"
       ],
       "controls": {
         "zh": "移爪抓取盲盒胶囊，点开十连拆盒",
@@ -3828,10 +3849,17 @@
       },
       "platforms": [
         {
+          "name": "TapTap / Playgama / 小红书",
+          "status": {
+            "zh": "v5.0 四端旗舰包就绪",
+            "en": "v5.0 Flagship Builds Ready"
+          }
+        },
+        {
           "name": "抖音小站",
           "status": {
-            "zh": "V2 待命包就绪",
-            "en": "V2 Package Ready"
+            "zh": "v5.0 旗舰包待命",
+            "en": "v5.0 Package Ready"
           }
         },
         {
@@ -3848,7 +3876,7 @@
     {
       "id": "eggy-virtual-pet",
       "category": "h5",
-      "version": "V2",
+      "version": "v5.0",
       "releaseBatch": "Douyin H5",
       "featured": false,
       "title": {
@@ -3856,13 +3884,13 @@
         "en": "Adopt Little Yellow"
       },
       "tagline": {
-        "zh": "在手机里云领养一只圆滚滚的贪吃小萌宠，戳肚皮、喂零食、换小帽，看它满屋打滚卖萌。",
-        "en": "Adopt a bouncy round virtual pet in your browser—feed snacks, poke its belly, dress it up, and watch it roll around."
+        "zh": "领养一只蛋小黄 v5.0 旗舰版：100% 继承六小只多姿态与道具共 34 张精灵，升级拱形飘窗昼夜晴雨暖木小屋、弹簧阻尼揉脸 Q 弹、3 项互动挑战与 16 称号。",
+        "en": "Adopt Little Yellow v5.0 Flagship: preserves all 34 multi-pose Eggy & prop sprites with day-night warm-wood cottage lighting, spring-damped cheek squish, 4 modes, and 16 titles."
       },
       "copy": {
         "short": {
-          "zh": "V2 轻陪伴云养宠互动微游，喂食、戳脸、换装与小游戏一应俱全，打开即互动。",
-          "en": "V2 cozy virtual pet micro-game: feed, poke, dress up, and play with a bouncy round pal."
+          "zh": "轻陪伴云养宠 v5.0 旗舰版：34 张原版六小只姿态精灵全量保留，升级昼夜晴雨暖阳小屋、弹簧揉脸手感、UTC 每日陪伴任务与领养纪念证。",
+          "en": "Cozy virtual pet v5.0 Flagship: 34 original Eggy sprites, day-night weather cottage, squishy spring physics, daily care seeds, 16 titles, and adoption certificates."
         },
         "medium": {
           "zh": "《领养一只蛋小黄》V2 是一款打开就能撸的竖屏轻陪伴电子宠物。给圆滚滚的小家伙投喂小零食、戳戳脸颊看它委屈嘟嘴、挑顶搞怪帽子戴上拍照，亲密度提升还会解锁新动作与小房间装饰，轻松治愈。",
@@ -3876,14 +3904,14 @@
       "tags": [
         "电子宠物",
         "轻陪伴",
-        "V2 升级",
-        "抖音待命"
+        "34张精灵",
+        "v5.0"
       ],
       "tagsEn": [
         "Virtual Pet",
         "Cozy Companion",
-        "V2 Deluxe",
-        "Feed Ready"
+        "34 Sprites",
+        "v5.0"
       ],
       "controls": {
         "zh": "点戳互动、拖喂零食与换装打扮",
@@ -3896,10 +3924,17 @@
       },
       "platforms": [
         {
+          "name": "TapTap / Playgama / 小红书",
+          "status": {
+            "zh": "v5.0 四端旗舰包就绪",
+            "en": "v5.0 Flagship Builds Ready"
+          }
+        },
+        {
           "name": "抖音小站",
           "status": {
-            "zh": "V2 待命包就绪",
-            "en": "V2 Package Ready"
+            "zh": "v5.0 旗舰包待命",
+            "en": "v5.0 Package Ready"
           }
         },
         {
@@ -3916,7 +3951,7 @@
     {
       "id": "eggy-fright-night-theater",
       "category": "h5",
-      "version": "V2",
+      "version": "v5.0",
       "releaseBatch": "Douyin H5",
       "featured": false,
       "title": {
@@ -3924,13 +3959,13 @@
         "en": "Fright Night: 3-Second Choice"
       },
       "tagline": {
-        "zh": "午夜古堡灯光忽明忽暗，每道关口只有三秒二选一，选对丝滑逃生、选错笑看离谱翻车结局。",
-        "en": "Flickering mansion lights, three seconds per crossroads—pick right to escape or laugh at goofy slapstick mishaps."
+        "zh": "蛋仔逃出惊魂夜：3秒抉择微剧场 v5.0 旗舰版：100% 继承全部 12 张追捕者与逃生者官方立绘，升级哥特古堡马戏团走廊视差、月光手电锥光、心跳红警脉冲与双语时空回溯。",
+        "en": "Fright Night: 3-Second Choice v5.0 Flagship: preserves all 12 hunter & survivor sprites with gothic circus-corridor parallax, flashlight cone glow, heartbeat pulse, 4 modes, and 16 titles."
       },
       "copy": {
         "short": {
-          "zh": "V2 轻惊悚搞笑三秒二选一互动微剧场，多条逃生分支与翻车彩蛋一局刷过瘾。",
-          "en": "V2 spooky-comedy 3-second branching micro-theater packed with slapstick traps and escape routes."
+          "zh": "轻惊悚三秒抉择微剧场 v5.0 旗舰版：12 张原版追捕与逃生立绘全量保留，新增双语剧本、时空回溯、4 剧场模式、UTC 每日剧目与逃生纪念证。",
+          "en": "Spooky-comedy 3-second micro-theater v5.0 Flagship: 12 original sprites, bilingual scripts, time rewind, 4 modes, daily stage seeds, 16 titles, and escape certificates."
         },
         "medium": {
           "zh": "《蛋仔逃出惊魂夜：3秒抉择微剧场》V2 把轻恐怖密室做成节奏飞快的三秒二选一喜剧小剧场。走廊脚步逼近、柜门吱呀作响，每步只给你三秒拍板躲衣柜还是钻通风管，全员夸张卡通演出不吓人只管好笑，多结局收集停不下来。",
@@ -3944,14 +3979,14 @@
       "tags": [
         "3秒抉择",
         "互动微剧场",
-        "轻惊悚喜剧",
-        "抖音待命"
+        "12张立绘",
+        "v5.0"
       ],
       "tagsEn": [
         "3-Second Choice",
         "Micro-Theater",
-        "Spooky Comedy",
-        "Feed Ready"
+        "12 Sprites",
+        "v5.0"
       ],
       "controls": {
         "zh": "三秒倒计时内点选左右逃生分支",
@@ -3964,10 +3999,17 @@
       },
       "platforms": [
         {
+          "name": "TapTap / Playgama / 小红书",
+          "status": {
+            "zh": "v5.0 四端旗舰包就绪",
+            "en": "v5.0 Flagship Builds Ready"
+          }
+        },
+        {
           "name": "抖音小站",
           "status": {
-            "zh": "V2 待命包就绪",
-            "en": "V2 Package Ready"
+            "zh": "v5.0 旗舰包待命",
+            "en": "v5.0 Package Ready"
           }
         },
         {
