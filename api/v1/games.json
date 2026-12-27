@@ -2420,7 +2420,7 @@
     {
       "id": "exact-100g",
       "category": "h5",
-      "version": "V4",
+      "version": "v5.0",
       "releaseBatch": "Classic H5",
       "featured": false,
       "title": {
@@ -2428,13 +2428,13 @@
         "en": "Exact 100g"
       },
       "tagline": {
-        "zh": "化身菜场老刀客，凭眼力一刀切下不多不少刚好 100 克的五花肉、豆腐或蛋糕。",
-        "en": "Channel a veteran market butcher and slice off an exact 100-gram cut by eye alone."
+        "zh": "在微缩日料砧板前凭手感一刀切出 100 克食材，听弹簧秤弹起定格。v5.0 旗舰版保留 13 张手绘食材原画并补全窗光、机械指针双显秤与铜砝码，新增 4 模式与每日种子。",
+        "en": "Slice ingredients by eye to hit exactly 100 grams on a miniature wooden counter. v5.0 Flagship pairs 13 hand-painted ingredients with a dual analog-digital scale, 4 modes, and daily seeds."
       },
       "copy": {
         "short": {
-          "zh": "凭手感一刀精准切出 100 克食材，电子秤跳字刹那决定大师评级，强迫症最爱。",
-          "en": "Slice ingredients by eye to hit 100.0 grams on the digital scale—pure precision bliss."
+          "zh": "微缩料理估重一刀 v5.0：13 张手绘食材配机械指针数码双显秤与 120Hz 秤盘回弹，新增盲秤手感、颤抖刀刃、极速连切、每日种子与 16 称号。",
+          "en": "Miniature precision slicing v5.0: 13 hand-painted assets, dual dial/digital scale physics, 4 modes, daily seeds, 16 titles, and printable certificates."
         },
         "medium": {
           "zh": "《一刀百克》V4 考验最纯粹的肉眼估重手感。砧板上轮流摆出五花肉、芝士块、卤牛肉、抹茶蛋糕与老豆腐，不同食材密度各异，你只能落下一刀切出刚好 100 克的分量。切完丢上电子秤看数字定格，误差 1 克以内直接触发神刀连击。",
@@ -2478,8 +2478,8 @@
         {
           "name": "TapTap / Playgama",
           "status": {
-            "zh": "V4 专包就绪",
-            "en": "V4 Builds Ready"
+            "zh": "v5.0 四端旗舰包就绪",
+            "en": "v5.0 Flagship Builds Ready"
           }
         }
       ],
@@ -2488,7 +2488,7 @@
     {
       "id": "glowjar-claw",
       "category": "h5",
-      "version": "V4",
+      "version": "v5.0",
       "releaseBatch": "Classic H5",
       "featured": false,
       "title": {
@@ -2496,13 +2496,13 @@
         "en": "Glowjar Claw"
       },
       "tagline": {
-        "zh": "操控发光玻璃罐里的迷你机械爪，追捕满罐乱窜的荧光小星灵，抓进藏品柜点亮夜光图鉴。",
-        "en": "Pilot a glowing claw inside an enchanted glass jar to catch darting star sprites for your lantern shelf."
+        "zh": "在极光夜林微缩生态盒里甩出黄铜发条捕爪，凭物理灵索拔河抓捕 7 种巡游器物星灵。v5.0 旗舰版重绘玻璃瓶折射与发条齿轮底座，新增极光潮汐、重爪蓄力与流星急捕 4 模式。",
+        "en": "Launch a brass clockwork claw through a moonlit miniature forest and tug 7 wandering sprite vessels into glowing jars. v5.0 Flagship adds 7-node rope physics, 4 modes, daily seeds, and 16 titles."
       },
       "copy": {
         "short": {
-          "zh": "在夜光玻璃罐里追抓灵动荧光星灵的治愈抓捕微游，V4 新增追逐机制，Itch 已上线。",
-          "en": "Catch glowing sprites darting inside a luminous glass jar with V4 chase mechanics, live on Itch.io."
+          "zh": "微缩夜林发条捕爪 v5.0：黄铜齿轮捕爪配 7 节点灵索拔河与玻璃瓶焦散光晕，新增 4 套模式、每日种子、16 称号与星瓶手账证。",
+          "en": "Moonlit diorama claw catcher v5.0: clockwork brass claw with 7-node rope tug-of-war, 4 modes, daily seeds, 16 titles, and lantern-jar certificates."
         },
         "medium": {
           "zh": "《罐装星灵》V4 把抓娃娃机装进了一只微光闪烁的童话玻璃罐。罐里游动着脾气各异的发光星灵，有的会受惊疾逃、有的藏在荧光草后，瞄准提前量放下机械爪稳稳夹住即可点亮图鉴。现已收录于 Itch.io 双模式抓爪合集。",
@@ -2546,8 +2546,8 @@
         {
           "name": "TapTap / Playgama",
           "status": {
-            "zh": "V4 专包就绪",
-            "en": "V4 Builds Ready"
+            "zh": "v5.0 四端旗舰包就绪",
+            "en": "v5.0 Flagship Builds Ready"
           }
         }
       ],
@@ -2556,7 +2556,7 @@
     {
       "id": "gavel-chaos",
       "category": "h5",
-      "version": "V4",
+      "version": "v5.0",
       "releaseBatch": "Classic H5",
       "featured": false,
       "title": {
@@ -2564,13 +2564,13 @@
         "en": "Gavel Chaos"
       },
       "tagline": {
-        "zh": "三秒听完奇葩原被告互相甩锅，咔嚓一锤拍下有罪还是无罪，判错全场哄堂大笑。",
-        "en": "Hear absurd courtroom excuses in three seconds and slam the gavel guilty or not guilty before chaos erupts."
+        "zh": "坐上胡桃木大法庭法官席，三秒拆穿奇葩供词一锤定案。v5.0 旗舰版保留 36 宗荒诞奇案与 21 套头饰，重制镀金天平与橡皮管陪审团，新增极速速审、舆论风暴与铁面无私 4 模式。",
+        "en": "Take the walnut bench and slam Guilty or Not Guilty across 36 absurd cases in seconds. v5.0 Flagship rebuilds the rubber-hose jury, gilded scales, 4 courtroom modes, and daily dockets."
       },
       "copy": {
         "short": {
-          "zh": "快节奏荒诞法庭审案微游，三秒拆穿嘴硬借口一锤定音，V4 扩充新奇案卷，Itch 已上线。",
-          "en": "Rapid-fire comedy courtroom: spot ridiculous lies and slam the gavel across V4's expanded docket."
+          "zh": "橡皮管荒诞法庭 v5.0：36 宗奇案与 21 套头饰配摇摆镀金天平及陪审团演出，新增 4 套模式、UTC 每日卷宗、16 称号与判决纪念证。",
+          "en": "Rubber-hose comedy courtroom v5.0: 36 original cases, animated jury gallery, 4 modes, daily dockets, 16 titles, and verdict certificates."
         },
         "medium": {
           "zh": "《一锤判冤》V4 让你坐上荒诞喜剧法庭的法官席。奇葩证词和离谱物证高速闪过，必须在倒计时里一眼揪出漏洞，干脆利落一锤敲下「有罪」或「无罪」。V4 案卷版大幅扩充脑洞案件与反转旁听席反应，已在 Itch.io 上线直玩。",
@@ -2614,8 +2614,8 @@
         {
           "name": "TapTap / Playgama",
           "status": {
-            "zh": "V4 专包就绪",
-            "en": "V4 Builds Ready"
+            "zh": "v5.0 四端旗舰包就绪",
+            "en": "v5.0 Flagship Builds Ready"
           }
         }
       ],
@@ -2624,7 +2624,7 @@
     {
       "id": "layer-panic",
       "category": "h5",
-      "version": "V4",
+      "version": "v5.0",
       "releaseBatch": "Classic H5",
       "featured": false,
       "title": {
@@ -2632,13 +2632,13 @@
         "en": "Layer Panic"
       },
       "tagline": {
-        "zh": "肉饼、生菜、番茄与芝士从天而降，稳住摇摇欲坠的通天汉堡塔别让重心彻底塌方。",
-        "en": "Stack falling patties, lettuce, and cheese into an endless wobbling burger tower before gravity wins."
+        "zh": "把肉饼、溏心蛋与拉丝芝士一路叠出屋顶冲向夜空，稳住重心不让汉堡塔倾倒。v5.0 旗舰版升级四层视差餐厅场景与 120Hz 力矩物理，新增强风外带、滑溜酱汁与极速出餐 4 模式。",
+        "en": "Stack patties, runny eggs, and melted cheese from a retro diner up into the night skyline. v5.0 Flagship adds 4-layer parallax backdrops, 120Hz torque physics, 4 modes, and daily seeds."
       },
       "copy": {
         "short": {
-          "zh": "物理重心堆叠巨无霸汉堡塔，V4 无尽高塔模式越叠越晃，已在 Itch.io 上线。",
-          "en": "Endless physics burger-stacking madness where every misaligned patty tilts the whole tower, live on Itch.io."
+          "zh": "美式漫画汉堡叠塔 v5.0：四层视差夜空吧台配 120Hz 倾斜力矩物理与重心预警，新增 4 套模式、每日种子、16 称号与主厨荣誉证。",
+          "en": "Comic diner burger stacker v5.0: 120Hz tilt physics, four parallax height zones, 4 challenge modes, daily seeds, 16 titles, and chef certificates."
         },
         "medium": {
           "zh": "《层层崩坏汉堡》V4 是一款越叠心跳越快的物理堆叠微游。多汁肉饼、滑溜番茄片与厚芝士轮番从夹子落下，对准中轴稳稳接住才能把汉堡塔一路叠破云层，稍偏一点整座塔立刻左右剧烈晃动。V4 新增无尽挑战模式，已在 Itch.io 上线。",
@@ -2682,8 +2682,8 @@
         {
           "name": "TapTap / Playgama",
           "status": {
-            "zh": "V4 专包就绪",
-            "en": "V4 Builds Ready"
+            "zh": "v5.0 四端旗舰包就绪",
+            "en": "v5.0 Flagship Builds Ready"
           }
         }
       ],
@@ -3100,7 +3100,7 @@
     {
       "id": "cat-buffet",
       "category": "h5",
-      "version": "V2.3",
+      "version": "v5.0",
       "releaseBatch": "Classic H5",
       "featured": false,
       "title": {
@@ -3108,13 +3108,13 @@
         "en": "Paw Bill"
       },
       "tagline": {
-        "zh": "化身闯进自助餐厅的暴走橘猫，趁店员抓到前掀翻餐台、踩翻汤锅、狂刷天价赔偿账单。",
-        "en": "Rampage through a buffet as a mischievous cat—topple plates, dodge waiters, and rack up an outrageous damage bill."
+        "zh": "选三花、大橘或奶牛胖猫潜入五星宴会厅，拍飞帝王龙虾与五层蛋糕、避开主厨巡逻视锥刷爆账单。v5.0 旗舰版重绘红绒水晶大堂与爵士乐队，新增限时抢海鲜、暴走店长与大胃王连吃 4 模式。",
+        "en": "Pick a chubby cat to raid a grand ballroom buffet, swat lobster trays and wedding cakes, and dodge the chef's sight cone. v5.0 Flagship adds velvet halls, 4 modes, daily menus, and 16 titles."
       },
       "copy": {
         "short": {
-          "zh": "扮演暴走猫咪大闹自助餐厅，掀翻餐桌躲开店员，狂刷搞笑天价账单，Itch 已上线。",
-          "en": "Play a chaotic cat wrecking a buffet restaurant to rack up the highest damage bill, live on Itch.io."
+          "zh": "五星宴会厅拆自助 v5.0：三只胖猫偷吃鼓腮拍飞海鲜甜品、智斗主厨视锥与滑倒服务员，新增 4 模式、每日菜单、16 称号与吃垮荣誉证。",
+          "en": "Grand ballroom cat buffet heist v5.0: 3 playable cats, chef sight cones, slapstick waiter spills, 4 modes, daily menus, 16 titles, and bill certificates."
         },
         "medium": {
           "zh": "《猫猫拆自助》V2.3 让你堂而皇之当一只在自助餐厅撒野的捣蛋猫。冲刺撞翻海鲜台、扑倒奶油塔、留下一地油渍滑倒追兵，一边躲避店员围堵一边把赔偿账单越滚越大，解压又逗乐，已在 Itch.io 上线。",
@@ -3158,8 +3158,8 @@
         {
           "name": "TapTap / Playgama",
           "status": {
-            "zh": "V2.3 专包就绪",
-            "en": "V2.3 Builds Ready"
+            "zh": "v5.0 四端旗舰包就绪",
+            "en": "v5.0 Flagship Builds Ready"
           }
         }
       ],
