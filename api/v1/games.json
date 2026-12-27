@@ -2692,7 +2692,7 @@
     {
       "id": "onsen-curling",
       "category": "h5",
-      "version": "V1",
+      "version": "v5.0",
       "releaseBatch": "Classic H5",
       "featured": false,
       "title": {
@@ -2700,13 +2700,13 @@
         "en": "Onsen Curling"
       },
       "tagline": {
-        "zh": "冬日露天温泉滑道推木桶冰壶，蓄力松手还能喷一次热气中途微调路线撞进金桶。",
-        "en": "Slide wooden curling tubs across a snowy hot-spring lane and fire one steam puff mid-glide to score."
+        "zh": "在雪山露天温泉滑道推出陶柚青瓷木桶冰壶，中途喷射热气拐出弧线稳进金桶。v5.0 旗舰版完整保留手绘雪山温泉原画并升级 180Hz 弧线偏转物理、立式雪灯笼柱、4 模式与 16 称号。",
+        "en": "Slide ceramic curling tubs down a snowy mountain hot spring and fire mid-glide steam puffs to curve into golden basins. v5.0 Flagship preserves hand-painted art with 180Hz curl physics, 4 modes, and daily seeds."
       },
       "copy": {
         "short": {
-          "zh": "水彩风冬日温泉推冰壶，蓄力松手加中途热气微调一次方向，轻巧解压。",
-          "en": "Watercolor hot-spring curling: charge your slide and tap once mid-glide for a steam course correction."
+          "zh": "水彩雪夜温泉冰壶 v5.0：完整保留雪山手绘原画配 180Hz 旋转弧线物理、立式覆雪灯笼与双排青海波陶壶，新增 4 模式、每日种子与入汤手形证。",
+          "en": "Watercolor hot-spring curling v5.0: hand-painted mountain backdrop, 180Hz curl physics, 4 modes, daily seeds, 16 titles, and bathhouse certificates."
         },
         "medium": {
           "zh": "《温泉推冰壶》把冰壶搬进热气腾腾的水彩风露天雪地温泉。按住屏幕蓄力并左右微调虚线，出现「松手」提示时干脆推出，滑行途中还可以点一下目标方向喷一次热气修正走位，撞飞加分小木桶停进金色高分区，力道过猛可会翻进雪堆里。",
@@ -2748,10 +2748,10 @@
           "url": "https://hongweilala.itch.io/"
         },
         {
-          "name": "抖音 / TapTap / Playgama",
+          "name": "TapTap / Playgama / 小红书",
           "status": {
-            "zh": "专包校验通过",
-            "en": "Platform Packs Ready"
+            "zh": "v5.0 四端旗舰包就绪",
+            "en": "v5.0 Flagship Builds Ready"
           }
         }
       ],
@@ -2760,7 +2760,7 @@
     {
       "id": "tape-peel-clean",
       "category": "h5",
-      "version": "V1",
+      "version": "v5.0",
       "releaseBatch": "Classic H5",
       "featured": false,
       "title": {
@@ -2768,13 +2768,13 @@
         "en": "Clean Peel"
       },
       "tagline": {
-        "zh": "小心撕掉粘得死紧的顽固价签纸，盯紧拉力表稳步向右拉，绝不留半点白色残胶。",
-        "en": "Peel stubborn price stickers off smooth surfaces in one clean sheet—watch the tension meter so it never tears."
+        "zh": "在午后斜窗光的实木切割垫上控速揭下顽固价签，听 ASMR 撕纸沙沙声不留半点残胶。v5.0 旗舰版扩充至 12 件复古器物并升级卷边高光与柔边揭晓扫光，新增 4 模式与 16 称号。",
+        "en": "Peel stubborn tape off 12 vintage keepsakes on a sunlit craft mat with live ASMR paper audio. v5.0 Flagship adds curly edge sheen, 4 modes, daily seeds, and 16 titles."
       },
       "copy": {
         "short": {
-          "zh": "专治撕价签留残胶的强迫症解压微游，看拉力表控速拉正，一张完整揭下爽翻天。",
-          "en": "Satisfying sticker-peeling game: control pull speed and angle on the tension meter for zero residue."
+          "zh": "手作画室撕胶带解压 v5.0：12 件复古器物配实时 ASMR 撕纸音效、半透明卷边高光与质检盖章，新增 4 模式、每日种子与质检纪念证。",
+          "en": "Craft-desk tape peeling v5.0: 12 vintage objects, live ASMR peel audio, translucent edge curl, 4 modes, daily seeds, and inspection certificates."
         },
         "medium": {
           "zh": "《撕膜强迫症》直击日常最让人崩溃的「价签撕一半断掉」痛点。按住贴纸左侧红边匀速向右揭起，遇到橙色强胶带和红色斜虚线极易撕裂，拉力表发红就得立刻减速或拉正角度。稳稳揭下完整一整张不留残胶的那一刻极度舒适。",
@@ -2816,10 +2816,10 @@
           "url": "https://hongweilala.itch.io/"
         },
         {
-          "name": "抖音 / TapTap / Playgama",
+          "name": "TapTap / Playgama / 小红书",
           "status": {
-            "zh": "专包校验通过",
-            "en": "Platform Packs Ready"
+            "zh": "v5.0 四端旗舰包就绪",
+            "en": "v5.0 Flagship Builds Ready"
           }
         }
       ],
@@ -2828,7 +2828,7 @@
     {
       "id": "espresso-tamper",
       "category": "h5",
-      "version": "V1",
+      "version": "v5.0",
       "releaseBatch": "Classic H5",
       "featured": false,
       "title": {
@@ -2836,13 +2836,13 @@
         "en": "Gram Barista"
       },
       "tagline": {
-        "zh": "布粉、称重到 18.0 克、垂直压出完美粉饼，看浓缩咖啡拉出丝绒虎斑油脂。",
-        "en": "Dose to the exact gram, tamp dead-level, and pull a glossy tiger-striped espresso shot."
+        "zh": "称重 18.0 克、垂直压平粉饼、9 Bar 双流萃出金色虎斑油脂，失手立刻上演爆浆喜剧。v5.0 旗舰版完整保留复古咖啡吧台与喷溅原画并升级黄铜表盘甜点弧、4 模式与 16 称号。",
+        "en": "Dose 18.0g, tamp dead-level, and pull twin 9-bar tiger-striped espresso streams—or trigger a slapstick channeling blast. v5.0 Flagship pairs hand-painted cafe art with brass gauges, 4 modes, and daily seeds."
       },
       "copy": {
         "short": {
-          "zh": "手冲意式吧台微操微游，精准称豆、水平压粉、萃出金黄虎斑油脂浓缩。",
-          "en": "Precision espresso-bar micro-game: hit exact bean weight, level-tamp, and pull golden crema."
+          "zh": "意式吧台精准压粉 v5.0：完整保留手绘咖啡馆与爆浆原画，升级黄铜表盘、压粉锤金属高光与 9 Bar 双流萃取，新增 4 模式、每日种子与咖啡师证。",
+          "en": "Specialty espresso bar v5.0: hand-painted cafe backdrop, brass pressure gauge, 9-bar twin crema streams, 4 modes, daily seeds, and barista certificates."
         },
         "medium": {
           "zh": "《一克压粉师》浓缩了精品咖啡馆最讲究的出品三步曲。先手稳停机称出分毫不差的咖啡粉重，再控制垂直力度把粉饼压得平整紧实，最后扣上手柄看琥珀色浓缩液匀速滴落拉出细腻虎斑油脂。一局不到半分钟，咖啡党一玩就停不下来。",
@@ -2884,10 +2884,10 @@
           "url": "https://hongweilala.itch.io/"
         },
         {
-          "name": "抖音 / TapTap / Playgama",
+          "name": "TapTap / Playgama / 小红书",
           "status": {
-            "zh": "专包校验通过",
-            "en": "Platform Packs Ready"
+            "zh": "v5.0 四端旗舰包就绪",
+            "en": "v5.0 Flagship Builds Ready"
           }
         }
       ],
@@ -2896,7 +2896,7 @@
     {
       "id": "parcel-drop-vtol",
       "category": "h5",
-      "version": "V1",
+      "version": "v5.0",
       "releaseBatch": "Classic H5",
       "featured": false,
       "title": {
@@ -2904,13 +2904,13 @@
         "en": "Balcony Drop"
       },
       "tagline": {
-        "zh": "顶着楼宇侧风操控快递无人机，掐准提前量把易碎包裹稳稳空投进居民阳台。",
-        "en": "Pilot a delivery drone through crosswinds and drop fragile parcels squarely onto high-rise balconies."
+        "zh": "驾驭双旋翼 VTOL 顶着高楼横风与海鸥，用激光双环落点框把婚礼蛋糕和金鱼缸稳投进阳台。v5.0 旗舰版完整保留手绘海湾原画并升级气流涡环、爆箱喜剧粒子、4 模式与 16 称号。",
+        "en": "Guide a twin-rotor VTOL through coastal crosswinds and gulls to drop cakes and fishbowls onto balcony mats. v5.0 Flagship preserves hand-painted bay art with laser reticles, 4 modes, and daily routes."
       },
       "copy": {
         "short": {
-          "zh": "高楼侧风无人机精准空投快递微游，躲晾衣杆防摔碎，把包裹稳送进阳台。",
-          "en": "Read urban crosswinds and release drone parcels cleanly onto high-rise balconies without smashing boxes."
+          "zh": "海湾高空无人机空投 v5.0：完整保留手绘海岸原画，升级双旋翼气流涡环、垂直激光落点框与四款易碎件爆箱演出，新增 4 模式、每日航线与运单纪念证。",
+          "en": "Coastal VTOL parcel dropper v5.0: hand-painted bay backdrop, rotor vortex rings, laser landing reticle, 4 modes, daily seeds, and courier certificates."
         },
         "medium": {
           "zh": "《阳台空投快递》是一局节奏爽快的城市无人机投递微游。高楼之间横风阵阵，你得一边看风向标一边算提前量，在飞掠目标阳台的瞬间松爪投下快递，精准落进软垫拿五星好评，挂上晾衣杆或摔碎易碎品立刻吃差评赔钱。",
@@ -2952,10 +2952,10 @@
           "url": "https://hongweilala.itch.io/"
         },
         {
-          "name": "抖音 / TapTap / Playgama",
+          "name": "TapTap / Playgama / 小红书",
           "status": {
-            "zh": "专包校验通过",
-            "en": "Platform Packs Ready"
+            "zh": "v5.0 四端旗舰包就绪",
+            "en": "v5.0 Flagship Builds Ready"
           }
         }
       ],
@@ -3508,7 +3508,7 @@
     {
       "id": "shaft-dive",
       "category": "h5",
-      "version": "V2.1",
+      "version": "v5.0",
       "releaseBatch": "Classic H5",
       "featured": false,
       "title": {
@@ -3516,13 +3516,13 @@
         "en": "Shaft Dive"
       },
       "tagline": {
-        "zh": "打开即坠的纯无尽科幻深井极速下潜，每 250 米循环四重地层，配 120 米清障与 3.6 秒闪烁护盾复活。",
-        "en": "Pure endless sci-fi shaft plunge cycling 4 biomes every 250 m with a 120 m obstacle-clearing 3.6 s shield revive."
+        "zh": "纵身扎进四重地层科幻深井极速穿行，擦边电弧飙出连击升调。v5.0 旗舰版升级玄武岩熔岩裂隙纹理、翼尖尾流丝带与井口天光探照灯纵深，新增 4 模式、每日种子与 16 称号。",
+        "en": "Plunge through four cycling sci-fi strata with glowing wingtip slipstreams and near-miss sparks. v5.0 Flagship adds volcanic basalt fissures, 4 modes, daily seeds, and 16 titles."
       },
       "copy": {
         "short": {
-          "zh": "纯无尽科幻深井下潜 V2.1：每 250 米切四重地层，支持单局复活清障 120 米与 3.6 秒护盾，可存 PNG 战绩卡。",
-          "en": "Pure endless vertical plunge V2.1: 4 cycling biomes every 250 m, 3.6 s shield revive clearing 120 m, and PNG stat cards."
+          "zh": "科幻深井极速下潜 v5.0：四重地层纹理配翼尖气流丝带与探照灯纵深，新增极速涡流、高压狭缝、单命硬核 4 模式、UTC 每日种子与深潜纪念证。",
+          "en": "Sci-fi shaft plunge v5.0: four textured strata, wingtip trails, floodlight depth, 4 challenge modes, daily seeds, 16 titles, and dive certificates."
         },
         "medium": {
           "zh": "《深井极速坠》V2.1 纯无尽版聚焦打开即坠的高速竖井俯冲。拖动或方向键穿行移动闸门，每 250 米依次循环冰封蓝晶、琥珀高压、赛博霓虹与深渊赤红四重地层；每局可复活一次，瞬间清空前方 120 米障碍并附 3.6 秒闪金护盾。经 64 种子 5000 米可通性验证，结算导出 PNG 战绩卡。",
@@ -3566,8 +3566,8 @@
         {
           "name": "TapTap / Playgama / 小红书",
           "status": {
-            "zh": "V2.1 纯无尽专包就绪",
-            "en": "V2.1 Endless Packs Ready"
+            "zh": "v5.0 四端旗舰包就绪",
+            "en": "v5.0 Flagship Builds Ready"
           }
         }
       ],
