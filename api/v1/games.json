@@ -601,7 +601,7 @@
     {
       "id": "unbox-rush-3d",
       "category": "wave5",
-      "version": "v2.0",
+      "version": "v3.0",
       "releaseBatch": "Wave 8",
       "featured": true,
       "title": {
@@ -609,8 +609,8 @@
         "en": "Unbox Rush 3D"
       },
       "tagline": {
-        "zh": "单指划胶带、捏爆 12 颗气泡膜开 24 款泥塑盲盒，v2.0 新增冷链加急、易碎古董、超级套娃三魔鬼模式与每日挑战 16 称号图鉴。",
-        "en": "Slice tape, pop 12 bubbles, and unbox 24 clay figurines; v2.0 adds Cold-Chain, Fragile Antique, and Matryoshka devil modes, daily seeds, and 16 titles."
+        "zh": "单指划胶带、捏爆 12 颗气泡膜开 24 款盲盒，v3.0 旗舰版升级午后窗光原木工作台、瓦楞肌理、实木暖光展柜与拉丝美工刀拟真音效。",
+        "en": "Slice tape, pop 12 bubbles, and unbox 24 figurines; v3.0 Flagship adds sunlit oak desk, corrugated fiber & tape sheen, warm display shelf, and skippable guide."
       },
       "copy": {
         "short": {
@@ -676,7 +676,7 @@
     {
       "id": "tower-drop-3d",
       "category": "wave5",
-      "version": "v2.0",
+      "version": "v3.0",
       "releaseBatch": "Wave 8",
       "featured": true,
       "title": {
@@ -684,8 +684,8 @@
         "en": "Tower Drop 3D"
       },
       "tagline": {
-        "zh": "看准高空塔吊摆幅与绿区刻度层层落钩，v2.0 新增台风夜吊、晃动窄梁、限时盲吊三魔鬼关与每日挑战 16 称号图鉴。",
-        "en": "Time swinging crane modules into the green zone; v2.0 adds Typhoon Night, Swaying Narrow Beam, and Blind 45s devil stages, daily seeds, and 16 titles."
+        "zh": "看准高空塔吊摆幅与绿区刻度层层落钩，v3.0 旗舰版重制落日天际线、暖灯城市剪影、金属桁架塔吊与发光橱窗楼层。",
+        "en": "Time swinging crane modules into the green zone; v3.0 Flagship adds sunset skyline lighting, metallic truss crane, lit storefronts, skippable guide, and layered foley."
       },
       "copy": {
         "short": {
@@ -751,7 +751,7 @@
     {
       "id": "label-rush-3d",
       "category": "wave5",
-      "version": "v2.0",
+      "version": "v3.0",
       "releaseBatch": "Wave 8",
       "featured": true,
       "title": {
@@ -826,7 +826,7 @@
     {
       "id": "rainy-cat-ramen",
       "category": "wave5",
-      "version": "v2.0",
+      "version": "v3.0",
       "releaseBatch": "Wave 8",
       "featured": true,
       "title": {
