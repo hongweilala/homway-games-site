@@ -1449,7 +1449,7 @@
     {
       "id": "back-to-2008",
       "category": "wave5",
-      "version": "V1",
+      "version": "v3.0",
       "releaseBatch": "Wave 5",
       "featured": true,
       "title": {
@@ -1457,13 +1457,13 @@
         "en": "Back to 2008"
       },
       "tagline": {
-        "zh": "兜里揣着 500 块回到 2008 年，12 轮时代节点 72 项抉择，最后打印一本复古旧存折。",
-        "en": "Return to 2008 with 500 yuan, make 12 era-defining choices, and print a vintage bank passbook."
+        "zh": "揣着 500 块回到 2008 年盛夏老街倒腾生意、押注行情，最后领一本旧存折。v3.0 旗舰版重绘纸艺小卖部与网吧街景，新增 3 种挑战模式与每日种子。",
+        "en": "Return to summer 2008 with 500 yuan to trade goods, catch market swings, and print a vintage passbook. v3.0 Flagship rebuilds the paper-craft street with 3 challenge modes and daily seeds."
       },
       "copy": {
         "short": {
-          "zh": "拿 500 元重回 2008，12 轮真实时代抉择通向 12 种结局，结算领复古旧存折。",
-          "en": "Restart in 2008 with 500 yuan: navigate 12 turning points, 72 choices, and 12 vintage passbook endings."
+          "zh": "纸艺复古经营 v3.0：带 500 元重回 2008 盛夏老街低买高卖、应对突发奇遇，新增黑天鹅等 3 种挑战模式、资产折线与年度存折证。",
+          "en": "Paper-craft 2008 street trading v3.0: buy low, sell high, handle surprise events across 3 challenge modes, daily seeds, 16 titles, and passbook certificates."
         },
         "medium": {
           "zh": "《重开 2008：零花钱翻盘记》是一款剪纸拼贴风时代抉择微游。开局揣着 500 元零花钱，从校门口摆摊卖冰粉、网吧练代打，到一路撞上移动互联网、老房拆迁与潮流风口，中英文各备 12 轮 72 件真实时代事件。每局三分钟收尾，结算自动盖章发一本旧存折鉴定书，解锁 12 种反差结局。",
@@ -1585,7 +1585,7 @@
     {
       "id": "never-your-cone",
       "category": "wave5",
-      "version": "V1",
+      "version": "v3.0",
       "releaseBatch": "Wave 5",
       "featured": false,
       "title": {
@@ -1593,13 +1593,13 @@
         "en": "Never Your Cone"
       },
       "tagline": {
-        "zh": "扮演欠揍的街头冰激凌师傅，在顾客伸手瞬间抽走蛋筒，把对方血压飙上 276 mmHg。",
-        "en": "Play the mischievous ice-cream vendor—snatch the cone at the last millisecond and spike customer blood pressure."
+        "zh": "在暖阳街角当一名戏精冰激凌师傅，看准伸手瞬间翻勺抽走蛋筒。v3.0 旗舰版重绘地中海街景、冷气柜台与大叔假晃表情，新增 3 种高难模式与每日种子。",
+        "en": "Play a cheeky Turkish ice-cream vendor and pull the cone away at the last instant. v3.0 Flagship adds a sunlit street corner, animated expressions, 3 hard modes, and daily seeds."
       },
       "copy": {
         "short": {
-          "zh": "卡最后 120 毫秒抽走蛋筒戏耍 4 类顾客，心电图血压表飙上 276 mmHg 赢执照。",
-          "en": "Pull the cone away in the final 120 ms to troll 4 customer types and spike their blood-pressure meter."
+          "zh": "街头戏耍抢甜筒 v3.0：看准假晃与真递出节奏，重绘地中海暖阳街角与冷气冰激凌柜，新增 3 种高难模式、12 种风味、每日种子与 16 称号。",
+          "en": "Street ice-cream prank timing v3.0: read fake-outs on a sunlit corner with 3 hard modes, 12 flavors, daily seeds, 16 titles, and printable certificates."
         },
         "medium": {
           "zh": "《绝不给你：戏精冰激凌》还原风靡全网的街头耍冰激凌名场面。4 类脾气迥异的顾客轮番伸手抢蛋筒，盯住节奏条等指针冲进红区再果断轻点，卡在最后 120 毫秒即可触发神级戏耍，看对方头顶心电图与血压表一路飙破 276 mmHg。12 轮花式拉扯过后还能领取一张专属「气人摊主血压执照」。",
@@ -1653,7 +1653,7 @@
     {
       "id": "one-stroke-master",
       "category": "wave5",
-      "version": "V1",
+      "version": "v3.0",
       "releaseBatch": "Wave 5",
       "featured": false,
       "title": {
@@ -1661,13 +1661,13 @@
         "en": "One-Stroke Master"
       },
       "tagline": {
-        "zh": "宣纸前气沉丹田，一笔挥毫写完狂草大字，画廊老板当场按笔锋给十档润格并裱成真迹立轴。",
-        "en": "Paint a wild one-stroke calligraphy masterpiece and get it appraised across 10 gallery tiers on a mounted scroll."
+        "zh": "宣纸前一笔写完狂草大字，按笔锋领十档润格并裱成立轴。v3.0 旗舰版重绘紫檀书案与洒金宣纸，升级湿墨飞白物理与 3 种魔鬼模式。",
+        "en": "Paint bold one-stroke calligraphy for 10 gallery tiers on a mounted scroll. v3.0 Flagship rebuilds the rosewood desk and gold-flecked paper with wet/dry ink physics and 3 devil modes."
       },
       "copy": {
         "short": {
-          "zh": "一笔落墨写狂草，中英各 12 题配 10 档画廊润格，赛后自动装裱高清真迹立轴。",
-          "en": "Single-stroke brush calligraphy across 12 bilingual prompts, 10 gallery tiers, and mounted scroll export."
+          "zh": "一笔水墨狂草 v3.0：紫檀书案洒金宣纸配湿墨飞白笔锋与朱砂落印，新增急墨限速、盲纸暗墨、醉笔断墨、每日种子与立轴纪念证。",
+          "en": "One-stroke ink calligraphy v3.0: rosewood desk, wet-and-dry brush physics, 3 devil modes, daily seeds, 16 titles, and mounted scroll certificates."
         },
         "medium": {
           "zh": "《一笔封神：狂草大师》把毛笔狂草做成浓墨重彩的一笔画挑战。中英文各设 12 道字画题目，落笔不许抬手，行笔快慢直接决定枯笔飞白与浓墨晕染。写完立刻由画廊老板按骨架贴合、运笔气势与留白给出 10 档润格估价，还能四倍重绘导出盖满朱砂印章的高清真迹立轴。",
@@ -1721,7 +1721,7 @@
     {
       "id": "orbit-shoe-kick",
       "category": "wave5",
-      "version": "V1",
+      "version": "v3.0",
       "releaseBatch": "Wave 5",
       "featured": false,
       "title": {
@@ -1729,13 +1729,13 @@
         "en": "Orbit Shoe Kick"
       },
       "tagline": {
-        "zh": "童年秋千甩鞋大作战！三拍蓄力对准 45 度甩飞运动鞋，从自家垃圾桶一路飞上 38 万公里月球坑。",
-        "en": "Childhood swing-set shoe launch: nail three golden pumps and fire your sneaker from the trash bin to the Moon."
+        "zh": "踩准秋千三拍蓄力、45 度甩飞帆布鞋，一路冲上 38 万公里月球坑。v3.0 旗舰版打通晚霞操场至近地星空与马赫环音爆，新增 3 种魔鬼风场与每日种子。",
+        "en": "Nail three swing pumps and launch your sneaker at 45 degrees from your backyard bin to the Moon. v3.0 Flagship adds sunset-to-orbit skies, Mach rings, 3 devil modes, and daily wind seeds."
       },
       "copy": {
         "short": {
-          "zh": "秋千三拍蓄力 45 度甩飞鞋，24 站荒诞地标从倒飞垃圾桶一路冲上月球坑洞。",
-          "en": "Three-beat swing timing to launch a sneaker across 24 absurd landmarks, from your trash bin to lunar craters."
+          "zh": "秋千甩鞋发射 v3.0：晚霞操场直穿云海平流层与轨道星空，破音障爆马赫环，新增台风逆流、超重靴、盲角挑战、每日风场与航天纪念证。",
+          "en": "Swing-set sneaker launch v3.0: climb from sunset playground to orbital stars with Mach cones, 24 landmarks, 3 devil modes, daily wind seeds, and mission certificates."
         },
         "medium": {
           "zh": "《荡穿平流层：一脚飞鞋》把童年荡秋千甩鞋的魔性冲动做成微缩景观物理发射游戏。前三次摆动卡准金色区间叠满 3 倍蓄力，第四拍瞄准 45 度一脚踹飞。出脚太早鞋子会倒飞扎进自家垃圾桶（-3.2 米），完美出脚则一路冲穿小区楼顶、平流层、卫星天线直到 384,400 公里的月球坑洞，结算打印一张复古寻鞋车票。",
@@ -1789,7 +1789,7 @@
     {
       "id": "one-stroke-breaker",
       "category": "wave5",
-      "version": "V1",
+      "version": "v3.0",
       "releaseBatch": "Wave 5",
       "featured": true,
       "title": {
@@ -1797,13 +1797,13 @@
         "en": "One-Stroke Breaker"
       },
       "tagline": {
-        "zh": "四秒内一笔画出任意形状的重锤神兵，程序实时算重心与转动惯量，一击砸碎千块砖塔。",
-        "en": "Sketch any weapon in one 4-second stroke—real mass and inertia physics swing it straight through towering brick castles."
+        "zh": "四秒内一笔画出专属重兵，实时算重心与惯量一击砸碎砖塔。v3.0 旗舰版改建黑曜石熔炉工坊，加入淬火剑气、10 材质裂纹砖与 3 种魔鬼模式。",
+        "en": "Sketch any weapon in one 4-second stroke and smash brick towers with real mass and inertia physics. v3.0 Flagship adds an obsidian forge, quenched trails, cracked bricks, and 3 devil modes."
       },
       "copy": {
         "short": {
-          "zh": "四秒一笔手绘兵器，实时计算质量与转动惯量，松手猛挥轰碎 2048 块物理砖塔。",
-          "en": "Draw a weapon in one stroke, calculate real center of mass and inertia, and smash 2,048-brick towers."
+          "zh": "熔炉一笔铸兵粉碎 v3.0：黑曜石工坊铁水淬火成刃，120Hz 物理轰碎 10 材质动态裂纹砖塔，新增 3 种魔鬼模式、每日种子与神兵铭牌证。",
+          "en": "Obsidian-forge draw-and-smash v3.0: forge glowing blades, shatter 10-material cracked brick towers at 120Hz physics across 3 devil modes, daily seeds, and smith certificates."
         },
         "medium": {
           "zh": "《一笔造神兵：万砖粉碎》把创意手绘和硬核刚体物理拧成一记解压重锤。以落笔处为握柄，四秒内一笔勾出武器轮廓，画得越慢越厚重、远端越粗转动惯量越大；松手瞬间兵器自动抡起，狠狠劈向 12 座双语砖塔，千百块低多边形碎砖满屏飞溅，结算可回看慢动作并保存神兵蓝图。",
