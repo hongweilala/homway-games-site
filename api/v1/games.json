@@ -601,7 +601,7 @@
     {
       "id": "unbox-rush-3d",
       "category": "wave5",
-      "version": "v1.0",
+      "version": "v2.0",
       "releaseBatch": "Wave 8",
       "featured": true,
       "title": {
@@ -609,40 +609,40 @@
         "en": "Unbox Rush 3D"
       },
       "tagline": {
-        "zh": "单指划开泥塑快递胶带、连点捏爆 12 颗气泡膜，开箱 24 款原创建模盲盒藏品并 360 度旋转鉴赏。",
-        "en": "Slice parcel tape in one swipe, pop 12 clay bubble-wrap domes, and collect 24 original 3D blind-box figurines."
+        "zh": "单指划胶带、捏爆 12 颗气泡膜开 24 款泥塑盲盒，v2.0 新增冷链加急、易碎古董、超级套娃三魔鬼模式与每日挑战 16 称号图鉴。",
+        "en": "Slice tape, pop 12 bubbles, and unbox 24 clay figurines; v2.0 adds Cold-Chain, Fragile Antique, and Matryoshka devil modes, daily seeds, and 16 titles."
       },
       "copy": {
         "short": {
-          "zh": "泥塑定格风 3D 拆快递解压微游：划胶带、捏爆 12 颗气泡膜、开出 24 款四稀有度盲盒并导出正面签收单。",
-          "en": "Sculpted-clay 3D unboxing micro-game: slice tape, pop 12 bubbles, collect 24 four-tier figurines, and export receipt cards."
+          "zh": "泥塑风 3D 拆快递微游 v2.0：新增加急冷链箱、易碎古董箱、超级套娃盲盒三魔鬼模式、每日挑战种子、16 称号图鉴与 900×1200 签收单。",
+          "en": "Sculpted-clay 3D unboxing game v2.0: adds 3 devil modes (Cold-Chain, Fragile, Matryoshka), daily seed, 16-title codex, and 900x1200 receipt."
         },
         "medium": {
-          "zh": "《拆快递盲盒模拟器 3D》用 Three.js 打造温暖手感泥塑工作台。单指一划裁开纸箱胶带，连点捏爆 12 颗弹性气泡膜，伴随着清脆音效弹开箱盖揭晓 24 款不重样原创建模盲盒（普通、稀有、史诗、离谱四档）。支持自由拖动旋转端详、24 格收藏展柜随时回看，以及正面等比取景的 900×1200 开箱签收单同步保存。",
-          "en": "Unbox Rush 3D brings a warm sculpted-clay workbench to life in Three.js. Swipe down to slice parcel tape, pop 12 snappy bubble-wrap domes, and flip open the cardboard flaps to reveal 24 original 3D collectibles across four rarity tiers (Common, Rare, Epic, and Absurd) with zero-repeat round shuffling. Spin every figurine freely, browse your 24-slot shelf anytime, and save clean orthographic 900x1200 unboxing receipts."
+          "zh": "《拆快递盲盒模拟器 3D》v2.0 在划胶带、捏爆 12 颗气泡与 24 格藏品展柜之上，新增加急冷链箱（化冻倒计时）、易碎古董箱（控刀避红标气囊零损签收）与超级套娃盲盒（外箱、莓紫中箱、金胆内箱三层递进开箱）三道魔鬼模式，并上线每日固定种子挑战、16 称号图鉴与 900×1200 正交签收单导出。",
+          "en": "Unbox Rush 3D v2.0 expands tape slicing, 12-bubble popping, and its 24-slot shelf with three devil modes: Cold-Chain (thaw timer), Fragile Antique (gentle cuts avoiding red airbags for zero-damage sign-off), and Super Matryoshka (three nested boxes ending in a golden core). Includes a seeded daily challenge, 16 persistent titles, and 900x1200 orthographic receipt export."
         },
         "long": {
-          "zh": "《拆快递盲盒模拟器 3D》采用软泥塑定格质感与暖粉桌面配色，Three.js r160 打包单端仅约 137 KB。每箱完整还原拆快递三步爽感：单指沿封条划刀割开胶带、逐颗点爆 12 颗鼓胀气泡膜、掀开纸箱撒出彩带揭晓藏品。24 款原创建模藏品采用整轮不重复洗牌并防跨轮连重，开箱后可自由拖动 360 度检视细节或打开 24 格收藏展柜随时切回已解锁款式；点击签收单由独立正面正交相机输出 900×1200 清晰收藏卡，全套已通过五端包、七封面与 15 秒 60fps 竖屏片本地验收。",
-          "en": "Unbox Rush 3D delivers tactile clay-sculpture unboxing physics in a compact ~137 KB Three.js r160 bundle. Every parcel hits the full three-beat tactile ritual: slice down the tape seam, pop all 12 glossy bubble-wrap domes, and burst the box open in confetti to uncover 24 original sculpted 3D collectibles drawn from a non-repeating 24-item deck. Rotate each piece in 3D, revisit unlocked finds in a persistent 24-slot cabinet, and export crisp front-orthographic 900x1200 unboxing receipts—verified across five platform builds, seven store covers, and a 15-second 60fps vertical reel."
+          "zh": "《拆快递盲盒模拟器 3D》v2.0 延续温暖泥塑工作台与 24 款原创建模盲盒藏品，点击左上角图鉴即可在经典拆箱之外切换加急冷链箱、易碎古董箱与三层递进的超级套娃盲盒，并支持按日期生成固定种子的每日挑战。四个模式各设四个称号共 16 枚自动记录进度，通关可由正面正交相机同步导出 900×1200 签收单。配齐四端 v2.0 过检包、七张 v2 封面与 -15.2 LUFS 15 秒 60fps 竖屏宣传片。",
+          "en": "Unbox Rush 3D v2.0 keeps its tactile clay-sculpture workbench and 24 original 3D figurines while opening three devil modes from the top-left codex: frosty Cold-Chain parcels on a countdown, Fragile Antique crates that penalize rough swipes or popped red airbags, and three-tier Super Matryoshka blind boxes. A deterministic daily challenge and 16 persistent titles round out replayability, with orthographic 900x1200 receipt saving, verified v2.0 multi-platform packages, seven updated covers, and a -15.2 LUFS 15-second 60fps vertical reel."
         }
       },
       "tags": [
         "3D 泥塑解压",
-        "盲盒图鉴",
-        "捏气泡膜",
-        "Wave 8 五端"
+        "v2.0 魔鬼模式",
+        "每日挑战",
+        "16 称号图鉴"
       ],
       "tagsEn": [
         "3D Clay Art",
-        "Blind Box",
-        "Bubble Wrap",
-        "Wave 8"
+        "v2.0 Devil Modes",
+        "Daily Challenge",
+        "16 Titles"
       ],
       "controls": {
-        "zh": "单指沿胶带下滑割箱，连点捏爆 12 颗气泡，拖动旋转鉴赏藏品并查看 24 格展柜",
-        "en": "Swipe down to cut tape, tap to pop 12 bubbles, drag to spin figurines, and open the 24-slot shelf"
+        "zh": "单指划胶带、连点捏爆气泡并拖动旋转藏品；点左上角切换 3 种魔鬼模式、每日挑战、16 称号图鉴与 24 格展柜",
+        "en": "Swipe to cut tape, tap bubbles, and drag to spin figurines; tap top-left for 3 devil modes, daily challenge, 16 titles, and 24-slot shelf"
       },
-      "tech": "HTML5 / Three.js r160 / ~137 KB Flat / Bilingual 5-Platform",
+      "tech": "HTML5 / Three.js r160 / v2.0 Daily Seed + 16 Titles",
       "covers": {
         "landscape": "assets/covers/unbox-rush-3d.jpg",
         "card": "assets/covers/sq/unbox-rush-3d.jpg"
@@ -651,22 +651,22 @@
         {
           "name": "多平台离线包",
           "status": {
-            "zh": "v1.0 五端包、7 封面与 15s 60fps 片过检",
-            "en": "v1.0 5-Platform Packs, 7 Covers & 15s Video Verified"
+            "zh": "v2.0 四端包、7 封面与 -15.2 LUFS 15s 片过检",
+            "en": "v2.0 4-Platform Packs, 7 Covers & -15.2 LUFS 15s Video Verified"
           }
         },
         {
           "name": "TapTap / 小红书",
           "status": {
-            "zh": "小红书 12/12 与 TapTap Play 0 退回过检",
-            "en": "XHS 12/12 & TapTap Play 0-Sendback Verified"
+            "zh": "v2.0 小红书 12/12 与 TapTap Play 0 退回过检",
+            "en": "v2.0 XHS 12/12 & TapTap Play 0-Sendback Verified"
           }
         },
         {
           "name": "Itch.io / Playgama",
           "status": {
-            "zh": "英文包与实体配置过检就绪",
-            "en": "EN Builds Verified Ready"
+            "zh": "v2.0 英文包与实体配置过检就绪",
+            "en": "v2.0 EN Builds Verified Ready"
           },
           "url": "https://hongweilala.itch.io/"
         }
@@ -676,7 +676,7 @@
     {
       "id": "tower-drop-3d",
       "category": "wave5",
-      "version": "v1.0",
+      "version": "v2.0",
       "releaseBatch": "Wave 8",
       "featured": true,
       "title": {
@@ -684,40 +684,40 @@
         "en": "Tower Drop 3D"
       },
       "tagline": {
-        "zh": "盯准高空塔吊摆幅与下方绿区刻度，一层层精准落放集装箱大排档与天台泳池，偏心过头整塔轰然倾倒。",
-        "en": "Time swinging miniature crane modules—stack rooftop pools, night-market stalls, and cargo lofts before center-of-mass topples the tower."
+        "zh": "看准高空塔吊摆幅与绿区刻度层层落钩，v2.0 新增台风夜吊、晃动窄梁、限时盲吊三魔鬼关与每日挑战 16 称号图鉴。",
+        "en": "Time swinging crane modules into the green zone; v2.0 adds Typhoon Night, Swaying Narrow Beam, and Blind 45s devil stages, daily seeds, and 16 titles."
       },
       "copy": {
         "short": {
-          "zh": "微缩工地风 3D 物理叠塔微游：抓准吊臂绿区落下特色楼层叠连击，真实重心累积失稳坍塌并颁高空质检证。",
-          "en": "Miniature-diorama 3D physics stacker: drop themed modules inside the green zone for combos, fight real tilt stability, and save inspection cards."
+          "zh": "微缩工地 3D 物理叠塔微游 v2.0：新增台风夜吊、晃动窄梁、限时盲吊三魔鬼关、每日挑战种子、16 称号图鉴与 900×1200 质检证。",
+          "en": "Miniature-crane 3D stacker v2.0: adds 3 devil stages (Typhoon Night, Narrow Beam, Blind 45s), daily seed, 16-title codex, and 900x1200 certificate."
         },
         "medium": {
-          "zh": "《极限叠叠乐：工地吊塔 3D》以微缩建筑模型质感还原高空吊装叠楼的刺激手感。开局示范即点即接管，看准指针掠过绿区干脆落钩，把深夜大排档、天台泳池、萌猫橱窗与货柜间一节节严丝合缝叠上云端；连续完美对齐触发连击加速，一旦重心偏斜超限整座高楼将带物理重力与翻滚特效轰然坍塌，结算导出 900×1200 高空建筑质检证。",
-          "en": "Tower Drop 3D pairs crisp miniature-diorama lighting with unforgiving center-of-mass stacking physics. Take over from the live demo in a single tap, release the crane hook right inside the green zone to stack night-market stalls, sky pools, cat rooms, and cargo blocks, and chain perfect landings—or watch an off-center tower tip and crash into tumbling blocks before exporting a 900x1200 field inspection certificate."
+          "zh": "《极限叠叠乐：工地吊塔 3D》v2.0 在高空吊装叠楼与重心失稳坍塌的基础上，新增台风夜吊（双探照灯与阵风吹偏）、晃动窄梁（楼层收窄至 76% 且底座摆动）与限时盲吊（45 秒班次且临近落点淡隐参考线）三道魔鬼关卡，上线每日固定种子挑战、16 称号图鉴与 900×1200 安全质检证同步保存。",
+          "en": "Tower Drop 3D v2.0 expands its center-of-mass crane stacker with three devil stages: Typhoon Night (searchlights and gust drift), Swaying Narrow Beam (76% width over an oscillating girder), and Blind 45s (countdown shift with fading drop guides). Also adds deterministic daily challenges, 16 collectible titles, and instant 900x1200 safety inspection certificates."
         },
         "long": {
-          "zh": "《极限叠叠乐：工地吊塔 3D》基于 Three.js r160 构建纯前端微缩工地 3D 场景，单端平铺包约 127 KB。高空黄色塔吊携各色主题集装箱楼层（SKY POOL、深夜大排档、CARGO 01、萌猫窗等）来回摆荡，玩家通过点击屏幕或空格在绿区瞬间松钩：精准对齐会触发完美连击与节奏递进，偏移累积则会令整座塔身持续倾斜直至突破失稳临界点、触发逐层重力倾倒与屋面反弹。结算自动颁发 900×1200 高空建筑质检证并支持同步保存，五端包、七张封面与 15 秒 60fps 竖屏片均已过本地审计与实玩验收。",
-          "en": "Tower Drop 3D renders a tactile miniature construction site in a ~127 KB Three.js r160 bundle. A towering yellow jib crane swings distinct themed modules—Sky Pools, Night Market stalls, Cargo 01 units, and cozy cat rooms—across the rooftop pad. Tap or press Space as the alignment needle crosses green to build combo streaks; accumulated eccentric offsets visibly lean the structure until gravity and momentum topple the stack in dramatic cascade. Export a 900x1200 architectural field inspection card on collapse, backed by five verified platform builds, seven covers, and a 15-second 60fps vertical showcase."
+          "zh": "《极限叠叠乐：工地吊塔 3D》v2.0 基于 Three.js r160 呈现微缩工地与天台泳池、大排档等主题模块，保留点击与空格松钩及真实重心逐层坍塌反馈。点开左上角图鉴可切换台风夜吊、晃动窄梁、限时盲吊三大魔鬼关与按日期锁定的每日挑战，四模式共 16 枚称号本地持久记录，结算内嵌当前 3D 吊塔快照同步导出 900×1200 质检证。配齐四端 v2.0 过检包、七张 v2 封面与 -15.9 LUFS 15 秒 60fps 竖屏宣传片。",
+          "en": "Tower Drop 3D v2.0 builds on its Three.js r160 miniature construction diorama and cascading center-of-mass collapse physics. Open the top-left codex to take on Typhoon Night with live wind alerts, Swaying Narrow Beam at 76% deck width, Blind 45s with vanishing alignment guides, or a seeded Daily Challenge. Sixteen persistent titles across four modes and a saveable 900x1200 inspection certificate embedding your tower snapshot ship alongside verified v2.0 multi-platform packs, seven updated covers, and a -15.9 LUFS 15-second 60fps vertical reel."
         }
       },
       "tags": [
         "3D 物理叠塔",
-        "微缩工地",
-        "重心坍塌",
-        "Wave 8 五端"
+        "v2.0 魔鬼关",
+        "每日挑战",
+        "16 称号图鉴"
       ],
       "tagsEn": [
         "3D Physics Stack",
-        "Miniature Crane",
-        "Tower Collapse",
-        "Wave 8"
+        "v2.0 Devil Modes",
+        "Daily Challenge",
+        "16 Titles"
       ],
       "controls": {
-        "zh": "盯准底部指针滑入绿区，点屏或按空格松钩落楼，偏心坍塌后保存质检证并一秒重开",
-        "en": "Tap or press Space when the needle hits green to drop each floor; save your inspection card and retry"
+        "zh": "盯准绿区点屏或按空格松钩落楼，点左上角切换 3 个魔鬼关、每日挑战与 16 称号图鉴",
+        "en": "Tap or press Space inside green to drop floors; tap top-left for 3 devil modes, daily challenge, and 16-title book"
       },
-      "tech": "HTML5 / Three.js r160 / ~127 KB Flat / Bilingual 5-Platform",
+      "tech": "HTML5 / Three.js r160 / v2.0 Daily Seed + 16 Titles",
       "covers": {
         "landscape": "assets/covers/tower-drop-3d.jpg",
         "card": "assets/covers/sq/tower-drop-3d.jpg"
@@ -726,22 +726,22 @@
         {
           "name": "多平台离线包",
           "status": {
-            "zh": "v1.0 五端包、7 封面与 15s 60fps 片过检",
-            "en": "v1.0 5-Platform Packs, 7 Covers & 15s Video Verified"
+            "zh": "v2.0 四端包、7 封面与 -15.9 LUFS 15s 片过检",
+            "en": "v2.0 4-Platform Packs, 7 Covers & -15.9 LUFS 15s Video Verified"
           }
         },
         {
           "name": "TapTap / 小红书",
           "status": {
-            "zh": "小红书 12/12 与 TapTap Play 0 退回过检",
-            "en": "XHS 12/12 & TapTap Play 0-Sendback Verified"
+            "zh": "v2.0 小红书 12/12 与 TapTap Play 0 退回过检",
+            "en": "v2.0 XHS 12/12 & TapTap Play 0-Sendback Verified"
           }
         },
         {
           "name": "Itch.io / Playgama",
           "status": {
-            "zh": "英文包与实体配置过检就绪",
-            "en": "EN Builds Verified Ready"
+            "zh": "v2.0 英文包与实体配置过检就绪",
+            "en": "v2.0 EN Builds Verified Ready"
           },
           "url": "https://hongweilala.itch.io/"
         }
