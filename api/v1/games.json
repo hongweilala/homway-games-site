@@ -526,7 +526,7 @@
     {
       "id": "midnight-vending",
       "category": "wave5",
-      "version": "v1.0",
+      "version": "v3.0",
       "releaseBatch": "Wave 8",
       "featured": true,
       "title": {
@@ -534,13 +534,13 @@
         "en": "Midnight Vending"
       },
       "tagline": {
-        "zh": "雨夜微缩巷口值守一台复古饮料机，听怪客暗号投币按键出货，遇卡货连拍机身解锁隐藏奇葩罐。",
-        "en": "Run a glowing miniature alley vending machine in the rain—decode midnight regulars, tap rows, and whack jammed cans loose."
+        "zh": "雨夜巷口守着一台复古饮料机，听怪客暗号投币按键出货，拍机救卡货。v3.0 旗舰版重绘砖墙灯串与拉丝金属机身，新增 3 种挑战模式与每日种子。",
+        "en": "Tend a glowing retro vending machine on a rainy stone alley: decode regulars, punch the keypad, and whack jammed cans loose. v3.0 Flagship adds wet brick reflections, 3 challenge modes, and daily seeds."
       },
       "copy": {
         "short": {
-          "zh": "微缩雨夜贩卖机值班微游：三分钟服务 12 位夜行怪客，按暗号投币按键出货、拍机救卡货，集齐 20 款奇葩饮料图鉴。",
-          "en": "Miniature rainy-alley vending micro-game: serve 12 midnight visitors, whack jammed cans free, and collect 20 quirky drinks."
+          "zh": "雨夜贩卖机值班 v3.0：听 12 位怪客暗号投币出货、三连拍救卡货、集齐 20 罐图鉴，新增暴雨高峰等 3 种挑战、每日种子与 16 称号。",
+          "en": "Rainy-alley vending shift v3.0: serve 12 regulars, whack jammed cans, collect 20 quirky drinks, plus 3 challenge modes, daily seeds, and 16 titles."
         },
         "medium": {
           "zh": "《深夜自动贩卖机》把一台亮着暖灯的复古自动贩卖机搬进湿润青石板雨夜巷口。开局半秒演示点屏即接班，三分钟内读懂 12 位夜行怪客的暗号，投币按准 4×5 发光按键或直点橱窗出货；遇到卡货立刻连拍机身三下救出卡罐并触发隐藏款。全作内置 20 款奇葩饮料图鉴（含 4 款隐藏彩蛋罐）、中英双语切换与 900×1200 复古补货小票导出。",
@@ -976,7 +976,7 @@
     {
       "id": "whale-inn",
       "category": "wave5",
-      "version": "v1.0",
+      "version": "v3.0",
       "releaseBatch": "Wave 8",
       "featured": true,
       "title": {
@@ -984,13 +984,13 @@
         "en": "Whale Inn"
       },
       "tagline": {
-        "zh": "开在星海巨鲸背上的三分钟轻经营旅馆，安排 9 位旅客住进心仪房间、攒满心愿摇铃赚双倍小费。",
-        "en": "Three-minute cozy inn perched on a starlit whale—match 9 travelers to favorite rooms and ring the wish bell for 2x tips."
+        "zh": "在星海巨鲸背上打理暖灯旅馆，安排 9 位夜航旅客入住并摇铃开启双倍小费。v3.0 旗舰版加入流动极光、三阁木屋升级、4 条航线与每日航程。",
+        "en": "Run a warm lantern inn atop a starlit whale: seat 9 travelers and ring the bell for 2x tips. v3.0 Flagship adds drifting aurora, cabin upgrades, 4 routes, and daily voyages."
       },
       "copy": {
         "short": {
-          "zh": "星海巨鲸背上的三分钟旅馆微游，点房牌安排 9 位旅客入住并打扫，攒满五次心愿摇铃触发双倍收益。",
-          "en": "3-minute whale-back cozy inn micro-game: seat 9 travelers, tidy rooms, and ring the wish bell for 7s double tips."
+          "zh": "巨鲸背上的三分钟旅馆经营 v3.0：升级三阁暖光木屋、招呼 9 位旅客、摇铃触发极光双倍，新增 4 种航线、每日种子与航海日志纪念证。",
+          "en": "3-minute whale-back inn sim v3.0: upgrade glowing cabins, seat 9 travelers, trigger aurora 2x rushes, plus 4 routes, daily voyages, and logbook certificates."
         },
         "medium": {
           "zh": "《鲸上夜航》把一家暖灯穹顶旅馆建在破浪前行的星海巨鲸背上。单指点房牌就能接手经营：把 9 位性格各异的夜航旅客送进心仪房间拿高额小费，退房后及时打扫腾空；每攒够 5 次心愿即可摇响清房金铃并触发 7 秒双倍热潮。三分钟赚够 3200 就能给船票盖上满载章，集齐旅客红印写满航海手账。",
@@ -1112,7 +1112,7 @@
     {
       "id": "clay-press-asmr-3d",
       "category": "wave5",
-      "version": "V1",
+      "version": "v3.0",
       "releaseBatch": "Wave 6D",
       "featured": true,
       "title": {
@@ -1120,13 +1120,13 @@
         "en": "100-Ton Clay Press 3D"
       },
       "tagline": {
-        "zh": "拉下百吨工业液压杆，把 12 种高质感 3D 奇葩物品压成爆浆薄饼，压力表飙红瞬间触发慢动作特写。",
-        "en": "Drop a 100-ton hydraulic press onto 12 tactile 3D objects, watch pressure spike into red, and trigger slow-mo splats."
+        "zh": "拉下百吨工业液压杆压爆 12 种分层实物，压力表飙红瞬间触发慢动作特写。v3.0 旗舰版重制拉丝钢测试舱、3 种挑战模式与每日试样。",
+        "en": "Drive a 100-ton hydraulic press through 12 layered 3D objects with redline slow-mo splats. v3.0 Flagship rebuilds the steel test bay with 3 challenge modes, daily specimens, and 16 titles."
       },
       "copy": {
         "short": {
-          "zh": "3D 工业风百吨液压机解压微游，12 款分层实物软泥爆浆形变，配实时压力表与质检报告单。",
-          "en": "3D hydraulic press ASMR micro-game: crush 12 layered tactile objects with pressure telemetry and lab receipts."
+          "zh": "3D 百吨液压机解压微游 v3.0：12 款分层实物软泥爆浆形变，重制工业测试舱与实景压力表，新增 3 种挑战、每日种子与质检纪念证。",
+          "en": "3D hydraulic press ASMR micro-game v3.0: crush 12 layered specimens in a rebuilt steel test bay with 3 challenge modes, daily seeds, and lab certificates."
         },
         "medium": {
           "zh": "《百吨液压机：万物爆浆 3D》采用 WebGL 实时软体形变与多材质爆浆粒子，让你亲手操纵一台百吨级工业液压机。按住手柄控速下压，从多层彩虹软泥、玻璃泡珠、烤芝士砖到复古磁带等 12 款实物逐一压碎爆浆，实时压力表飙进红区瞬间切入慢动作特写，压完还能打印一张实验室力学破坏报告单。",
@@ -1179,7 +1179,7 @@
     {
       "id": "pour-999-tea",
       "category": "wave5",
-      "version": "V1",
+      "version": "v3.0",
       "releaseBatch": "Wave 7",
       "featured": true,
       "title": {
@@ -1187,13 +1187,13 @@
         "en": "99.9% Iced Tea Pour"
       },
       "tagline": {
-        "zh": "盯死玻璃杯口微微鼓起的表面张力弯月面，手抖多倒一滴当场溢桌，稳在 99.9% 直接封神。",
-        "en": "Pour iced tea right up to a trembling 99.9% surface-tension meniscus—one extra drop spills the whole glass."
+        "zh": "盯死杯口微微鼓起的表面张力收壶，多倒一滴当场溢桌，稳在 99.9% 过关。v3.0 旗舰版重做折光厚壁玻璃与焦散光斑，新增盲倒、晃车与连倒挑战。",
+        "en": "Stop pouring right on a bulging 99.9% meniscus: one extra drop spills the glass. v3.0 Flagship adds refractive glass, sunlit caustics, blind/train/streak modes, and daily seeds."
       },
       "copy": {
         "short": {
-          "zh": "单指按住倾倒琥珀冰茶，靠表面张力停在 99.9% 极限满杯，多滴一毫当场漫桌翻车。",
-          "en": "One-finger iced tea pouring precision: stop at a bulging 99.9% meniscus without spilling a single drop."
+          "zh": "强迫症倒冰茶微游 v3.0：12 款异形杯配折光焦散与浮冰物理，稳停 99.9% 领纪念证，新增听音盲倒、摇晃列车、连倒五杯与每日特调。",
+          "en": "Precision iced-tea pouring v3.0: 12 glasses with refractive caustics, ice buoyancy, blind/train/5-cup modes, daily pours, and printable certificates."
         },
         "medium": {
           "zh": "《刚好接满 99.9%：强迫症倒冰茶》专治强迫症与手抖党。按住屏幕抬壶倒茶，冰块咔哒浮起、绵密茶沫漫向杯沿，液面在 98% 后会因表面张力微微凸出玻璃口。松手太早显得小气，多按几十毫秒茶水立刻决堤溢满吧台；十二款造型各异的杯具逐关刁难，通关颁发精准度鉴定证书。",
