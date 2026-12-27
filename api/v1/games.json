@@ -2964,7 +2964,7 @@
     {
       "id": "quilt-vigil",
       "category": "h5",
-      "version": "V1",
+      "version": "v5.0",
       "releaseBatch": "Classic H5",
       "featured": false,
       "title": {
@@ -2972,13 +2972,13 @@
         "en": "Quilt Vigil: 03:00 AM"
       },
       "tagline": {
-        "zh": "凌晨三点偷偷躲被窝打游戏，听到门外脚步声立刻熄屏装睡，熬到天亮不穿帮就赢。",
-        "en": "Sneak late-night gaming under the blanket—hear footsteps outside, kill the screen, and fake sleep until dawn."
+        "zh": "凌晨三点躲被窝偷打掌机，听脚步声秒松手装睡并踢被散热防憋咳。v5.0 旗舰版升级五层卧室三点光影、4 种模式、UTC 每日种子与 16 称号。",
+        "en": "Sneak 3 AM handheld gaming under the duvet, drop into fake sleep on footsteps, and kick the blanket to vent heat. v5.0 Flagship adds 5-layer lighting, 4 modes, daily seeds, and 16 titles."
       },
       "copy": {
         "short": {
-          "zh": "凌晨三点躲被窝偷玩装睡生存微游，听脚步声秒熄屏，一秒穿帮当场没收。",
-          "en": "3 AM under-the-blanket stealth survival: listen for footsteps, fake sleep on cue, and survive till sunrise."
+          "zh": "凌晨三点躲被窝偷玩装睡生存微游 v5.0：保留 120ms 收被余量，新增闷热踢被散热、4 挑战模式、UTC 每日种子、16 称号与通宵纪念证。",
+          "en": "3 AM blanket-stealth survival v5.0: 120ms tuck forgiveness, blanket heat venting, 4 modes, daily seeds, 16 titles, and souvenir certificates."
         },
         "medium": {
           "zh": "《被窝战神：凌晨三点》精准戳中童年熬夜偷玩的刺激记忆。趁爸妈没巡房赶紧亮屏刷分冲关，门缝刚漏光或传来拖鞋脚步声就得一秒钻回被窝装睡，呼吸太急或屏幕余光没收好立刻暴露被抓现行，惊险又好笑。",
@@ -2992,14 +2992,14 @@
       "tags": [
         "装睡潜行",
         "深夜喜剧",
-        "童年共鸣",
-        "三轨就绪"
+        "踢被散热",
+        "v5.0"
       ],
       "tagsEn": [
         "Stealth Comedy",
         "3 AM Survival",
-        "One-Button",
-        "Multi-Track"
+        "Heat Venting",
+        "v5.0"
       ],
       "controls": {
         "zh": "按住躲被窝偷玩，听见脚步声立刻松手装睡",
@@ -3020,10 +3020,10 @@
           "url": "https://hongweilala.itch.io/"
         },
         {
-          "name": "TapTap / Playgama",
+          "name": "TapTap / Playgama / 小红书",
           "status": {
-            "zh": "三轨本地包就绪",
-            "en": "3-Track Builds Ready"
+            "zh": "v5.0 四端旗舰包就绪",
+            "en": "v5.0 Flagship Builds Ready"
           }
         }
       ],
@@ -3032,7 +3032,7 @@
     {
       "id": "kiln-wobble",
       "category": "h5",
-      "version": "V1",
+      "version": "v5.0",
       "releaseBatch": "Classic H5",
       "featured": false,
       "title": {
@@ -3040,13 +3040,13 @@
         "en": "Kiln Wobble: Oddity Appraisal"
       },
       "tagline": {
-        "zh": "拉坯一不小心拉歪成抽象奇葩陶罐，烧出窑竟让鉴宝专家连夜争相报价。",
-        "en": "Spin wobbly, hilariously lopsided pottery on the wheel—then fire it and watch experts bid wildly."
+        "zh": "单指拉坯故意拉歪、刷釉进龙窑控火，烧出离谱奇葩古玩让专家当场盖章估价。v5.0 旗舰版升级固定步长物理、离屏窑坊光影、4 模式与 16 鉴宝图鉴。",
+        "en": "Throw lopsided pottery, glaze it, and fire the dragon kiln for deadpan antique appraisals. v5.0 Flagship adds fixed-step physics, baked kiln lighting, 4 modes, and 16 titles."
       },
       "copy": {
         "short": {
-          "zh": "拉坯烧窑鉴宝喜剧微游，手抖拉歪照样进窑烧成奇葩名瓷，等专家离谱估价。",
-          "en": "Spin wonderfully wobbly pottery on the wheel, fire it in the kiln, and collect absurd antique appraisals."
+          "zh": "拉坯烧窑鉴宝喜剧微游 v5.0：保留 61 环拉坯与龙窑玩法，新增塌坯喜剧物理、4 模式、UTC 每日窑约、16 器物称号与鉴宝纪念证。",
+          "en": "Kiln Wobble v5.0: 61-ring lathe pottery, slapstick wobble physics, 4 modes, daily kiln seeds, 16 titles, and stamped appraisal certificates."
         },
         "medium": {
           "zh": "《歪窑神匠：泥火鉴宝录》把传统拉坯陶艺做成反差感十足的鉴宝喜剧。在飞转的陶轮上双指塑形、刷釉、进窑控火，哪怕手抖拉成歪脖怪瓶，出窑开盲盒依然可能烧出窑变神釉，被鉴宝专家一本正经吹成传世孤品。",
@@ -3061,13 +3061,13 @@
         "拉坯陶艺",
         "鉴宝喜剧",
         "泥火国风",
-        "三轨就绪"
+        "v5.0"
       ],
       "tagsEn": [
         "Pottery Wheel",
         "Appraisal Comedy",
         "Craft Sim",
-        "Multi-Track"
+        "v5.0"
       ],
       "controls": {
         "zh": "拖拉泥坯塑形，刷釉控温出窑鉴宝",
@@ -3088,10 +3088,10 @@
           "url": "https://hongweilala.itch.io/"
         },
         {
-          "name": "TapTap / Playgama",
+          "name": "TapTap / Playgama / 小红书",
           "status": {
-            "zh": "三轨本地包就绪",
-            "en": "3-Track Builds Ready"
+            "zh": "v5.0 四端旗舰包就绪",
+            "en": "v5.0 Flagship Builds Ready"
           }
         }
       ],
@@ -3304,21 +3304,21 @@
     {
       "id": "gag-panel-comic",
       "category": "h5",
-      "version": "V3",
+      "version": "v5.0",
       "releaseBatch": "Classic H5",
       "featured": false,
       "title": {
         "zh": "四格整活漫画",
-        "en": "GagPanel V3"
+        "en": "GagPanel v5"
       },
       "tagline": {
-        "zh": "逐格拍板决定剧情走向的互动四格漫画，选正经选项还是离谱神展开全由你定。",
-        "en": "Interactive 4-panel gag comics where every panel choice steers the punchline toward sanity or total absurdity."
+        "zh": "完整继承 3 篇故事、24 条因果结局与 51 张粗描边手绘 SVG 原画，逐格亲手选招导演出神反转。v5.0 旗舰版升级漫画家绘图桌台灯光影、4 种导演模式与 UTC 每日挑战。",
+        "en": "Preserves all 3 stories, 24 branching endings, and 51 hand-inked SVG panels. v5.0 Flagship upgrades the walnut drafting-desk lighting, 4 director modes, daily seeds, and 16 titles."
       },
       "copy": {
         "short": {
-          "zh": "逐格选分支演完爆笑神反转的互动四格漫画微游，V3 升级选择分支，Itch 已上线。",
-          "en": "Branching interactive 4-panel comedy strips where your choices craft outrageous punchlines, live on Itch.io."
+          "zh": "互动四格整活漫画 v5.0：51 张手绘 SVG 原画 × 24 种反转结局，新增 4 种导演模式、UTC 每日整活种子、16 称号与四格长图纪念证。",
+          "en": "GagPanel v5.0: 51 hand-inked SVG panels across 24 branching endings, 4 director modes, daily challenges, 16 titles, and shareable comic certificates."
         },
         "medium": {
           "zh": "《四格整活漫画》V3 把静态四格漫变成了可以亲手导演反转的互动剧场。每一格给出截然不同的损招或正经应对，你的选择会立刻重绘后续分镜并拼出意想不到的离谱结局，演完还能存图发给朋友看，已在 Itch.io 上线。",
@@ -3331,15 +3331,15 @@
       },
       "tags": [
         "四格漫画",
-        "互动分支",
-        "冷幽默",
-        "在线直玩"
+        "51张SVG",
+        "24种结局",
+        "v5.0"
       ],
       "tagsEn": [
         "4-Panel Comic",
-        "Branching Gag",
-        "Interactive Story",
-        "Play Online"
+        "51 Hand-Inked SVGs",
+        "24 Endings",
+        "v5.0"
       ],
       "controls": {
         "zh": "逐格点选剧情分支，解锁隐藏反转结局",
@@ -3354,16 +3354,16 @@
         {
           "name": "Itch.io",
           "status": {
-            "zh": "已上线",
-            "en": "Live on Itch.io"
+            "zh": "已上线（v5.0 旗舰包就绪）",
+            "en": "Live on Itch.io (v5.0 Ready)"
           },
           "url": "https://hongweilala.itch.io/gagpanel"
         },
         {
-          "name": "TapTap / Playgama",
+          "name": "TapTap / Playgama / 小红书",
           "status": {
-            "zh": "V3 专包就绪",
-            "en": "V3 Builds Ready"
+            "zh": "v5.0 四端旗舰包就绪",
+            "en": "v5.0 Flagship Builds Ready"
           }
         }
       ],
@@ -3984,7 +3984,7 @@
     {
       "id": "taptap-tool-silvercity",
       "category": "h5",
-      "version": "V1",
+      "version": "v5.0",
       "releaseBatch": "TapTap H5",
       "featured": false,
       "title": {
@@ -3992,13 +3992,13 @@
         "en": "Silver City Detective Notebook"
       },
       "tagline": {
-        "zh": "单文件纯离线侦探线索整理与案卷笔记 H5 手账，帮推理玩家理清人物关系与疑点时间线。",
-        "en": "Single-file offline detective notebook for organizing clues, timelines, and suspect notes cleanly."
+        "zh": "白银城离线侦探手账 v5.0：完整保留弹药保底卷积计算、5000 次固定种子模拟、小队雷达、240 体力倒计时与红线推演板，升级胡桃木三点光影桌案与 16 侦探称号。",
+        "en": "Offline Silver City detective companion v5.0: exact pity convolution, 5,000-run seeded sim, squad radar, 240 stamina tracker, red-string board, and walnut-desk lighting."
       },
       "copy": {
         "short": {
-          "zh": "单文件离线侦探推理手账小工具，随手梳理线索、人物关系与疑点清单。",
-          "en": "Offline single-file detective notebook for tracking clues, suspects, and mystery timelines."
+          "zh": "白银侦探手账 v5.0：离线保底分布模拟、四人小队雷达、体力清账与六证物红线推演板，搭配冷暖三点光影桌案与走时怀表反馈。",
+          "en": "Silver City Detective Notebook v5.0: offline pity simulator, 4-member squad radar, stamina tracker, and red-string clue board with walnut desk shaders."
         },
         "medium": {
           "zh": "《白银侦探手账》是一款零依赖、离线打开即用的侦探风互动笔记页面。内置案卷线索卡片、人物关系备忘与疑点勾选清单，本地自动保存不丢记录，帮热爱推理解谜与剧情游戏的玩家边玩边盘清细节。",
@@ -4013,13 +4013,13 @@
         "互动手账",
         "侦探线索",
         "离线单页",
-        "TapTap 包就绪"
+        "v5.0"
       ],
       "tagsEn": [
         "Companion Notebook",
         "Mystery Clues",
         "Offline HTML",
-        "TapTap Ready"
+        "v5.0"
       ],
       "controls": {
         "zh": "点选分页记录线索、勾画疑点与人物备忘",
@@ -4032,10 +4032,10 @@
       },
       "platforms": [
         {
-          "name": "TapTap",
+          "name": "TapTap / Playgama / 小红书",
           "status": {
-            "zh": "规范包待命",
-            "en": "TapTap Package Ready"
+            "zh": "v5.0 四端旗舰包就绪",
+            "en": "v5.0 Flagship Builds Ready"
           }
         },
         {
@@ -4052,7 +4052,7 @@
     {
       "id": "taptap-tool-starvalley",
       "category": "h5",
-      "version": "V1",
+      "version": "v5.0",
       "releaseBatch": "TapTap H5",
       "featured": false,
       "title": {
@@ -4060,13 +4060,13 @@
         "en": "Star Valley Farm Planner"
       },
       "tagline": {
-        "zh": "田园模拟经营玩家的纯离线 H5 规划手账，一页记清作物周期、送礼清单与每日待办。",
-        "en": "Offline H5 companion planner for cozy farm-sim players to track crop cycles, gifts, and daily checklists."
+        "zh": "星岛经营手账 v5.0：完整保留作物收支核算、瓜果茶体力循环、10 道煮锅食谱、星空码/礼包码与每日打卡，升级四季实木书桌烘焙纹理、印章动效与 16 称号。",
+        "en": "Star Valley Farm Planner v5.0: crop profit math, fruit-tea stamina loop, 10 pot recipes, star codes, daily checklists, plus seasonal wood-desk lighting and 16 titles."
       },
       "copy": {
         "short": {
-          "zh": "田园种田经营离线规划手账，作物排期、居民喜好与每日清单本地一键勾选。",
-          "en": "Offline cozy farm-sim planner for crop schedules, villager gifts, and daily checklists."
+          "zh": "星岛经营手账 v5.0：离线作物收益核算、10 道煮锅备菜、公开星空码与零点重置打卡，升级四季晨光实木书桌质感与 JSON 备份恢复。",
+          "en": "Star Valley Farm Planner v5.0: offline crop economics, 10 recipes, star codes, daily checklists, seasonal desk lighting, and JSON backup."
         },
         "medium": {
           "zh": "《星岛经营手账》是为模拟经营与种田玩家打造的轻巧单页离线手账。切页即可管理季节作物收获周期、收集目标与每日必做勾选清单，整包仅约 20 KB、打开秒加载、数据自动留在本地浏览器，已在本地完成 TapTap 打包验证。",
@@ -4080,14 +4080,14 @@
       "tags": [
         "田园手账",
         "经营规划",
-        "20 KB 离线",
-        "TapTap 包就绪"
+        "四季书桌",
+        "v5.0"
       ],
       "tagsEn": [
         "Farm Planner",
         "Cozy Checklist",
-        "20 KB Offline",
-        "TapTap Ready"
+        "Seasonal Desk",
+        "v5.0"
       ],
       "controls": {
         "zh": "切换分页勾选待办与记录季节规划",
@@ -4100,10 +4100,10 @@
       },
       "platforms": [
         {
-          "name": "TapTap",
+          "name": "TapTap / Playgama / 小红书",
           "status": {
-            "zh": "规范包待命",
-            "en": "TapTap Package Ready"
+            "zh": "v5.0 四端旗舰包就绪",
+            "en": "v5.0 Flagship Builds Ready"
           }
         },
         {
