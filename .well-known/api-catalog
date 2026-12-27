@@ -1,26 +1,26 @@
 {
   "linkset": [
     {
-      "anchor": "https://hongweilala.github.io/homway-games-site/api/v1/games.json",
+      "anchor": "https://homway-games.pages.dev/api/v1/games.json",
       "service-desc": [
         {
-          "href": "https://hongweilala.github.io/homway-games-site/openapi.json",
+          "href": "https://homway-games.pages.dev/openapi.json",
           "type": "application/openapi+json"
         }
       ],
       "service-doc": [
         {
-          "href": "https://hongweilala.github.io/homway-games-site/llms.txt",
+          "href": "https://homway-games.pages.dev/llms.txt",
           "type": "text/plain"
         },
         {
-          "href": "https://hongweilala.github.io/homway-games-site/press-kit.html",
+          "href": "https://homway-games.pages.dev/press-kit.html",
           "type": "text/html"
         }
       ],
       "status": [
         {
-          "href": "https://hongweilala.github.io/homway-games-site/api/v1/games.json",
+          "href": "https://homway-games.pages.dev/api/v1/games.json",
           "type": "application/json"
         }
       ]

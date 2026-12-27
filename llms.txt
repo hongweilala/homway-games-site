@@ -3,11 +3,11 @@
 > Homway 独立游戏工坊公开作品总站（SSOT）。收录纯个人原创 H5 小游戏、Wave 5–8 微游新品、Windows 贴边桌面宠物、派对乱斗《喜剧派对》及三款网页版开源像素开发工具。
 
 ## 核心入口
-- 作品官网首页: https://hongweilala.github.io/homway-games-site/
-- 媒体与上架资料包 (Press Kit): https://hongweilala.github.io/homway-games-site/press-kit.html
-- 全量结构化目录 JSON: https://hongweilala.github.io/homway-games-site/api/v1/games.json
-- OpenAPI 3.1 接口说明: https://hongweilala.github.io/homway-games-site/openapi.json
-- RFC 9727 API 目录: https://hongweilala.github.io/homway-games-site/.well-known/api-catalog
+- 作品官网首页: https://homway-games.pages.dev/
+- 媒体与上架资料包 (Press Kit): https://homway-games.pages.dev/press-kit.html
+- 全量结构化目录 JSON: https://homway-games.pages.dev/api/v1/games.json
+- OpenAPI 3.1 接口说明: https://homway-games.pages.dev/openapi.json
+- RFC 9727 API 目录: https://homway-games.pages.dev/.well-known/api-catalog
 - 作者 Itch.io 主页: https://hongweilala.itch.io/
 
 ## 作品统计
@@ -62,8 +62,8 @@
 - `midnight-vending` (v1.0): 深夜自动贩卖机 / Midnight Vending — 微缩雨夜贩卖机值班微游：三分钟服务 12 位夜行怪客，按暗号投币按键出货、拍机救卡货，集齐 20 款奇葩饮料图鉴。 EN: Miniature rainy-alley vending micro-game: serve 12 midnight visitors, whack jammed cans free, and collect 20 quirky drinks. [Itch.io / Playgama (https://hongweilala.itch.io/)]
 - `unbox-rush-3d` (v2.0): 拆快递盲盒模拟器 3D / Unbox Rush 3D — 泥塑风 3D 拆快递微游 v2.0：新增加急冷链箱、易碎古董箱、超级套娃盲盒三魔鬼模式、每日挑战种子、16 称号图鉴与 900×1200 签收单。 EN: Sculpted-clay 3D unboxing game v2.0: adds 3 devil modes (Cold-Chain, Fragile, Matryoshka), daily seed, 16-title codex, and 900x1200 receipt. [Itch.io / Playgama (https://hongweilala.itch.io/)]
 - `tower-drop-3d` (v2.0): 极限叠叠乐：工地吊塔 3D / Tower Drop 3D — 微缩工地 3D 物理叠塔微游 v2.0：新增台风夜吊、晃动窄梁、限时盲吊三魔鬼关、每日挑战种子、16 称号图鉴与 900×1200 质检证。 EN: Miniature-crane 3D stacker v2.0: adds 3 devil stages (Typhoon Night, Narrow Beam, Blind 45s), daily seed, 16-title codex, and 900x1200 certificate. [Itch.io / Playgama (https://hongweilala.itch.io/)]
-- `label-rush-3d` (v1.0): 极速贴标机 3D / Label Rush 3D — 松柏绿烤漆工厂风 3D 节奏贴标微游：卡准 3 度精度连拍罐头、加急礼盒与双连瓶，歪贴弹飞落筐、结算盖红章质检单。 EN: Factory-line 3D timing micro-game: slap labels within 3 degrees across cans, rush gift boxes, and twin bottles before jams pile up. [Itch.io / Playgama (https://hongweilala.itch.io/)]
-- `rainy-cat-ramen` (v1.0): 雨夜猫猫拉面摊 / Rainy Cat Ramen — 装饰绘本风三分钟拉面摊微游：左右调火瞄准绿区捞面，按单添配料收款连击，集齐十二只猫客并打印深夜小票。 EN: Storybook 3-minute ramen stall micro-game: adjust stove heat, lift noodles in the green zone, add toppings, and serve 12 cat regulars. [Itch.io / Playgama (https://hongweilala.itch.io/)]
+- `label-rush-3d` (v2.0): 极速贴标机 3D / Label Rush 3D — 微缩工厂风 3D 节奏贴标微游 v2.0：新增暴雨加急夜班、颠簸变速带、盲扫特快易碎三魔鬼班次、每日挑战种子、16 工位称号图鉴与 900×1200 质检证。 EN: Miniature-factory 3D timing stamper v2.0: adds 3 devil shifts (Storm Night, Pulse Belt, Blind Fragile), daily seed, 16-title codex, and 900x1200 certificate. [Itch.io / Playgama (https://hongweilala.itch.io/)]
+- `rainy-cat-ramen` (v2.0): 雨夜猫猫拉面摊 / Rainy Cat Ramen — 装饰绘本风三分钟拉面摊微游 v2.0：新增台风漏雨、挑嘴美食评论猫、双锅极速连煮三特别场、UTC 每日特供、16 店主称号图鉴与 900×1200 食神证。 EN: Storybook 3-minute ramen stall v2.0: adds 3 night modes (Typhoon Leak, Critic Cat, Twin-Pot), UTC daily menu, 16-title codex, and 900x1200 certificate. [Itch.io / Playgama (https://hongweilala.itch.io/)]
 - `basin-dive-3d` (v2.0): 深按大脸盆 3D / Basin Dive 3D — 3D 浴池浮力物理微游 v2.0：新增热池暗涌、泡泡滑手、逆转潮汐三魔鬼关、每日挑战种子、16 称号图鉴与 900×1200 浴场手牌纪念证。 EN: 3D bathhouse buoyancy micro-game v2.0: adds 3 devil modes (Riptide, Soapy, Tide-Flip), daily challenge seed, 16-title codex, and 900x1200 result card. [Itch.io (https://hongweilala.itch.io/basin-dive-3d)]
 - `whale-inn` (v1.0): 鲸上夜航 / Whale Inn — 星海巨鲸背上的三分钟旅馆微游，点房牌安排 9 位旅客入住并打扫，攒满五次心愿摇铃触发双倍收益。 EN: 3-minute whale-back cozy inn micro-game: seat 9 travelers, tidy rooms, and ring the wish bell for 7s double tips. [Itch.io / Playgama (https://hongweilala.itch.io/)]
 - `rip-relay` (v1.0): 纸机逃票 / Rip Relay — 点屏换道的单指折纸逃票街机，墨蓝纸张质感配朱红锯齿裁刀，撞上瞬间撕纸散落、一秒重开。 EN: One-tap lane-switching paper-plane arcade runner: weave past crimson ticket cutters or rip into crisp scraps. [Itch.io / Playgama (https://hongweilala.itch.io/)]

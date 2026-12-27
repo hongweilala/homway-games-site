@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0.0",
   "generatedAt": "2026-12-27",
-  "siteOrigin": "https://hongweilala.github.io/homway-games-site",
+  "siteOrigin": "https://homway-games.pages.dev",
   "counts": {
     "total": 60,
     "indie-game": 1,
@@ -751,7 +751,7 @@
     {
       "id": "label-rush-3d",
       "category": "wave5",
-      "version": "v1.0",
+      "version": "v2.0",
       "releaseBatch": "Wave 8",
       "featured": true,
       "title": {
@@ -759,40 +759,40 @@
         "en": "Label Rush 3D"
       },
       "tagline": {
-        "zh": "盯紧高速传送带上的罐头、奶茶杯与双连歪脖瓶，卡准绿区一拍精准贴标，早拍半拍瓶子当场贴歪旋飞入筐。",
-        "en": "Stamp spinning cans, boba cups, and twin crooked bottles on a speeding 3D conveyor—mistime a slap and send them flying."
+        "zh": "盯紧高速传送带卡准绿区一拍精准贴标，v2.0 新增暴雨加急夜班、颠簸变速带、盲扫特快易碎三魔鬼班次与每日挑战 16 称号图鉴。",
+        "en": "Stamp parcels on a speeding 3D conveyor; v2.0 adds Storm Night, Bumpy Pulse Belt, and Blind Express devil shifts, daily challenge seeds, and 16 titles."
       },
       "copy": {
         "short": {
-          "zh": "松柏绿烤漆工厂风 3D 节奏贴标微游：卡准 3 度精度连拍罐头、加急礼盒与双连瓶，歪贴弹飞落筐、结算盖红章质检单。",
-          "en": "Factory-line 3D timing micro-game: slap labels within 3 degrees across cans, rush gift boxes, and twin bottles before jams pile up."
+          "zh": "微缩工厂风 3D 节奏贴标微游 v2.0：新增暴雨加急夜班、颠簸变速带、盲扫特快易碎三魔鬼班次、每日挑战种子、16 工位称号图鉴与 900×1200 质检证。",
+          "en": "Miniature-factory 3D timing stamper v2.0: adds 3 devil shifts (Storm Night, Pulse Belt, Blind Fragile), daily seed, 16-title codex, and 900x1200 certificate."
         },
         "medium": {
-          "zh": "《极速贴标机 3D》把一条松柏绿烤漆 01 号流水线搬到竖屏掌心。罐头、奶茶杯、加急礼盒、歪脖瓶与双连瓶在加速传送带上接连驶过，玩家盯准绿区与角度仪表果断拍贴：误差控制在 3 度内触发清脆连击与翻倍急件分，早拍或偏贴会让瓶身旋飞落筐、喜感拉满；漏贴三件收班盖下条形码红章质检单。",
-          "en": "Label Rush 3D puts a crisp pine-green factory conveyor right under your thumb. Cans, milk-tea cups, express gift boxes, crooked bottles, and rapid twin-packs speed past the stamper head: tap inside the green window within three degrees to chain crisp combos and double rush bonuses, or mistime a strike to send crooked bottles tumbling into the reject bin before your red-stamped barcode inspection slip prints."
+          "zh": "《极速贴标机 3D》v2.0 在松柏绿 01 号流水线卡准 3 度拍贴与歪贴旋飞入筐的基础上，新增暴雨加急夜班（斜雨雷光加湿滑急单）、颠簸变速带（周期脉冲变速同步微震）与盲扫特快易碎（遮挡罩内淡隐仪表、精准拍贴享 1.5 倍分）三道魔鬼班次，上线 UTC 每日固定种子挑战、16 工位称号图鉴与 900×1200 质检证同步保存。",
+          "en": "Label Rush 3D v2.0 expands its pine-green conveyor line and 3-degree precision stamping with three devil shifts: Storm Night (rain, lightning, and slick rush orders), Bumpy Pulse Belt (rhythmic speed surges with table shake), and Blind Express Fragile (hooded gauge fade with 1.5x precision bonus). Includes a UTC daily challenge seed, 16 persistent worker titles, and instant 900x1200 inspection certificate export."
         },
         "long": {
-          "zh": "《极速贴标机 3D》采用 25 度正交俯角工业微缩美学与松柏绿、奶油白、高光黄、急件朱红高辨识配色，Three.js r160 打包仅约 131 KB，4 倍降频软渲染下实测依然跑出 43.4 FPS。单指点击或空格触发 0.20 秒干脆下压冲程，连续应对单罐、奶茶杯、礼盒 JOY 标、歪脖瓶与快速双连瓶节奏切换；早拍或歪拍触发约 0.65 秒弹飞入筐反馈，全程配齐敲击、落筐与连击音阶音效，五端包、七封面与 15 秒 60fps 竖屏实机片均已过本地全套门禁。",
-          "en": "Label Rush 3D pairs a clean 25-degree orthographic factory camera with pine-green enamel, cream labels, signal-yellow gauges, and rush-red accents in a ~131 KB Three.js r160 build hitting 43.4 FPS even under 4x CPU throttling. A crisp 0.20-second stamper stroke handles cans, boba cups, express JOY gift boxes, crooked necks, and rapid double-tap bottle pairs; off-angle hits spin rejects cleanly into the foreground bin with layered percussion audio. Shipped with five verified platform packages, seven store covers, and a 15-second 60fps native vertical reel."
+          "zh": "《极速贴标机 3D》v2.0 延续 25 度正交俯角微缩快递分拣台、0.20 秒干脆下压冲程与歪拍弹飞入筐手感，点开左上角班次入口即可在经典分拣线之外切换暴雨加急夜班、颠簸变速带与盲扫特快易碎三套魔鬼班次，或进入按 UTC 日期锁定包裹序列的每日挑战。四班次各设四档称号共 16 枚本地持久记录，结算顶层点击同步导出内嵌 3D 分拣线实拍快照、红章与条码的 900×1200「快递分拣王质检证」。配齐四端 v2.0 过检包、七张 v2 封面与 -15.6 LUFS 15 秒 60fps 竖屏宣传片。",
+          "en": "Label Rush 3D v2.0 builds on its 25-degree miniature sorting desk, crisp 0.20-second stamper stroke, and chaotic reject tosses. Open the top-left shift switcher to play Storm Night Rush, Bumpy Pulse Belt, Blind Express Fragile, or the deterministic UTC Daily Challenge with identical parcel sequences per day. Sixteen persistent station titles across four shifts and a one-tap 900x1200 inspection certificate embedding a live 3D conveyor snapshot, red stamp, and barcode ship alongside verified v2.0 multi-platform packages, seven updated covers, and a -15.6 LUFS 15-second 60fps vertical reel."
         }
       },
       "tags": [
         "3D 节奏贴标",
-        "工厂流水线",
-        "43FPS 流畅",
-        "Wave 8 五端"
+        "v2.0 魔鬼班次",
+        "每日挑战",
+        "16 称号图鉴"
       ],
       "tagsEn": [
         "3D Timing",
-        "Factory Line",
-        "43FPS Smooth",
-        "Wave 8"
+        "v2.0 Devil Shifts",
+        "Daily Challenge",
+        "16 Titles"
       ],
       "controls": {
-        "zh": "盯准货品滑入贴标绿区，单指点屏或按空格精准下压贴标，双连瓶快速连拍两下",
-        "en": "Tap or press Space as items cross the green stamp zone; double-tap quickly for twin bottles"
+        "zh": "盯准货品滑入贴标绿区点屏或按空格拍贴，点左上角切换 3 个魔鬼班次、每日挑战与 16 称号图鉴",
+        "en": "Tap or press Space inside the green stamp zone; tap top-left for 3 devil shifts, daily challenge, and 16-title codex"
       },
-      "tech": "HTML5 / Three.js r160 / ~131 KB Flat / 43.4 FPS Throttled",
+      "tech": "HTML5 / Three.js r160 / v2.0 Daily Seed + 16 Titles",
       "covers": {
         "landscape": "assets/covers/label-rush-3d.jpg",
         "card": "assets/covers/sq/label-rush-3d.jpg"
@@ -801,22 +801,22 @@
         {
           "name": "多平台离线包",
           "status": {
-            "zh": "v1.0 五端包、7 封面与 15s 60fps 片过检",
-            "en": "v1.0 5-Platform Packs, 7 Covers & 15s Video Verified"
+            "zh": "v2.0 四端包、7 封面与 -15.6 LUFS 15s 片过检",
+            "en": "v2.0 4-Platform Packs, 7 Covers & -15.6 LUFS 15s Video Verified"
           }
         },
         {
           "name": "TapTap / 小红书",
           "status": {
-            "zh": "小红书 12/12 与 TapTap Play 0 退回过检",
-            "en": "XHS 12/12 & TapTap Play 0-Sendback Verified"
+            "zh": "v2.0 小红书 12/12 与 TapTap Play 0 退回过检",
+            "en": "v2.0 XHS 12/12 & TapTap Play 0-Sendback Verified"
           }
         },
         {
           "name": "Itch.io / Playgama",
           "status": {
-            "zh": "英文包与实体配置过检就绪",
-            "en": "EN Builds Verified Ready"
+            "zh": "v2.0 英文包与实体配置过检就绪",
+            "en": "v2.0 EN Builds Verified Ready"
           },
           "url": "https://hongweilala.itch.io/"
         }
@@ -826,7 +826,7 @@
     {
       "id": "rainy-cat-ramen",
       "category": "wave5",
-      "version": "v1.0",
+      "version": "v2.0",
       "releaseBatch": "Wave 8",
       "featured": true,
       "title": {
@@ -834,40 +834,40 @@
         "en": "Rainy Cat Ramen"
       },
       "tagline": {
-        "zh": "雨夜深巷里支起暖灯面摊，三分钟调火捞面、照单放叉烧溏心蛋，招待十二位挑嘴猫客。",
-        "en": "Run a lantern-lit alley ramen stall in the rain. Balance the flame, lift noodles in the green zone, and serve 12 regular cats in 3 minutes."
+        "zh": "雨夜深巷支起暖灯面摊调火捞面招待十二猫客，v2.0 新增台风漏雨、挑嘴评论猫、双锅极速连煮三特别场与每日特供 16 称号图鉴。",
+        "en": "Run a lantern-lit alley ramen stall for 12 cat regulars; v2.0 adds Typhoon Leak, Critic Cat, and Twin-Pot Speed modes, daily menus, and 16 titles."
       },
       "copy": {
         "short": {
-          "zh": "装饰绘本风三分钟拉面摊微游：左右调火瞄准绿区捞面，按单添配料收款连击，集齐十二只猫客并打印深夜小票。",
-          "en": "Storybook 3-minute ramen stall micro-game: adjust stove heat, lift noodles in the green zone, add toppings, and serve 12 cat regulars."
+          "zh": "装饰绘本风三分钟拉面摊微游 v2.0：新增台风漏雨、挑嘴美食评论猫、双锅极速连煮三特别场、UTC 每日特供、16 店主称号图鉴与 900×1200 食神证。",
+          "en": "Storybook 3-minute ramen stall v2.0: adds 3 night modes (Typhoon Leak, Critic Cat, Twin-Pot), UTC daily menu, 16-title codex, and 900x1200 certificate."
         },
         "medium": {
-          "zh": "《雨夜猫猫拉面摊》把一家暖灯木台拉面摊开在落雨的深夜小巷。开摊三分钟，左右滑锅控文武火、盯准指针进绿区点捞面，再看左侧点单放入叉烧、溏心蛋、海苔或笋干；每只常客都有自己的火候偏好与等候耐心。连续准确上菜可叠连击并点亮十二只猫客图鉴，收摊还能下载 900×1200 深夜营业小票留念。",
-          "en": "Rainy Cat Ramen opens a warm wooden noodle counter in a quiet rainy alley. During each three-minute night shift, slide across the pot to tune heat, tap Lift inside the green zone for the right noodle bite, and drop chashu, soft-boiled egg, nori, or bamboo shoots onto the bowl before the cat loses patience. Chain clean orders to unlock all 12 regulars in the guest book and save a 900x1200 shift receipt."
+          "zh": "《雨夜猫猫拉面摊》v2.0 在调火捞面、按单添配料与十二常客猫图鉴的基础上，新增台风漏雨加场（点接屋檐漏水保灶火赚小费）、挑嘴美食评论猫（按序加料配黄金精准火候双倍小费）与双锅极速连煮（左右双铜锅并发煮面连击出餐）三套深夜特别场，上线 UTC 每日特供菜单、16 枚店主称号图鉴与 900×1200「雨夜食神认证」同步保存。",
+          "en": "Rainy Cat Ramen v2.0 expands stove heat control, green-zone noodle lifts, and its 12-cat guest book with three special night modes: Typhoon Roof Leak (catch drips to protect your flame for bonus tips), Fussy Critic Cat (ordered toppings plus a golden heat sweet spot for double tips), and Twin-Pot Speed Boil (dual concurrent copper pots for rapid combos). Includes a seeded UTC daily menu, 16 persistent chef titles, and instant 900x1200 certificate export."
         },
         "long": {
-          "zh": "《雨夜猫猫拉面摊》采用装饰绘本线条与暖灯笼夜巷配色，纯 Canvas 离线运行且体积仅约 11 KB。开局半秒进入实机示范，点击屏幕即可接手三分钟深夜营业：先在汤锅上左右滑动调节火力，等面条熟度指针滑入绿区干脆捞面，随后照着左侧猫客订单点击或拖拽叉烧、溏心蛋、海苔、笋干进碗（再点可撤回），点上菜收款并累加连击。蜜柑、海盐、乌梅、芝麻等十二只猫客各有专属软硬火候、点单习惯与等候节奏，同时兼容手机触控与键盘空格/数字键操作；打烊后可一键保存 900×1200 深夜营业小票，并已配齐五端离线包、七张多尺寸商店封面与 15 秒 60fps 原声竖屏宣传片。",
-          "en": "Rainy Cat Ramen pairs decorative storybook illustration with an ultra-lightweight (~11 KB) pure Canvas 2D loop. A half-second live demo hands straight over on your first tap for a brisk three-minute shift: slide horizontally on the simmering pot to manage heat, lift noodles cleanly inside the green zone, then tap or drag chashu, soft egg, nori, and bamboo shoots to match each cat's ticket (tap again to undo) before serving. Twelve regulars, including Tangerine, Sea Salt, Plum, and Sesame, each bring distinct noodle firmness tastes and patience timers, with full touch and keyboard controls (Space plus keys 1-4). Wrap up with a downloadable 900x1200 night-shift receipt, backed by five verified offline builds, seven multi-size store covers, and a 15-second 60fps vertical showcase video."
+          "zh": "《雨夜猫猫拉面摊》v2.0 保留装饰绘本雨夜巷口、暖灯笼氛围与十二只常客猫收藏，纯 Canvas 离线平铺包仅约 27 KB。点开右上角图鉴可在经典雨夜之外切换台风漏雨加场、挑嘴美食评论猫与双锅极速连煮三场深夜挑战，或挑战按 UTC 日期锁定来客与配料序列的每日特供菜单；四场各设四枚店主称号共 16 枚持久记录，收摊顶层点击同步导出 900×1200「雨夜食神认证」纪念证。配齐四端 v2.0 过检包、七张 v2 封面与 -15.1 LUFS 15 秒 60fps 竖屏宣传片。",
+          "en": "Rainy Cat Ramen v2.0 keeps its storybook rainy-alley charm and 12 regular cat visitors in an ultra-light ~27 KB offline Canvas build. Open the top-right codex to switch between Classic Night, Typhoon Roof Leak, Fussy Critic Cat, Twin-Pot Speed Boil, and a deterministic UTC Daily Special Menu. Sixteen persistent chef titles across four modes and a saveable 900x1200 Night Ramen Master certificate ship alongside verified v2.0 multi-platform packages, seven updated covers, and a -15.1 LUFS 15-second 60fps vertical reel."
         }
       },
       "tags": [
-        "绘本画风",
-        "拉面经营",
-        "十二猫客图鉴",
-        "Wave 8 五端"
+        "绘本拉面摊",
+        "v2.0 特别场",
+        "每日特供",
+        "16 称号图鉴"
       ],
       "tagsEn": [
-        "Storybook Art",
-        "Ramen Sim",
-        "12 Cat Guests",
-        "Wave 8"
+        "Storybook Ramen",
+        "v2.0 Night Modes",
+        "Daily Menu",
+        "16 Titles"
       ],
       "controls": {
-        "zh": "锅上左右滑动调火，指针进绿区点捞面，点选或拖入配料再上菜；键盘支持空格与数字 1–4",
-        "en": "Slide on pot to adjust heat, tap Lift in green zone, tap or drag toppings then Serve; keyboard Space & 1-4"
+        "zh": "锅上左右滑动调火、进绿区捞面、按单放配料上菜，点右上角切换 3 个特别场、每日特供与 16 称号/12 猫客图鉴",
+        "en": "Slide pot for heat, lift in green zone, add toppings and serve; tap top-right for 3 special modes, daily menu, 16 titles, and 12 cats"
       },
-      "tech": "HTML5 Canvas / WebAudio / ~11 KB Flat / Bilingual 5-Platform",
+      "tech": "HTML5 Canvas / WebAudio / v2.0 Daily Seed + 16 Titles",
       "covers": {
         "landscape": "assets/covers/rainy-cat-ramen.jpg",
         "card": "assets/covers/sq/rainy-cat-ramen.jpg"
@@ -876,22 +876,22 @@
         {
           "name": "多平台离线包",
           "status": {
-            "zh": "v1.0 五端包、7 封面与 15s 60fps 片就绪",
-            "en": "v1.0 5-Platform Packs, 7 Covers & 15s Video Ready"
+            "zh": "v2.0 四端包、7 封面与 -15.1 LUFS 15s 片过检",
+            "en": "v2.0 4-Platform Packs, 7 Covers & -15.1 LUFS 15s Video Verified"
           }
         },
         {
           "name": "TapTap / 小红书",
           "status": {
-            "zh": "中文平铺包与 TapTap Play 本地验证通过",
-            "en": "CN & TapTap Play Locally Verified"
+            "zh": "v2.0 小红书 12/12 与 TapTap Play 0 退回过检",
+            "en": "v2.0 XHS 12/12 & TapTap Play 0-Sendback Verified"
           }
         },
         {
           "name": "Itch.io / Playgama",
           "status": {
-            "zh": "英文包就绪待上架",
-            "en": "EN Builds Ready"
+            "zh": "v2.0 英文包与实体配置过检就绪",
+            "en": "v2.0 EN Builds Verified Ready"
           },
           "url": "https://hongweilala.itch.io/"
         }

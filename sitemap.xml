@@ -1,27 +1,27 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://hongweilala.github.io/homway-games-site/</loc>
+    <loc>https://homway-games.pages.dev/</loc>
     <lastmod>2026-12-27</lastmod>
   </url>
   <url>
-    <loc>https://hongweilala.github.io/homway-games-site/press-kit.html</loc>
+    <loc>https://homway-games.pages.dev/press-kit.html</loc>
     <lastmod>2026-12-27</lastmod>
   </url>
   <url>
-    <loc>https://hongweilala.github.io/homway-games-site/llms.txt</loc>
+    <loc>https://homway-games.pages.dev/llms.txt</loc>
     <lastmod>2026-12-27</lastmod>
   </url>
   <url>
-    <loc>https://hongweilala.github.io/homway-games-site/openapi.json</loc>
+    <loc>https://homway-games.pages.dev/openapi.json</loc>
     <lastmod>2026-12-27</lastmod>
   </url>
   <url>
-    <loc>https://hongweilala.github.io/homway-games-site/api/v1/games.json</loc>
+    <loc>https://homway-games.pages.dev/api/v1/games.json</loc>
     <lastmod>2026-12-27</lastmod>
   </url>
   <url>
-    <loc>https://hongweilala.github.io/homway-games-site/.well-known/api-catalog</loc>
+    <loc>https://homway-games.pages.dev/.well-known/api-catalog</loc>
     <lastmod>2026-12-27</lastmod>
   </url>
 </urlset>
