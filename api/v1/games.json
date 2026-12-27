@@ -1044,7 +1044,7 @@
     {
       "id": "rip-relay",
       "category": "wave5",
-      "version": "v1.0",
+      "version": "v3.0",
       "releaseBatch": "Wave 8",
       "featured": true,
       "title": {
@@ -1052,13 +1052,13 @@
         "en": "Rip Relay"
       },
       "tagline": {
-        "zh": "单指点屏换轨的高反差折纸避障微游，贴着红色锯齿裁刀疾飞逃票，一擦即当场撕成碎纸片。",
-        "en": "One-tap lane-switch paper-plane runner—dodge red jagged ticket cutters or shred into flying paper scraps."
+        "zh": "在午后教室课桌间单指切道飞纸飞机，贴着红色锯齿裁刀和巡视老师视锥穿行。v3.0 旗舰版重绘折纸教室光影与上升气流，新增 4 套模式、每日航线与 8 款折纸机身。",
+        "en": "Weave a folded paper plane down sunlit classroom aisles past jagged cutters and sweeping teacher sightlines. v3.0 Flagship adds 4 modes, daily routes, 8 plane frames, and 16 titles."
       },
       "copy": {
         "short": {
-          "zh": "点屏换道的单指折纸逃票街机，墨蓝纸张质感配朱红锯齿裁刀，撞上瞬间撕纸散落、一秒重开。",
-          "en": "One-tap lane-switching paper-plane arcade runner: weave past crimson ticket cutters or rip into crisp scraps."
+          "zh": "折纸教室逃票街机 v3.0：单指切道躲裁刀与巡视视锥，乘上升气流滑翔，新增 4 套模式、UTC 每日航线、16 称号与飞行执照。",
+          "en": "Origami classroom runner v3.0: tap to switch lanes past cutters and teacher patrols across 4 modes, daily routes, 16 titles, and pilot licenses."
         },
         "medium": {
           "zh": "《纸机逃票》用纯 Canvas 手绘出墨蓝、青绿、米白与朱红四色票据折纸世界。你操纵一架逃票纸飞机在多条轨道间疾飞，单指轻点瞬间切道倾斜掠过红色锯齿裁纸刀，连续穿闸拉高节奏；一旦失手撞上刀口，纸飞机立刻撕成一片片独立飘落的纸屑，再点一下立刻重开冲榜。",
@@ -1246,7 +1246,7 @@
     {
       "id": "stray-cat-sz",
       "category": "wave5",
-      "version": "V1",
+      "version": "v3.0",
       "releaseBatch": "Wave 7",
       "featured": true,
       "title": {
@@ -1254,13 +1254,13 @@
         "en": "Stray Cat: Shenzhen"
       },
       "tagline": {
-        "zh": "化身城中村与科技园之间的流浪小橘猫，扛过台风暴雨、蹭饭避险，活满几周全看你的猫生抉择。",
-        "en": "Live as a stray tabby weaving between Shenzhen alleys and tech parks—weather typhoons, charm strangers, and survive week by week."
+        "zh": "扮演深圳城中村里的流浪小猫，平衡体力、饱腹、信任与警惕扛过台风与雨夜。v3.0 旗舰版保留 19 张手绘水彩原画并叠加雨夜光影，新增台风山竹、福田 CBD 与猫盟 4 种玩法。",
+        "en": "Survive week by week as a stray cat across Shenzhen urban villages and rainy nights. v3.0 Flagship pairs 19 hand-painted watercolors with dynamic weather, 4 modes, daily seeds, and 16 titles."
       },
       "copy": {
         "short": {
-          "zh": "手绘都市流浪猫生存抉择微游，在城中村、便利店与台风夜里攒体力和亲和，解锁多重猫生结局。",
-          "en": "Illustrated urban stray-cat survival choices: scavenge alley stalls, dodge typhoons, and unlock multiple endings."
+          "zh": "水彩深圳流浪猫生存 v3.0：19 张原创透明水彩配昼夜雨景与九态呼吸小猫，新增台风山竹、福田 CBD、绝育猫盟、每日种子与手账证明。",
+          "en": "Watercolor stray-cat survival v3.0: 19 hand-painted scenes with rain lighting, 4 modes including Typhoon and Futian CBD, daily seeds, 16 titles, and journal certificates."
         },
         "medium": {
           "zh": "《如果你是一只深圳流浪猫能活几周》是一款手绘都市风生存抉择微游。你将扮演一只在城中村握手楼、24 小时便利店和海滨步道间游荡的流浪小猫，每周在体力、饱食、安全感与人类亲和度之间做取舍——去夜市摊蹭鱼骨还是躲进天桥避台风？你的每一步都将导向截然不同的暖心或扎心结局，并生成专属猫生档案卡。",
@@ -1313,7 +1313,7 @@
     {
       "id": "one-throw-skewer",
       "category": "wave5",
-      "version": "V1",
+      "version": "v3.0",
       "releaseBatch": "Wave 5",
       "featured": true,
       "title": {
@@ -1321,13 +1321,13 @@
         "en": "One-Throw Skewer"
       },
       "tagline": {
-        "zh": "盯准飞过的和牛与松露，一记投签串出十万元天价神串，结算吐出热敏账单。",
-        "en": "Time a single skewer throw through flying wagyu and truffles to print a 100k-yuan thermal receipt."
+        "zh": "盯准烤架上飞过的和牛、大虾与松露，一记投签连穿成串并避开爆辣地雷。v3.0 旗舰版重制炭火长槽与防穿模物理，新增变态辣轮盘、大胃王连射与米其林点单 4 模式。",
+        "en": "Fire one skewer through flying wagyu, prawns, and mushrooms while dodging spicy traps. v3.0 Flagship rebuilds the charcoal grill with swept collision, 4 modes, daily seeds, and appraisal cards."
       },
       "copy": {
         "short": {
-          "zh": "单指抓时机一掷穿多串，躲开焦炭拖鞋，串出十万元神串拿热敏小票。",
-          "en": "One-tap BBQ skewer timing: pierce flying wagyu and truffles, dodge burnt traps, and print wild receipts."
+          "zh": "炭火夜市投签 v3.0：重绘 7 种油润烤串食材与飞溅火星，加入连续碰撞检测、4 套模式、每日种子、16 称号与神串鉴定证。",
+          "en": "Night-market BBQ timing v3.0: redrawn glossy grill ingredients, continuous hit detection, 4 challenge modes, daily seeds, 16 titles, and skewer certificates."
         },
         "medium": {
           "zh": "《一签入魂·十万神串》是一局十几秒的夜市烧烤时机微游。屏幕中央食材高速穿梭，盯紧和牛、松露与金枪鱼大腹，一指甩签瞬间连穿成串；但梅红爆边标出的焦炭、超辣辣椒与旧拖鞋一旦扎中就会扣钱断连。报价冲破十万元即可拿下「十万神串宗师」热敏小票。",
@@ -1381,7 +1381,7 @@
     {
       "id": "alley-billiards-heist",
       "category": "wave5",
-      "version": "V1",
+      "version": "v3.0",
       "releaseBatch": "Wave 5",
       "featured": true,
       "title": {
@@ -1389,13 +1389,13 @@
         "en": "Alley Billiards Heist"
       },
       "tagline": {
-        "zh": "单杆挑翻 16 位夜市摊主，每赢一局直接收走对方镇摊奇葩战利品摆满自家货架。",
-        "en": "Beat 16 night-market stall bosses at street pool and haul their prized oddities onto your trophy shelf."
+        "zh": "单杆挑翻 16 位老街夜市摊主，赢下对方的镇摊战利品摆满货架。v3.0 旗舰版重制红木包铜绿呢球台与 8 子步进碰撞，新增清台计时、反弹翻倍与黑球死斗 4 场次。",
+        "en": "Beat 16 night-market stall bosses at street pool and claim their oddities for your shelf. v3.0 Flagship adds a brass-trimmed felt table, 8-substep physics, 4 modes, daily racks, and belt cards."
       },
       "copy": {
         "short": {
-          "zh": "夜市街头一杆制胜，连挑 16 位摊主收齐 16 件奇葩战利品并解锁 4 件换装。",
-          "en": "Street-alley pool heist: beat 16 stall bosses to claim 16 unique trophies and 4 wearable outfits."
+          "zh": "老街夜市台球 v3.0：实木包铜绿呢台配巧克粉尘与折射预测线，连挑 16 位摊主，新增 4 场次玩法、UTC 每日残局、16 称号与金腰带凭证。",
+          "en": "Night-market street pool v3.0: upgraded felt table with bank-shot guides, 16 stall bosses, 4 modes, daily racks, 16 titles, and championship certificates."
         },
         "medium": {
           "zh": "《夜市桌球王：赢光一条街》把台球搬进烟火气十足的街头夜市。支持「精准出杆」一键上手，也可反向拖拽自由控力走位。整条街坐镇 16 位性格各异的摊主，每赢一局当场收缴对方专属摆件挂满战利品架，收齐特定藏品还能给主角换装，乱序挑人随打随停。",
@@ -1517,7 +1517,7 @@
     {
       "id": "five-sec-restorer",
       "category": "wave5",
-      "version": "V1",
+      "version": "v3.0",
       "releaseBatch": "Wave 5",
       "featured": false,
       "title": {
@@ -1525,13 +1525,13 @@
         "en": "Five Seconds Before Auction"
       },
       "tagline": {
-        "zh": "国宝名画刚蹭花就要开拍，抓紧十秒拿记号笔、金箔和贴纸硬补，看拍出九块九还是八千万。",
-        "en": "You smudged a masterpiece seconds before auction—patch it with markers, gold leaf, and stickers before the gavel drops."
+        "zh": "12 幅古典油画临开拍突然撕裂，五秒内用记号笔、液态金缮或贴片抢修送拍。v3.0 旗舰版升级丝绒拍卖幕布与 1.55 倍光学放大镜查验，新增三秒抢救、专家严审与连拍马拉松。",
+        "en": "Patch 12 torn classical paintings in five seconds with markers, liquid kintsugi gold, or stickers before the gavel drops. v3.0 Flagship adds velvet curtains, optical lens inspection, 4 modes, and daily lots."
       },
       "copy": {
         "short": {
-          "zh": "开拍前狂补破损名画，记号笔配金箔救急，12 幅恶搞名画拍出九块九到八千万。",
-          "en": "Panic-restore 12 damaged paintings in seconds with markers and gold leaf for wild auction appraisals."
+          "zh": "五秒油画抢修 v3.0：12 幅原创古典油画配液态金缮笔触与 1.55 倍放大镜查验，新增 4 场次玩法、UTC 每日特拍、16 称号与火漆鉴定书。",
+          "en": "Five-second art rescue v3.0: 12 original oil paintings with kintsugi gold, optical magnifier review, 4 modes, daily auctions, 16 titles, and wax-seal certificates."
         },
         "medium": {
           "zh": "《拍卖前五秒：补救国宝》把文物修复变成手忙脚乱的拍卖厅喜剧。12 幅原创恶搞名画临开拍突然破洞，你只有短短几秒拿记号笔、金箔刷或应急贴纸往里猛糊，也可直接按「救急神笔」卡点盖片送拍。台下专家按笔迹与配色现场叫价，落槌价从 9.9 元一路跨到 8888 万元，赛后还能回放你的抽象作案过程。",
